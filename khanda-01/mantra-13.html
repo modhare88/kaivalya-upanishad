@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Mantra 13 — Kaivalya Upaniṣad: “स्वप्न स जीवः सुखदुःखभोक्ता स्वमायया कल्पितजीवलोके । सुषुप्तिकाले सकले विलीने तमो ऽभिभूतः सुखरूपम्…” — English and Marathi translation, word-by-word analysis and commentary. Kaivalya Upaniṣad Study.">
+<title>Mantra 13 — Kaivalya Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Kaivalya Upaniṣad Study</span><span class="bl-mr lang-mr">कैवल्य उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Kaivalya</span><span class="bl-mr lang-mr">कैवल्य</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html"><span class="bl-en lang-en">Khaṇḍa 1 — The Teaching: Renunciation and the Self in the Heart</span><span class="bl-mr lang-mr">खंड 1 — उपदेश: संन्यास आणि हृदयातील आत्मा</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Mantra 13</span><span class="bl-mr lang-mr">मंत्र 13</span></span>
+</div>
+<h1><span class="bl-en lang-en">Mantra 13</span><span class="bl-mr lang-mr">मंत्र 13</span></h1>
+<p class="meta">Khaṇḍa 1 &middot; प्रथमः खण्डः — ब्रह्मविद्योपदेशः &middot; Unit 13 of 27</p>
+<div class="pillrow"><span class="chandas"><span class="lang-mr">छंद &middot; <span class="deva">त्रिष्टुभ्</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Chandas &middot; Triṣṭubh</span></span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">स्वप्न स जीवः सुखदुःखभोक्ता स्वमायया कल्पितजीवलोके । सुषुप्तिकाले सकले विलीने तमो ऽभिभूतः सुखरूपम् एति</div>
+  <div class="verse-iast">svapna sa jīvaḥ sukhaduḥkhabhoktā svamāyayā kalpitajīvaloke | suṣuptikāle sakale vilīne tamo &#x27;bhibhūtaḥ sukharūpam eti</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">स्वप्न सः जीवः सुख-दुःख-भोक्ता स्व-मायया कल्पित-जीव-लोके । सुषुप्ति-काले सकले विलीने तमः-अभिभूतः सुख-रूपम् एति ॥</div><div class="vig-iast">svapna saḥ jīvaḥ sukha-duḥkha-bhoktā sva-māyayā kalpita-jīva-loke | suṣupti-kāle sakale vilīne tamaḥ-abhibhūtaḥ sukha-rūpam eti ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">स्वप्न सः जीवः स्वमायया कल्पितजीवलोके सुखदुःखभोक्ता (भवति) । सुषुप्तिकाले सकले विलीने तमोऽभिभूतः सुखरूपम् एति ॥</div><div class="vig-iast">svapna saḥ jīvaḥ svamāyayā kalpitajīvaloke sukhaduḥkhabhoktā (bhavati) | suṣuptikāle sakale vilīne tamo&#x27;bhibhūtaḥ sukharūpam eti ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>In the dreaming state, the Jīva enjoys pleasures and pains in the several worlds which are created by His Māyā. In the dreamless sleeping state when all are absorbed, He, replete with Ṭamas, attains the state of happiness.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>स्वप्नात तो जीव स्वतःच्या मायेने कल्पिलेल्या जीवलोकात सुखदुःखांचा भोक्ता होतो. सुषुप्तिकाळी सर्व (विशेषज्ञान) विलीन झाले असता, तमाने अभिभूत झालेला (तो) सुखरूपाला (आनन्दस्वरूपाला) प्राप्त होतो.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">शङ्करानन्ददीपिका · Śaṅkarānanda&#x27;s Dīpikā</span><span class="bl-mr lang-mr">शङ्करानन्ददीपिका · शंकरानंदांची दीपिका</span></h2>
+<div class="bhashya">
+  <div class="bhashya-label"><span class="bl-en lang-en">मूलम् · the commentary in Sanskrit</span><span class="bl-mr lang-mr">मूलम् · संस्कृत भाष्य</span></div>
+  <div class="deva"><p>इदानीं स्वप्न-सुषुप्त्योर्विक्षेप-तदभाव-कथनेन संसार-मोक्षयोरर्थात् दृष्टान्तमाह, &#x27;स्वप्ने&#x27; इन्द्रिय-ग्रामोपरम--रूपायां स्वप्नावस्थायां, सः &#x27;जीवः&#x27; प्राणानां धारयिता विविध-वासना-वासितः &#x27;सुख-दुःख-भोक्ता&#x27; सुख-दुःखयोः प्रसिद्धयोः &#x27;भोक्ता&#x27; अहं सुखी, अहं दुःखीत्येवंरूप-प्रत्ययवान् सुख-दुःख-भोक्ता । तत्र संसारस्य दृष्टान्तेन वास्तवत्वं वारयति, &#x27;स्वमायया&#x27; स्वस्य तत्तद्देहाभिमानिनः माया अज्ञानं, विपरीत-ज्ञानञ्च, तया &#x27;कल्पितविश्वलोके&#x27; कल्पिते वासनारूपे विश्वस्मिन् रथ-रथयोग-पन्थादिके (?) निखिले लोके भुवने जने च कल्पित-विश्वलोके । स्वप्ने यथा, तद्वज्जागरणेऽपीत्यर्थः । &#x27;सुषुप्तिकाले&#x27; आनन्दभोगावसरे &#x27;सकले&#x27; निखिले &#x27;विलीने&#x27; विशेष-विज्ञाने स्वकारणे लयं गते ; एतावत् सुषुप्तौ मोक्षे च समम् ; इयान् तु विशेषः, &#x27;तमोऽभिभूतः&#x27; अज्ञानाहतः &#x27;सुखरूपं&#x27; स्वस्वरूपं स्वयं प्रकाशमानम् आनन्दात्म-स्वरूपम् &#x27;एति&#x27; गच्छति ॥ १३ ॥</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>Now, by speaking of the projection [of a world] in dream and of its absence in deep sleep, [the text] gives, by implication, an illustration for saṃsāra and liberation. &#x27;In dream&#x27; (svapne) — in the dream state, whose nature is the cessation of the host of senses — he, &#x27;the jīva&#x27;, the sustainer of the vital breaths, perfumed by manifold latent impressions, is &#x27;the enjoyer of pleasure and pain&#x27;: &#x27;enjoyer&#x27; of the well-known pleasure and pain, that is, one who has cognitions of the form &#x27;I am happy&#x27;, &#x27;I am unhappy&#x27; — [such is] the enjoyer of pleasure and pain. There, by means of the illustration, [the text] wards off the reality of saṃsāra: &#x27;by his own māyā&#x27; — the māyā, that is, the ignorance and also the erroneous cognition, of himself, of the one who identifies himself with this or that body; by that [māyā], &#x27;in the world projected&#x27; — in the entire world, consisting of latent impressions, that is projected — chariots, chariot-yokings, paths and so on — in the world, the sphere, and among people — [he moves] in the projected world. As in dream, so too in waking — this is the sense. &#x27;At the time of deep sleep&#x27; — at the occasion of the enjoyment of bliss — &#x27;when all&#x27; — the whole — &#x27;has dissolved&#x27; — when particular cognition has gone to dissolution in its own cause; so far deep sleep and liberation are alike; but there is this difference: &#x27;overcome by darkness&#x27; — struck down by ignorance — he &#x27;attains&#x27; — goes to — &#x27;the form of bliss&#x27; — his own nature, self-luminous, whose nature is bliss itself.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>आता स्वप्नात [जगाचा] विक्षेप आणि सुषुप्तीत त्याचा अभाव यांचा उल्लेख करून [ग्रंथ] अर्थात् संसार व मोक्ष यांसाठी दृष्टान्त देतो. &#x27;स्वप्ने&#x27; — इंद्रियसमूहाच्या उपरमस्वरूप असलेल्या स्वप्नावस्थेत — तो &#x27;जीव&#x27;, प्राणांचा धारणकर्ता, विविध वासनांनी वासित झालेला, &#x27;सुखदुःखांचा भोक्ता&#x27; आहे: प्रसिद्ध सुख व दुःख यांचा &#x27;भोक्ता&#x27;, म्हणजे &#x27;मी सुखी आहे&#x27;, &#x27;मी दुःखी आहे&#x27; अशा स्वरूपाच्या प्रत्ययांनी युक्त — असा सुखदुःखांचा भोक्ता. तेथे दृष्टान्ताद्वारे [ग्रंथ] संसाराचे वास्तवत्व निवारतो: &#x27;स्वमायया&#x27; — त्या त्या देहाचा अभिमान बाळगणाऱ्या स्वतःची माया म्हणजे अज्ञान, आणि विपरीत ज्ञानही; तिने &#x27;कल्पितविश्वलोकात&#x27; — वासनारूप असलेल्या, कल्पिलेल्या संपूर्ण विश्वात — रथ, रथयोग, पंथ इत्यादींमध्ये — लोकात, भुवनात आणि जनांत — [तो वावरतो]. स्वप्नात जसे, तसेच जागरणातही — असा अर्थ. &#x27;सुषुप्तिकाले&#x27; — आनंदभोगाच्या प्रसंगी — &#x27;सकल&#x27; — संपूर्ण [विश्व] — &#x27;विलीने&#x27; — विशेष विज्ञान आपल्या कारणात लय पावले असता; इतपर्यंत सुषुप्ती व मोक्ष यांत साम्य आहे; परंतु हा विशेष आहे: &#x27;तमोऽभिभूतः&#x27; — अज्ञानाने आहत झालेला — तो &#x27;सुखरूपं&#x27; — स्वयंप्रकाशमान असे आपले स्वरूप, आनंदात्मस्वरूप — &#x27;एति&#x27; — प्राप्त करतो.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्वप्न</span>
+    <span class="word-iast">svapna</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable in sense (the printed form svapna, for the locative svapne)</span><span class="bl-mr lang-mr">अव्यय मध्ये अर्थ ( छापलेले रूप svapna, साठी सप्तमी svapne)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: svapna</span><span class="bl-mr lang-mr">या मंत्रात: svapna</span></div>
+  <p class="word-meaning lang-en">in dream — the state in which the host of senses has ceased (Dīpikā, whose lemma reads the locative svapne)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वप्नात — इन्द्रियग्राम थांबलेली अवस्था (दीपिका; तिचा पाठ सप्तमी &#x27;स्वप्ने&#x27;)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सः</span>
+    <span class="word-iast">saḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m. of tad</span><span class="bl-mr lang-mr">tad चे प्रथमा एकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: sa</span><span class="bl-mr lang-mr">या मंत्रात: sa</span></div>
+  <p class="word-meaning lang-en">that — (the same Self as jīva)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जीवः</span>
+    <span class="word-iast">jīvaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m.</span><span class="bl-mr lang-mr">प्रथमा एकवचन पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: jīvaḥ</span><span class="bl-mr lang-mr">या मंत्रात: jīvaḥ</span></div>
+  <p class="word-meaning lang-en">the jīva — the sustainer of the breaths, steeped in manifold impressions (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जीव — प्राणांचा धारक, विविध वासनांनी वासित (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सुखदुःखभोक्ता</span>
+    <span class="word-iast">sukhaduḥkhabhoktā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m., compound sukha-duḥkha-bhoktṛ</span><span class="bl-mr lang-mr">प्रथमा एकवचन पुल्लिंगी, समास sukha-duḥkha-bhoktṛ</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: sukhaduḥkhabhoktā</span><span class="bl-mr lang-mr">या मंत्रात: sukhaduḥkhabhoktā</span></div>
+  <p class="word-meaning lang-en">the enjoyer of pleasure and pain — with the notions &#x27;I am happy&#x27;, &#x27;I am sorrowful&#x27; (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुखदुःखांचा भोक्ता — &#x27;मी सुखी&#x27;, &#x27;मी दुःखी&#x27; या भावनांसह (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्वमायया</span>
+    <span class="word-iast">svamāyayā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">instr. sg. f., compound sva-māyā</span><span class="bl-mr lang-mr">तृतीया एकवचन स्त्रीलिंगी, समास sva-māyā</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: svamāyayā</span><span class="bl-mr lang-mr">या मंत्रात: svamāyayā</span></div>
+  <p class="word-meaning lang-en">by his own māyā — the ignorance, and the false knowledge, of the one who identifies with this or that body (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वतःच्या मायेने — त्या-त्या देहाचा अभिमान करणाऱ्याचे अज्ञान व विपरीत ज्ञान (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कल्पितजीवलोके</span>
+    <span class="word-iast">kalpitajīvaloke</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">loc. sg. m., compound kalpita-jīva-loka</span><span class="bl-mr lang-mr">सप्तमी एकवचन पुल्लिंगी, समास kalpita-jīva-loka</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: kalpitajīvaloke</span><span class="bl-mr lang-mr">या मंत्रात: kalpitajīvaloke</span></div>
+  <p class="word-meaning lang-en">in the world fashioned by fancy — the whole world of chariots, chariot-roads and the rest, made of impressions (the Dīpikā&#x27;s lemma reads kalpitaviśvaloke)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कल्पित जीवलोकात — वासनारूपी, रथ-रथमार्गादी संपूर्ण लोक (दीपिकेचा पाठ &#x27;कल्पितविश्वलोके&#x27;)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सुषुप्तिकाले</span>
+    <span class="word-iast">suṣuptikāle</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">loc. sg. m., compound suṣupti-kāla</span><span class="bl-mr lang-mr">सप्तमी एकवचन पुल्लिंगी, समास suṣupti-kāla</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: suṣuptikāle</span><span class="bl-mr lang-mr">या मंत्रात: suṣuptikāle</span></div>
+  <p class="word-meaning lang-en">at the time of deep sleep — the occasion of the enjoyment of bliss (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुषुप्तिकाळी — आनन्दभोगाचा अवसर (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सकले</span>
+    <span class="word-iast">sakale</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">loc. sg. n. of sakala (locative absolute)</span><span class="bl-mr lang-mr">sakala ('सप्तमी स्वतंत्र') चे सप्तमी एकवचन नपुंसकलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: sakale</span><span class="bl-mr lang-mr">या मंत्रात: sakale</span></div>
+  <p class="word-meaning lang-en">when all — when the whole (of specific cognition) (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व (विलीने झाले) असता — निखिल विशेषविज्ञान (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विलीने</span>
+    <span class="word-iast">vilīne</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">loc. sg. n., past pass. part. of vi-√lī (locative absolute)</span><span class="bl-mr lang-mr">vi-√lī ('सप्तमी स्वतंत्र') चे सप्तमी एकवचन नपुंसकलिंगी, भूतकाळ कर्मणि भाग रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: vilīne</span><span class="bl-mr lang-mr">या मंत्रात: vilīne</span></div>
+  <p class="word-meaning lang-en">dissolved — having gone to dissolution in its own cause (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विलीन झाले असता — स्वकारणात लय पावले असता (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तमोऽभिभूतः</span>
+    <span class="word-iast">tamo&#x27;bhibhūtaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m., compound tamas-abhibhūta</span><span class="bl-mr lang-mr">प्रथमा एकवचन पुल्लिंगी, समास tamas-abhibhūta</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: tamo &#x27;bhibhūtaḥ</span><span class="bl-mr lang-mr">या मंत्रात: tamo &#x27;bhibhūtaḥ</span></div>
+  <p class="word-meaning lang-en">overcome by darkness — struck by ignorance (Dīpikā: ajñānāhataḥ)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तमाने अभिभूत — अज्ञानाने आहत (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सुखरूपम्</span>
+    <span class="word-iast">sukharūpam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. n., compound sukha-rūpa</span><span class="bl-mr lang-mr">द्वितीया एकवचन नपुंसकलिंगी, समास sukha-rūpa</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: sukharūpam</span><span class="bl-mr lang-mr">या मंत्रात: sukharūpam</span></div>
+  <p class="word-meaning lang-en">the bliss-form — his own self, the bliss-Self shining by itself (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुखरूप — स्वतःचे स्वयंप्रकाश आनन्दात्मस्वरूप (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एति</span>
+    <span class="word-iast">eti</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pres. 3rd sg. of √i</span><span class="bl-mr lang-mr">√i चे वर्तमानकाळ तृतीय पुरुष एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: eti</span><span class="bl-mr lang-mr">या मंत्रात: eti</span></div>
+  <p class="word-meaning lang-en">goes to, attains (Dīpikā: gacchati)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जातो, प्राप्त होतो (दीपिका)</p>
+
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Dream and deep sleep are now set out — the Dīpikā says, to show bondage and release by way of illustration. In dream, the state in which the host of senses has ceased, the jīva — sustainer of the breaths, steeped in manifold impressions — enjoys pleasure and pain, with the notions &#x27;I am happy&#x27;, &#x27;I am sorrowful&#x27;, in a world his own ignorance fashions out of impressions: chariots, roads, the whole scene. And as in dream, so too in waking — the illustration cuts the ground from the world&#x27;s reality. In deep sleep, when the whole of specific cognition has merged into its cause, he reaches his own bliss-form, his self shining by itself. So much is common to deep sleep and liberation; the difference is that he reaches it struck down by ignorance — and so he returns.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>आता स्वप्न व सुषुप्ती मांडली आहेत — दीपिका म्हणते, संसार व मोक्ष दृष्टान्ताने दाखवण्यासाठी. स्वप्नात, इन्द्रियसमूह थांबलेल्या अवस्थेत, जीव — प्राणांचा धारक, विविध वासनांनी वासित — स्वतःच्या अज्ञानाने वासनांमधून कल्पिलेल्या लोकात सुखदुःखांचा भोक्ता होतो, &#x27;मी सुखी&#x27;, &#x27;मी दुःखी&#x27; या भावनांसह: रथ, रस्ते, सारे दृश्य. आणि स्वप्नात जसे, तसेच जागृतीतही — दृष्टान्त जगाच्या वास्तवतेचा पायाच कापतो. सुषुप्तीत, सर्व विशेषविज्ञान आपल्या कारणात विलीन झाले असता, तो स्वतःच्या सुखरूपाला, स्वयंप्रकाश आनन्दात्मस्वरूपाला पोहोचतो. इतके सुषुप्ती व मोक्ष यांत साम्य आहे; फरक इतकाच की तो अज्ञानाने अभिभूत होऊन तेथे पोहोचतो — आणि म्हणून परत येतो.</p></div>
+
+
+<div class="recnote"><b><span class="bl-en lang-en">Textual note.</span><span class="bl-mr lang-mr">पाठविषयक टीप.</span></b> <span class="bl-en lang-en">The primary text prints svapna, with svapne in its apparatus; the itx main text reads svapne (locative, parallel to suṣuptikāle, 'in the time of deep sleep', in the next hemistich). The mūla stands as printed.</span><span class="bl-mr lang-mr">प्रधान पाठ svapna छापतो, पाठटिपांत svapne देतो; itx चा मुख्य पाठ svapne वाचतो (सप्तमी, पुढील अर्धश्लोकातील suṣuptikāle, 'सुषुप्तीच्या वेळी', याच्याशी समांतर). मूल छापल्याप्रमाणे ठेवले आहे.</span></div>
+
+<div class="pagenav"><a href="mantra-12.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Mantra 12</span><span class="bl-mr lang-mr">मंत्र 12</span></div></a><a class="next" href="mantra-14.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Mantra 14</span><span class="bl-mr lang-mr">मंत्र 14</span></div></a></div>
+
+<div class="jayjay end deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Kaivalya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">कैवल्य उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'kaivalya-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

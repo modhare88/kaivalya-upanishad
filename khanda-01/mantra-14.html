@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Mantra 14 — Kaivalya Upaniṣad: “पुनश् च जन्मान्तरकर्मयोगात् स एव जीवः स्वपिति प्रबुद्धः । पुरत्रये क्रीडति यश् च जीवस् ततस् तु जातं…” — English and Marathi translation, word-by-word analysis and commentary. Kaivalya Upaniṣad Study.">
+<title>Mantra 14 — Kaivalya Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Kaivalya Upaniṣad Study</span><span class="bl-mr lang-mr">कैवल्य उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Kaivalya</span><span class="bl-mr lang-mr">कैवल्य</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html"><span class="bl-en lang-en">Khaṇḍa 1 — The Teaching: Renunciation and the Self in the Heart</span><span class="bl-mr lang-mr">खंड 1 — उपदेश: संन्यास आणि हृदयातील आत्मा</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Mantra 14</span><span class="bl-mr lang-mr">मंत्र 14</span></span>
+</div>
+<h1><span class="bl-en lang-en">Mantra 14</span><span class="bl-mr lang-mr">मंत्र 14</span></h1>
+<p class="meta">Khaṇḍa 1 &middot; प्रथमः खण्डः — ब्रह्मविद्योपदेशः &middot; Unit 14 of 27</p>
+<div class="pillrow"><span class="chandas"><span class="lang-mr">छंद &middot; <span class="deva">उपेन्द्रवज्रा</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Chandas &middot; Upendravajrā</span></span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">पुनश् च जन्मान्तरकर्मयोगात् स एव जीवः स्वपिति प्रबुद्धः । पुरत्रये क्रीडति यश् च जीवस् ततस् तु जातं सकलं विचित्रम्</div>
+  <div class="verse-iast">punaś ca janmāntarakarmayogāt sa eva jīvaḥ svapiti prabuddhaḥ | puratraye krīḍati yaś ca jīvas tatas tu jātaṃ sakalaṃ vicitram</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">पुनः च जन्मान्तर-कर्म-योगात् सः एव जीवः स्वपिति प्रबुद्धः । पुर-त्रये क्रीडति यः च जीवः ततः तु जातं सकलं विचित्रम् ॥</div><div class="vig-iast">punaḥ ca janmāntara-karma-yogāt saḥ eva jīvaḥ svapiti prabuddhaḥ | pura-traye krīḍati yaḥ ca jīvaḥ tataḥ tu jātaṃ sakalaṃ vicitram ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">पुनः च सः एव जीवः जन्मान्तरकर्मयोगात् स्वपिति प्रबुद्धः (भवति) । यः जीवः पुरत्रये क्रीडति, ततः तु सकलं विचित्रं जातम् ॥</div><div class="vig-iast">punaḥ ca saḥ eva jīvaḥ janmāntarakarmayogāt svapiti prabuddhaḥ (bhavati) | yaḥ jīvaḥ puratraye krīḍati, tataḥ tu sakalaṃ vicitraṃ jātam ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Then through the force of the Karmas of previous births, that Jīva again wakes up and goes to sleep. All the diversified objects (of the universe) emanate from the Jīva, who sports in the three bodies (gross, subtle and causal).</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पुन्हा, जन्मान्तरातील कर्मांच्या योगाने तोच जीव झोपतो (व) जागा होतो. जो जीव तीन पुरांमध्ये (शरीरांमध्ये) क्रीडा करतो, त्यापासूनच हे सर्व विचित्र (जग) जन्माला आले आहे.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">शङ्करानन्ददीपिका · Śaṅkarānanda&#x27;s Dīpikā</span><span class="bl-mr lang-mr">शङ्करानन्ददीपिका · शंकरानंदांची दीपिका</span></h2>
+<div class="bhashya">
+  <div class="bhashya-label"><span class="bl-en lang-en">मूलम् · the commentary in Sanskrit</span><span class="bl-mr lang-mr">मूलम् · संस्कृत भाष्य</span></div>
+  <div class="deva"><p>पुनश्च आनन्दात्म-स्वरूपं प्राप्य भूयोऽपि &#x27;जन्मान्तर-कर्म-योगात्&#x27; प्राग्भवीय—कर्मानुसारात् &#x27;स एव&#x27; आनन्दात्म-स्वरूपं प्राप्त एव सुषुप्तिं गतः, नत्वन्यः, &#x27;जीवः&#x27; प्राणविधारकः &#x27;स्वपिति&#x27; स्वप्नावस्थां गच्छति । अथवा, सुषुप्तात् &#x27;प्रबुद्धः&#x27; प्रबोधं जागरणं प्राप्तः भवतीतिशेषः ॥ इदानीं जीव-ब्रह्मणोरैक्यमाह, &#x27;पुरत्रये&#x27; स्थूल-सूक्ष्म-ज्ञानाख्ये शरीरत्रये &#x27;क्रीडति&#x27; विहरति, यश्च जीवः &#x27;चकारः&#x27; एवकारार्थः, प्रसिद्धः परमात्मैव प्राणधारकः, &#x27;ततस्तु&#x27; तस्मादेव जीवाभिन्नः, नत्वन्यः, तस्मात् &#x27;जातम्&#x27; उत्पन्नम्, &#x27;सकलं&#x27; निखिलं &#x27;विचित्रं&#x27; विविधकर्म-नाम-रूपं विश्वम् ॥ १४ ॥ &#x27;आधारं&#x27; रज्जुरिव सर्पधारा-बलीवर्द-मूत्रितत्वादेः, सकलस्य विश्वस्याधारभूतम् &#x27;आनन्दं&#x27; निरतिशयानन्द-स्वरूपम्, &#x27;अखण्ड-बोधम्&#x27; आनन्दरूपत्वेऽपि स्वयं प्रकाशैकस्वभावम् । &#x27;यस्मिन्&#x27; अखण्डबोधे &#x27;लयं&#x27; विनाशं &#x27;याति&#x27; गच्छति, पुरत्रयञ्च व्याख्यातम्, च शब्दादन्यदपि ॥</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>And again, having attained the nature of the blissful Self, once more &#x27;through the force of the karma of another birth&#x27; — in accordance with the karma of a former life — &#x27;that very one&#x27; — the very one who attained the nature of the blissful Self and entered deep sleep, and no other — &#x27;the jīva&#x27;, the sustainer of the vital breaths, &#x27;sleeps&#x27; — goes to the dream state. Or else: &#x27;awakened&#x27; from deep sleep — he becomes one who has attained awakening, the waking state; [so much] is to be supplied. Now [the text] states the oneness of the jīva and Brahman: &#x27;in the three cities&#x27; — in the three bodies named gross, subtle, and jñāna — &#x27;sports&#x27; — disports himself — the jīva; and the word &#x27;ca&#x27; has the sense of &#x27;eva&#x27; (only): the well-known Paramātman himself is the sustainer of the vital breaths. &#x27;From him&#x27; — from that very one, non-different from the jīva, and from no other — &#x27;is born&#x27; — is produced — &#x27;all this&#x27; — the whole — &#x27;varied&#x27; world, of manifold karma, name, and form. &#x27;The substrate&#x27; — as the rope [is the substrate] of the serpent-stream, the ox&#x27;s urine-stream, and so on — [he is] the substrate of the entire world; &#x27;bliss&#x27; — whose nature is unsurpassed bliss; &#x27;undivided awareness&#x27; — though of the nature of bliss, of the sole nature of self-luminosity. &#x27;Into which&#x27; — into the undivided awareness — &#x27;goes to dissolution&#x27; — goes to destruction — the three cities, already explained, and, from the word &#x27;ca&#x27;, other things as well.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>आणि पुन्हा, आनंदात्मस्वरूप प्राप्त करून, पुन्हा एकदा &#x27;जन्मान्तरकर्मयोगात्&#x27; — पूर्वजन्मीच्या कर्मानुसार — &#x27;तोच&#x27; — आनंदात्मस्वरूप प्राप्त करून सुषुप्तीत गेलेलाच, अन्य कोणी नव्हे — &#x27;जीव&#x27;, प्राणांचा विधारक, &#x27;स्वपिति&#x27; — स्वप्नावस्थेत जातो. अथवा, सुषुप्तीतून &#x27;प्रबुद्धः&#x27; — प्रबोध, जागरण प्राप्त करतो; &#x27;होतो&#x27; हे शेष म्हणून घ्यावे. आता [ग्रंथ] जीव व ब्रह्म यांचे ऐक्य सांगतो: &#x27;पुरत्रयात&#x27; — स्थूल, सूक्ष्म व ज्ञान नावाच्या शरीरत्रयात — &#x27;क्रीडति&#x27; — विहार करतो — जो जीव; आणि &#x27;च&#x27;कार एवकारार्थी आहे: प्रसिद्ध परमात्माच प्राणधारक आहे. &#x27;ततस्तु&#x27; — जीवाहून अभिन्न असलेल्या त्याच्यापासूनच, अन्यापासून नव्हे — &#x27;जातम्&#x27; — उत्पन्न झाले — &#x27;सकलं&#x27; — संपूर्ण — &#x27;विचित्रं&#x27; — विविध कर्म, नाम व रूप यांनी युक्त — विश्व. &#x27;आधारं&#x27; — दोरी जशी सर्पधारा, बलीवर्दाचा मूत्रप्रवाह इत्यादींचा [आधार], तसा संपूर्ण विश्वाचा आधारभूत; &#x27;आनन्दं&#x27; — निरतिशय आनंदस्वरूप; &#x27;अखण्डबोधम्&#x27; — आनंदरूप असूनही स्वयंप्रकाश हेच एकमेव स्वभाव असलेला. &#x27;यस्मिन्&#x27; — त्या अखंड बोधात — &#x27;लयं&#x27; — विनाश — &#x27;याति&#x27; — पावते — पुरत्रय, ज्याचे व्याख्यान झाले आहे, आणि &#x27;च&#x27; शब्दामुळे इतरही [सर्व].</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पुनः</span>
+    <span class="word-iast">punaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable</span><span class="bl-mr lang-mr">अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: punaś</span><span class="bl-mr lang-mr">या मंत्रात: punaś</span></div>
+  <p class="word-meaning lang-en">again (Dīpikā: bhūyo &#x27;pi)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुन्हा (दीपिका: भूयोऽपि)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable</span><span class="bl-mr lang-mr">अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: ca</span><span class="bl-mr lang-mr">या मंत्रात: ca</span></div>
+  <p class="word-meaning lang-en">and (Dīpikā: in the second occurrence, with the sense of eva)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि (दुसऱ्या प्रयोगात &#x27;एव&#x27; अर्थाचा, दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जन्मान्तरकर्मयोगात्</span>
+    <span class="word-iast">janmāntarakarmayogāt</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">abl. sg. m., compound janmāntara-karma-yoga</span><span class="bl-mr lang-mr">पंचमी एकवचन पुल्लिंगी, समास janmāntara-karma-yoga</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: janmāntarakarmayogāt</span><span class="bl-mr lang-mr">या मंत्रात: janmāntarakarmayogāt</span></div>
+  <p class="word-meaning lang-en">through the conjunction with the karma of other births — in accordance with deeds done in former births (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जन्मान्तरकर्मांच्या योगामुळे — पूर्वजन्मी केलेल्या कर्मांनुसार (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सः</span>
+    <span class="word-iast">saḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m. of tad</span><span class="bl-mr lang-mr">tad चे प्रथमा एकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: sa</span><span class="bl-mr lang-mr">या मंत्रात: sa</span></div>
+  <p class="word-meaning lang-en">that — the very one who had reached the bliss-self (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो — आनन्दात्मस्वरूपाला पोहोचलेलाच (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एव</span>
+    <span class="word-iast">eva</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable</span><span class="bl-mr lang-mr">अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: eva</span><span class="bl-mr lang-mr">या मंत्रात: eva</span></div>
+  <p class="word-meaning lang-en">alone, the very — and not another (Dīpikā: na tv anyaḥ)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>च — तोच, अन्य नव्हे (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जीवः</span>
+    <span class="word-iast">jīvaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m.</span><span class="bl-mr lang-mr">प्रथमा एकवचन पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: jīvaḥ</span><span class="bl-mr lang-mr">या मंत्रात: jīvaḥ</span></div>
+  <p class="word-meaning lang-en">the jīva — the sustainer of the breaths (Dīpikā: prāṇa-vidhārakaḥ)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जीव — प्राणांचा विधारक (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्वपिति</span>
+    <span class="word-iast">svapiti</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pres. 3rd sg. of √svap</span><span class="bl-mr lang-mr">√svap चे वर्तमानकाळ तृतीय पुरुष एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: svapiti</span><span class="bl-mr lang-mr">या मंत्रात: svapiti</span></div>
+  <p class="word-meaning lang-en">sleeps — goes to the dream state; or, read with the next word disjoined, wakes from deep sleep (Dīpikā gives both readings)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>झोपतो — स्वप्नावस्थेला जातो; किंवा पुढील शब्द वेगळा घेऊन, सुषुप्तीतून जागतो (दीपिका दोन्ही अर्थ देते)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रबुद्धः</span>
+    <span class="word-iast">prabuddhaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m., past pass. part. of pra-√budh</span><span class="bl-mr lang-mr">pra-√budh चे प्रथमा एकवचन पुल्लिंगी, भूतकाळ कर्मणि भाग रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: prabuddhaḥ</span><span class="bl-mr lang-mr">या मंत्रात: prabuddhaḥ</span></div>
+  <p class="word-meaning lang-en">awakened — having reached waking (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जागा झालेला — जागरणाला प्राप्त (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पुरत्रये</span>
+    <span class="word-iast">puratraye</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">loc. sg. n., compound pura-traya</span><span class="bl-mr lang-mr">सप्तमी एकवचन नपुंसकलिंगी, समास pura-traya</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: puratraye</span><span class="bl-mr lang-mr">या मंत्रात: puratraye</span></div>
+  <p class="word-meaning lang-en">in the three cities — the three bodies named gross, subtle and knowledge (causal) (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तीन पुरांमध्ये — स्थूल, सूक्ष्म व ज्ञान नावाची तीन शरीरे (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">क्रीडति</span>
+    <span class="word-iast">krīḍati</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pres. 3rd sg. of √krīḍ</span><span class="bl-mr lang-mr">√krīḍ चे वर्तमानकाळ तृतीय पुरुष एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: krīḍati</span><span class="bl-mr lang-mr">या मंत्रात: krīḍati</span></div>
+  <p class="word-meaning lang-en">sports, ranges (Dīpikā: viharati)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>क्रीडा करतो, विहरतो (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यः</span>
+    <span class="word-iast">yaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m. of yad</span><span class="bl-mr lang-mr">yad चे प्रथमा एकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: yaś</span><span class="bl-mr lang-mr">या मंत्रात: yaś</span></div>
+  <p class="word-meaning lang-en">who — the well-known one: the Paramātman himself as sustainer of the breath (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जो — प्रसिद्ध: प्राणधारक परमात्माच (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ततः</span>
+    <span class="word-iast">tataḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable (abl. of tad)</span><span class="bl-mr lang-mr">अव्यय (पंचमी tad चे)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: tatas</span><span class="bl-mr lang-mr">या मंत्रात: tatas</span></div>
+  <p class="word-meaning lang-en">from him — from the one not different from the jīva (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्यापासून — जीवाहून अभिन्न असलेल्यापासून (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तु</span>
+    <span class="word-iast">tu</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable</span><span class="bl-mr lang-mr">अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: tu</span><span class="bl-mr lang-mr">या मंत्रात: tu</span></div>
+  <p class="word-meaning lang-en">indeed — and from no other (Dīpikā: na tv anyaḥ)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तर — आणि अन्य कोणापासून नव्हे (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जातम्</span>
+    <span class="word-iast">jātam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n., past pass. part. of √jan</span><span class="bl-mr lang-mr">√jan चे प्रथमा एकवचन नपुंसकलिंगी, भूतकाळ कर्मणि भाग रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: jātaṃ</span><span class="bl-mr lang-mr">या मंत्रात: jātaṃ</span></div>
+  <p class="word-meaning lang-en">born, produced (Dīpikā: utpannam)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जन्मलेले, उत्पन्न (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सकलम्</span>
+    <span class="word-iast">sakalam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n. of sakala</span><span class="bl-mr lang-mr">sakala चे प्रथमा एकवचन नपुंसकलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: sakalaṃ</span><span class="bl-mr lang-mr">या मंत्रात: sakalaṃ</span></div>
+  <p class="word-meaning lang-en">the whole (Dīpikā: nikhilam)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व, निखिल (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विचित्रम्</span>
+    <span class="word-iast">vicitram</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n.</span><span class="bl-mr lang-mr">प्रथमा एकवचन नपुंसकलिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: vicitraṃ</span><span class="bl-mr lang-mr">या मंत्रात: vicitraṃ</span></div>
+  <p class="word-meaning lang-en">the variegated — the world of manifold karma, name and form (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विचित्र — विविध कर्म-नाम-रूपांचे विश्व (दीपिका)</p>
+
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The wheel turns by karma: having reached his own bliss-form, the very same jīva — and no other — sleeps again and wakes again, in accordance with the deeds done in former births; the Dīpikā lets the line be read either way, dream following deep sleep, or waking out of it. Then the verse pivots to identity: the jīva who sports in the three cities — the gross, the subtle and the knowledge-named causal body — is, the gloss insists, the well-known Paramātman himself as sustainer of the breath; and from him, who is not different from the jīva, and from no other, this whole variegated world of manifold karma, name and form is born.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चक्र कर्माने फिरते: स्वतःच्या आनन्दस्वरूपाला पोहोचूनही तोच जीव — अन्य कोणी नव्हे — पूर्वजन्मांच्या कर्मांनुसार पुन्हा झोपतो व पुन्हा जागतो; दीपिका हे वाक्य दोन्ही प्रकारे वाचू देते, सुषुप्तीनंतर स्वप्न किंवा तिच्यातून जागरण. मग श्लोक तादात्म्याकडे वळतो: तीन पुरांमध्ये — स्थूल, सूक्ष्म व ज्ञान नावाच्या कारणशरीरात — क्रीडा करणारा जीव हा, दीपिका ठामपणे म्हणते, प्राणधारक म्हणून प्रसिद्ध परमात्माच आहे; आणि त्याच्यापासूनच, जो जीवाहून अभिन्न आहे — अन्य कोणापासून नव्हे — हे नानाविध कर्म-नाम-रूपांचे संपूर्ण विचित्र जग जन्माला आले आहे.</p></div>
+
+
+<div class="recnote"><b><span class="bl-en lang-en">Textual note.</span><span class="bl-mr lang-mr">पाठविषयक टीप.</span></b> <span class="bl-en lang-en">Śaṅkarānanda&#x27;s Dīpikā glosses the next hemistich (14*) inside this same segment — in the print the 14* gloss closes with a bare ॥, without a verse number — so the whole segment is printed in full on both this page and the Mantra 14* page.</span><span class="bl-mr lang-mr">शंकरानंदांची दीपिका पुढील अर्धश्लोकावर (14*) याच खंडात टीका करते — मुद्रणात 14* ची टीका श्लोकक्रमांकाशिवाय नुसत्या ॥ ने संपते — म्हणून संपूर्ण खंड या पानावर आणि मंत्र 14* च्या पानावर पूर्ण छापला आहे.</span></div>
+
+<div class="pagenav"><a href="mantra-13.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Mantra 13</span><span class="bl-mr lang-mr">मंत्र 13</span></div></a><a class="next" href="mantra-15.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Mantra 14*</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Kaivalya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">कैवल्य उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'kaivalya-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khaṇḍa 2 — The Vision and the Fruit: &#x27;I Am All This&#x27; and Kaivalya — Kaivalya Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Kaivalya Upaniṣad Study</span><span class="bl-mr lang-mr">कैवल्य उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Kaivalya</span><span class="bl-mr lang-mr">कैवल्य</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Khaṇḍa 2 — The Vision and the Fruit: &#x27;I Am All This&#x27; and Kaivalya</span><span class="bl-mr lang-mr">खंड 2 — दर्शन आणि फळ: 'हे सर्व मीच आहे' आणि कैवल्य</span></span>
+</div>
+<h1><span class="bl-en lang-en">Khaṇḍa 2 — The Vision and the Fruit: &#x27;I Am All This&#x27; and Kaivalya</span><span class="bl-mr lang-mr">खंड 2 — दर्शन आणि फळ: 'हे सर्व मीच आहे' आणि कैवल्य</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">द्वितीयः खण्डः — कैवल्यफलम्</div>
+<p class="meta"><span class="bl-en lang-en">The Self declares itself as all beings and the manifold world, smaller than the small and likewise great; the constituents (kalās) of the person dissolve into it; by this knowledge the ocean of saṃsāra is destroyed and the state of kaivalya attained — and the phalaśruti on studying the Śatarudriya · Mantras 20–24 and 23*, and the Phalaśruti (library units 21–27) · 6 mantras + the phalaśruti</span><span class="bl-mr lang-mr">आत्मा स्वतःला सर्व भूते आणि विविध जग म्हणून घोषित करतो, अणूहून लहान आणि तसाच महान; पुरुषाच्या कला त्यात विलीन होतात; या ज्ञानाने संसारसागर नष्ट होतो आणि कैवल्य प्राप्त होते — आणि शतरुद्रीयाच्या अध्ययनाची फलश्रुती · मंत्र 20–24 आणि 23*, व फलश्रुती (ग्रंथालय एकके 21–27) · 6 मंत्र + फलश्रुती</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>The second khaṇḍa is short, and it speaks in the first person throughout. What the first khaṇḍa taught as meditation, the second states as identity: &#x27;Smaller than the small am I, and likewise great; I am this manifold universe, the ancient Puruṣa, the Lord, golden, of Śiva&#x27;s form.&#x27; The Self that was hidden in the heart&#x27;s cave is now every being and every world: without hands it acts, without eyes it sees, without ears it hears, and there is no knower of it, for it is the knower in all. Then the movement reverses: as the constituents of the person — the kalās — arose from the Self, so they dissolve back into it, and the text closes with the fruit of the whole teaching. By the knowledge given here, says the last verse, the ocean of saṃsāra is destroyed, and the one who has known Him thus attains the state of kaivalya — the aloneness that gives the Upaniṣad its name. The prose phalaśruti that follows ties the teaching to its practice: the study of the Śatarudriya, and the purifications it works.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>दुसरा खंड लहान आहे, आणि तो संपूर्ण प्रथमपुरुषात बोलतो. पहिल्या खंडाने ध्यान म्हणून शिकवले ते दुसरा तादात्म्य म्हणून सांगतो: &#x27;अणूहून लहान मी आहे, आणि तसाच महान; मी हे वैविध्यपूर्ण विश्व आहे, पुरातन पुरुष, ईश्वर, हिरण्मय, शिवरूप.&#x27; हृदयगुहेत लपलेला आत्मा आता प्रत्येक भूत व प्रत्येक लोक आहे: हातांशिवाय तो करतो, डोळ्यांशिवाय पाहतो, कानांशिवाय ऐकतो, आणि त्याला जाणणारा कोणी नाही, कारण तो सर्वांमध्ये जाणणारा आहे. मग गती उलटते: पुरुषाचे घटक — कला — जसे आत्म्यापासून उद्भवले तसे ते त्यातच परत लीन होतात, आणि ग्रंथ संपूर्ण शिक्षणाच्या फलाने संपतो. येथे दिलेल्या ज्ञानाने, शेवटचा श्लोक म्हणतो, संसारसागर नष्ट होतो, आणि ज्याने त्याला असे जाणले तो कैवल्यपदाला पोहोचतो — जे एकाकीपण उपनिषदाला त्याचे नाव देते. त्यानंतरची गद्य फलश्रुती शिक्षणाला त्याच्या साधनेशी बांधते: शतरुद्रियाचे अध्ययन, आणि ते घडवते त्या शुद्धी.</p></div>
+<ul class="themes lang-en"><li>&#x27;Smaller than the small am I, and likewise great; I am this manifold universe, the ancient Puruṣa, the Lord, golden, of Śiva&#x27;s form&#x27; (20)</li><li>Without hands or feet, of unthinkable power: &#x27;I see without eyes, I hear without ears — and there is no knower of me&#x27; (21)</li><li>The Self as every being and every state, beyond birth and beyond the pairs of opposites (22–23)</li><li>The dissolution of the kalās: the constituents of the person resolve into the Self from which they arose, as the Dīpikā&#x27;s list spells out (23–23*)</li><li>The fruit: &#x27;By this he obtains the knowledge that destroys the ocean of saṃsāra; having known Him thus, he attains the state of kaivalya&#x27; (24)</li><li>The phalaśruti: who studies the Śatarudriya is purified by fire, by wind and in himself, freed from liquor, gold-theft, brahmin-murder and deed done and undone, and becomes one beyond the āśramas</li></ul><ul class="themes lang-mr"><li>&#x27;अणूहून लहान मी आहे, आणि तसाच महान; मी हे वैविध्यपूर्ण विश्व आहे, पुरातन पुरुष, ईश्वर, हिरण्मय, शिवरूप&#x27; (20)</li><li>हातपायांशिवाय, अचिंत्य शक्तीचा: &#x27;मी डोळ्यांशिवाय पाहतो, कानांशिवाय ऐकतो — आणि मला जाणणारा कोणी नाही&#x27; (21)</li><li>प्रत्येक भूत व प्रत्येक अवस्था म्हणून आत्मा, जन्माच्या व द्वंद्वांच्या पलीकडे (22–23)</li><li>कलांचा लय: पुरुषाचे घटक ज्या आत्म्यापासून उद्भवले त्यातच विलीन होतात, जसे दीपिकेची यादी स्पष्ट करते (23–23*)</li><li>फल: &#x27;याद्वारे त्याला संसारसागर नष्ट करणारे ज्ञान मिळते; त्याला असे जाणून तो कैवल्यपदाला पोहोचतो&#x27; (24)</li><li>फलश्रुती: जो शतरुद्रियाचे अध्ययन करतो तो अग्नीने, वायूने व स्वतःत शुद्ध होतो, मद्यपान, सुवर्णचोरी, ब्रह्महत्या व केलेल्या व न केलेल्या कर्मांपासून मुक्त होतो, आणि आश्रमांच्या पलीकडचा बनतो</li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Metres in this khaṇḍa</span><span class="bl-mr lang-mr">या खण्डातील छंद</span></h2><ul><li><a href="mantra-22.html"><span class="deva">उपजाति</span> &middot; Upajāti &mdash; 11 &times; 4 &middot; 3 mantras</a></li><li><a href="mantra-21.html"><span class="deva">त्रिष्टुभ्</span> &middot; Triṣṭubh &mdash; 11 &times; 4 &middot; 1 mantra</a></li><li>Held &mdash; no pill yet &middot; 2 mantras</li></ul><p class="meta"><a href="../chandas.html"><span class="bl-en lang-en">All metres in the Kaivalya Upaniṣad →</span><span class="bl-mr lang-mr">कैवल्य उपनिषदातील सर्व छंद →</span></a></p></div>
+<h2><span class="bl-en lang-en">Mantras and the Phalaśruti</span><span class="bl-mr lang-mr">मंत्र आणि फलश्रुती</span></h2>
+
+<a class="verse-link" href="mantra-21.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 20</span><span class="bl-mr lang-mr">मंत्र 20</span></span>
+  <span><span class="deva verse-first">अणोर् अणियान् अहम् एव तद्वन् महान् अहं विश्वम् अहं विचित्रम् । पुरातनो ऽहं पुरुषो ऽहम् ईशो हिरण्मयो ऽहं शिवरूपम् अस्मि</span></span>
+</a>
+<a class="verse-link" href="mantra-22.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 21</span><span class="bl-mr lang-mr">मंत्र 21</span></span>
+  <span><span class="deva verse-first">अपाणिपादो ऽहम् अचिन्त्यशक्तिः पश्याम्य् अचक्षुः स शृणोम्य् अकर्णः । अहं विजानामि विविक्तरूपो न चास्ति वेत्ता मम चित् सदाहम्</span></span>
+</a>
+<a class="verse-link" href="mantra-23.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 22</span><span class="bl-mr lang-mr">मंत्र 22</span></span>
+  <span><span class="deva verse-first">वेदैर् अनेकैर् अहम् एव वेद्यो वेदान्तकृद् वेदविद् एव चाहम् । न पुण्यपापे मम नास्ति नाशो न जन्म देहेन्द्रियबुद्धिर् अस्ति</span></span>
+</a>
+<a class="verse-link" href="mantra-24.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 23</span><span class="bl-mr lang-mr">मंत्र 23</span></span>
+  <span><span class="deva verse-first">न भूमिर् आपो न च वह्निर् अस्ति न चानिलो मे ऽस्ति न चाम्बरं च । एवं विदित्वा परमात्मरूपं गुहाशयं निष्कलम् अद्वितीयम्</span></span>
+</a>
+<a class="verse-link" href="mantra-25.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 23*</span><span class="bl-mr lang-mr">मंत्र 23*</span></span>
+  <span><span class="deva verse-first">समस्तसाक्षिं सदसद्विहीनं प्रयाति शुद्धं परमात्मरूपम्</span></span>
+</a>
+<a class="verse-link" href="mantra-26.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 24</span><span class="bl-mr lang-mr">मंत्र 24</span></span>
+  <span><span class="deva verse-first">अनेन ज्ञानम् आप्नोति संसारार्णवनाशनम् । तस्माद् एवं विदित्वैनं कैवल्यं पदम् अश्नुते । कैवल्यं पदम् अश्नुते</span></span>
+</a>
+<a class="verse-link" href="phalashruti.html">
+  <span class="verse-num">Phalaśruti</span>
+  <span><span class="deva verse-first">यः शतरूद्रीयम् अधीते सो ऽग्निपूतो भवति स वायुपूतो भवति, स आत्मपूतो भवति स सुरापानात् पूतो भवति स ब्रह्महत्यात्पूतो भवति स सुवर्णस्तेयात् पूतो भवति स कृत्याकृत्यात् पूतो भवति तस्माद् अविमुक्तम् आश्रितो भवत्य् आश्रमी सर्वदा सकृद् वा जपेत्</span></span>
+</a>
+<div class="pagenav"><a href="../khanda-01/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous khaṇḍa</span><span class="bl-mr lang-mr">← मागील खण्ड</span></div><div><span class="bl-en lang-en">Khaṇḍa 1 — The Teaching: Renunciation and the Self in the Heart</span><span class="bl-mr lang-mr">खंड 1 — उपदेश: संन्यास आणि हृदयातील आत्मा</span></div></a><a class="next" href="../index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Kaivalya library</span><span class="bl-mr lang-mr">कैवल्य उपनिषद ग्रंथालय</span></div></a></div>
+
+<div class="jayjay end deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Kaivalya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">कैवल्य उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'kaivalya-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

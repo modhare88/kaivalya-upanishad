@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Mantra 11 — Kaivalya Upaniṣad: “आत्मानम् अरणिं कृत्वा प्रणवं चोत्तरारणिम् । ज्ञाननिर्मथनाभ्यासात् पापं दहति पण्डितः” — English and Marathi translation, word-by-word analysis and commentary. Kaivalya Upaniṣad Study.">
+<title>Mantra 11 — Kaivalya Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Kaivalya Upaniṣad Study</span><span class="bl-mr lang-mr">कैवल्य उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Kaivalya</span><span class="bl-mr lang-mr">कैवल्य</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html"><span class="bl-en lang-en">Khaṇḍa 1 — The Teaching: Renunciation and the Self in the Heart</span><span class="bl-mr lang-mr">खंड 1 — उपदेश: संन्यास आणि हृदयातील आत्मा</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Mantra 11</span><span class="bl-mr lang-mr">मंत्र 11</span></span>
+</div>
+<h1><span class="bl-en lang-en">Mantra 11</span><span class="bl-mr lang-mr">मंत्र 11</span></h1>
+<p class="meta">Khaṇḍa 1 &middot; प्रथमः खण्डः — ब्रह्मविद्योपदेशः &middot; Unit 11 of 27</p>
+<div class="pillrow"><span class="chandas"><span class="lang-mr">छंद &middot; <span class="deva">अनुष्टुभ्</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Chandas &middot; Anuṣṭubh</span></span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">आत्मानम् अरणिं कृत्वा प्रणवं चोत्तरारणिम् । ज्ञाननिर्मथनाभ्यासात् पापं दहति पण्डितः</div>
+  <div class="verse-iast">ātmānam araṇiṃ kṛtvā praṇavaṃ cottarāraṇim | jñānanirmathanābhyāsāt pāpaṃ dahati paṇḍitaḥ</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">आत्मानम् अरणिं कृत्वा प्रणवं च उत्तर-अरणिम् । ज्ञान-निर्मथन-अभ्यासात् पापं दहति पण्डितः ॥</div><div class="vig-iast">ātmānam araṇiṃ kṛtvā praṇavaṃ ca uttara-araṇim | jñāna-nirmathana-abhyāsāt pāpaṃ dahati paṇḍitaḥ ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">पण्डितः आत्मानम् अरणिं प्रणवं च उत्तरारणिं कृत्वा ज्ञाननिर्मथनाभ्यासात् पापं दहति ॥</div><div class="vig-iast">paṇḍitaḥ ātmānam araṇiṃ praṇavaṃ ca uttarāraṇiṃ kṛtvā jñānanirmathanābhyāsāt pāpaṃ dahati ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Having constituted his body an Araṇi (the lower attritional piece of wood) and Praṇava (Om), the upper Araṇi, a wise man burns Ajñāna by the churning of meditation.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>आत्म्याला (अन्तःकरणाला) खालची अरणी आणि प्रणवाला (ॐकाराला) वरची अरणी करून, ज्ञाननिर्मथनाच्या अभ्यासाने पण्डित (ज्ञानी) पापाला जाळतो.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">शङ्करानन्ददीपिका · Śaṅkarānanda&#x27;s Dīpikā</span><span class="bl-mr lang-mr">शङ्करानन्ददीपिका · शंकरानंदांची दीपिका</span></h2>
+<div class="bhashya">
+  <div class="bhashya-label"><span class="bl-en lang-en">मूलम् · the commentary in Sanskrit</span><span class="bl-mr lang-mr">मूलम् · संस्कृत भाष्य</span></div>
+  <div class="deva"><p>&#x27;आत्मानम्&#x27; अन्तःकरणम् &#x27;अरणिं&#x27; वह्निजनकं मन्त्र-संस्कृतं काष्ठं &#x27;कृत्वा&#x27; अग्नौ निधाय अधरारणित्वेन चिन्तयित्वेत्यर्थः । &#x27;प्रणवम्&#x27; ओङ्कारम् उत्तरारणिमपि, &#x27;चकारः&#x27; कृत्वेत्येतदनुषङ्गार्थः । &#x27;ज्ञान-निर्मथनाभ्यासात्&#x27; ज्ञानस्य सर्वात्मकोऽहमस्मीत्येवं रूपस्य &#x27;निर्मथनं&#x27; (१) युक्तिभिर्विलोडनं, तस्य &#x27;अभ्यासः&#x27; आवृत्तिरूपः, ज्ञान-निर्मथनाभ्यासः, तस्मात्, उत्पन्नेनाहं ब्रह्मास्मीति साक्षात्काराग्निना &#x27;पाशम्&#x27; आत्मनो बन्धनरूपम् अज्ञानरज्जु-रचितम् अहमादिग्रन्थिं &#x27;दहति&#x27; भस्मीकरोति, &#x27;पण्डितः&#x27; पण्डा अहं ब्रह्मास्मीति बुद्धिः, ताम् &#x27;इतः&#x27; प्राप्तः पण्डितः ॥ ११ ॥</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>&#x27;Ātmānam&#x27; — the inner organ; &#x27;araṇim&#x27; — the fire-producing wood, consecrated by mantra; &#x27;kṛtvā&#x27; — having placed [it] in the fire, that is, having contemplated it as the lower araṇi. &#x27;Praṇavam&#x27; — the Oṁkāra — as the upper araṇi also; the word &#x27;ca&#x27; serves to carry over [the word] &quot;having made&quot;. &#x27;Jñāna-nirmathanābhyāsāt&#x27; — nirmathana (churning) of jñāna — of the knowledge in the form &quot;I am the Self of all&quot; — is its agitation by means of reasonings; its abhyāsa is its repetition; from that practice of churning knowledge — by the fire of the direct realisation &quot;I am Brahman&quot; arisen from it — &#x27;pāśam&#x27; — the noose: the knot of &quot;I&quot; and so on, fashioned by the rope of ignorance, which is the Self&#x27;s bondage in form; &#x27;dahati&#x27; — he burns to ashes; &#x27;paṇḍitaḥ&#x27; — paṇḍā is the cognition &quot;I am Brahman&quot;; one who has attained that is a paṇḍita.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>‘आत्मानं’ — अंतःकरणाला; ‘अरणिं’ — अग्नी उत्पन्न करणारे, मंत्राने संस्कारित केलेले काष्ठ; ‘कृत्वा’ — अग्नीत ठेवून, म्हणजे त्याला अधरारणी म्हणून चिंतन करून. ‘प्रणवं’ — ओंकाराला — उत्तरारणी म्हणून देखील; ‘च’ हा शब्द &quot;करून&quot; हा शब्द पुढे नेण्यासाठी आहे. ‘ज्ञान-निर्मथनाभ्यासात्’ — ज्ञानाचे निर्मथन — &quot;मी सर्वांचा आत्मा आहे&quot; या रूपाच्या ज्ञानाचे — म्हणजे युक्तींनी त्याचे विलोडन; त्याचा अभ्यास म्हणजे त्याची आवृत्ती; ज्ञानाच्या त्या निर्मथनाभ्यासापासून — त्यापासून उत्पन्न झालेल्या &quot;मी ब्रह्म आहे&quot; या साक्षात्काररूपी अग्नीने — ‘पाशं’ — पाशाला: अज्ञानरूपी दोरीने बनवलेली, आत्म्याच्या बंधनरूप असलेली &quot;मी&quot; इत्यादींची गाठ; ‘दहति’ — तो जाळून भस्म करतो; ‘पण्डितः’ — पण्डा म्हणजे &quot;मी ब्रह्म आहे&quot; ही बुद्धी; ती ज्याला प्राप्त झाली तो पण्डित.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आत्मानम्</span>
+    <span class="word-iast">ātmānam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. m. of ātman</span><span class="bl-mr lang-mr">ātman चे द्वितीया एकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: ātmānam</span><span class="bl-mr lang-mr">या मंत्रात: ātmānam</span></div>
+  <p class="word-meaning lang-en">the self — here, the inner organ (Dīpikā: antaḥkaraṇam)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा — येथे अन्तःकरण (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अरणिम्</span>
+    <span class="word-iast">araṇim</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. f.</span><span class="bl-mr lang-mr">द्वितीया एकवचन स्त्रीलिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: araṇiṃ</span><span class="bl-mr lang-mr">या मंत्रात: araṇiṃ</span></div>
+  <p class="word-meaning lang-en">the lower fire-stick — the mantra-sanctified wood that generates fire (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अरणी — अग्निजनक, मंत्रसंस्कृत काष्ठ (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कृत्वा</span>
+    <span class="word-iast">kṛtvā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">gerund of √kṛ</span><span class="bl-mr lang-mr">√kṛ चे पूर्वकालवाचक धातुसाधित</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: kṛtvā</span><span class="bl-mr lang-mr">या मंत्रात: kṛtvā</span></div>
+  <p class="word-meaning lang-en">having made — having placed it in the fire, i.e. having contemplated it as the lower araṇi (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>करून — अधरारणी म्हणून चिन्तन करून (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रणवम्</span>
+    <span class="word-iast">praṇavam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. m.</span><span class="bl-mr lang-mr">द्वितीया एकवचन पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: praṇavaṃ</span><span class="bl-mr lang-mr">या मंत्रात: praṇavaṃ</span></div>
+  <p class="word-meaning lang-en">the praṇava — Om (Dīpikā: oṅkāram)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रणव — ॐकार (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable</span><span class="bl-mr lang-mr">अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: cottarāraṇim</span><span class="bl-mr lang-mr">या मंत्रात: cottarāraṇim</span></div>
+  <p class="word-meaning lang-en">and — carrying &#x27;having made&#x27; over to the praṇava as well (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि — &#x27;करून&#x27; चा प्रणवाशीही अनुषंग (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उत्तरारणिम्</span>
+    <span class="word-iast">uttarāraṇim</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. f., compound uttara-araṇi</span><span class="bl-mr lang-mr">द्वितीया एकवचन स्त्रीलिंगी, समास uttara-araṇi</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: cottarāraṇim</span><span class="bl-mr lang-mr">या मंत्रात: cottarāraṇim</span></div>
+  <p class="word-meaning lang-en">the upper fire-stick (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उत्तरारणी — वरची अरणी (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ज्ञाननिर्मथनाभ्यासात्</span>
+    <span class="word-iast">jñānanirmathanābhyāsāt</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">abl. sg. m., compound jñāna-nirmathana-abhyāsa</span><span class="bl-mr lang-mr">पंचमी एकवचन पुल्लिंगी, समास jñāna-nirmathana-abhyāsa</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: jñānanirmathanābhyāsāt</span><span class="bl-mr lang-mr">या मंत्रात: jñānanirmathanābhyāsāt</span></div>
+  <p class="word-meaning lang-en">from the repeated churning of knowledge — the churning of the knowledge &#x27;I am all&#x27; by reasoning, its repetition (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञाननिर्मथनाच्या अभ्यासामुळे — &#x27;मी सर्व आहे&#x27; या ज्ञानाचे युक्तींनी विलोडन व त्याची आवृत्ती (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पापम्</span>
+    <span class="word-iast">pāpam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. n.</span><span class="bl-mr lang-mr">द्वितीया एकवचन नपुंसकलिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: pāpaṃ</span><span class="bl-mr lang-mr">या मंत्रात: pāpaṃ</span></div>
+  <p class="word-meaning lang-en">sin — so the printed text; the Dīpikā&#x27;s lemma is pāśam, &#x27;the bond&#x27;: the knot of &#x27;I&#x27; and the rest, fashioned by the rope of ignorance (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाप — मुद्रित पाठ; दीपिकेचा पाठ &#x27;पाशम्&#x27;: अज्ञानरज्जूने रचलेली अहंकारादी ग्रंथी (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दहति</span>
+    <span class="word-iast">dahati</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pres. 3rd sg. of √dah</span><span class="bl-mr lang-mr">√dah चे वर्तमानकाळ तृतीय पुरुष एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: dahati</span><span class="bl-mr lang-mr">या मंत्रात: dahati</span></div>
+  <p class="word-meaning lang-en">burns — reduces to ashes in the fire of the realisation &#x27;I am Brahman&#x27; (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जाळतो — &#x27;मी ब्रह्म आहे&#x27; या साक्षात्काराग्नीत भस्म करतो (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पण्डितः</span>
+    <span class="word-iast">paṇḍitaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m.</span><span class="bl-mr lang-mr">प्रथमा एकवचन पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: paṇḍitaḥ</span><span class="bl-mr lang-mr">या मंत्रात: paṇḍitaḥ</span></div>
+  <p class="word-meaning lang-en">the wise one — who has reached paṇḍā, the wisdom &#x27;I am Brahman&#x27; (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पण्डित — &#x27;मी ब्रह्म आहे&#x27; ही बुद्धी (पण्डा) प्राप्त झालेला (दीपिका)</p>
+
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>When the seeing of the previous verse does not arise of itself, this verse gives the means of producing it — so the Dīpikā introduces it. As fire is churned out of two fire-sticks, the wise one makes the self — glossed as the inner organ — the lower araṇi and the praṇava, Om, the upper araṇi, and by the repeated churning of knowledge — reasoning that works over the knowledge &#x27;I am all&#x27; again and again — the fire of the direct realisation &#x27;I am Brahman&#x27; is kindled. In that fire he burns pāpam — the Dīpikā&#x27;s lemma reads pāśam, the bond: the knot of &#x27;I&#x27; and the rest, fashioned by the rope of ignorance. The paṇḍita is defined by the wisdom he has reached: paṇḍā, the knowledge &#x27;I am Brahman&#x27;.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मागील श्लोकातील दर्शन स्वतःहून उत्पन्न झाले नाही, तर हा श्लोक ते उत्पन्न करण्याचा उपाय सांगतो — अशी दीपिकेची प्रस्तावना आहे. दोन अरणींच्या मंथनाने अग्नी निर्माण होतो, तसा ज्ञानी आत्म्याला — दीपिकेनुसार अन्तःकरणाला — खालची अरणी आणि प्रणवाला, ॐकाराला, वरची अरणी करतो, आणि ज्ञाननिर्मथनाच्या अभ्यासाने — &#x27;मी सर्व आहे&#x27; या ज्ञानाचे युक्तींनी वारंवार विलोडन करण्याने — &#x27;मी ब्रह्म आहे&#x27; या साक्षात्काररूपी अग्नी प्रज्वलित होतो. त्या अग्नीत तो पापाला जाळतो — दीपिकेचा पाठ &#x27;पाशम्&#x27; आहे: अज्ञानरज्जूने रचलेली अहंकारादी ग्रंथी, म्हणजे बंध. पण्डित म्हणजे ज्या बुद्धीला &#x27;मी ब्रह्म आहे&#x27; हे ज्ञान प्राप्त झाले तो.</p></div>
+
+
+<div class="recnote"><b><span class="bl-en lang-en">Textual note.</span><span class="bl-mr lang-mr">पाठविषयक टीप.</span></b> <span class="bl-en lang-en">Both witnesses print pāpaṃ in the main text and carry pāśaṃ (&#x27;the bond&#x27;) in the apparatus. The mūla stands as printed (pāpaṃ). Śaṅkarānanda&#x27;s Dīpikā quotes the lemma as pāśam and glosses it as the bond of the Self, fashioned by the rope of ignorance (ajñānarajju-racita). Aiyar paraphrases here (&#x27;burns Ajñāna&#x27;) and gives no evidence for either reading. Editor&#x27;s note (1872): in the other Dīpikā (Nārāyaṇa&#x27;s), at nirmathanam the reading is &#x27;मन्या निर्मथनं&#x27; (manyā nirmathanam), as printed.</span><span class="bl-mr lang-mr">दोन्ही साक्षीपाठ मुख्य पाठात pāpaṃ छापतात आणि पाठटिपांत pāśaṃ (&#x27;बंध&#x27;) देतात. मूल छापल्याप्रमाणे (pāpaṃ) ठेवले आहे. शंकरानंदांची दीपिका pāśam हे प्रतीक घेते आणि अज्ञानरूपी दोरीने बनलेला आत्म्याचा बंध (ajñānarajju-racita) असा अर्थ करते. अय्यर येथे भावानुवाद देतात (&#x27;अज्ञान जाळतो&#x27;) आणि कोणत्याही पाठाला पुरावा देत नाहीत. संपादकीय टीप (1872): दुसऱ्या (नारायणाच्या) दीपिकेत nirmathanam येथे &#x27;मन्या निर्मथनं&#x27; (manyā nirmathanam) असा छापील पाठ आहे.</span></div>
+
+<div class="pagenav"><a href="mantra-10.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Mantra 10</span><span class="bl-mr lang-mr">मंत्र 10</span></div></a><a class="next" href="mantra-12.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Mantra 12</span><span class="bl-mr lang-mr">मंत्र 12</span></div></a></div>
+
+<div class="jayjay end deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Kaivalya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">कैवल्य उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'kaivalya-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

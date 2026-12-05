@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Mantra 10 — Kaivalya Upaniṣad: “सर्वभूतस्थम् आत्मानं सर्वभूतानि चात्मनि । संपश्यन् ब्रह्म परमं याति नान्येन हेतुना” — English and Marathi translation, word-by-word analysis and commentary. Kaivalya Upaniṣad Study.">
+<title>Mantra 10 — Kaivalya Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Kaivalya Upaniṣad Study</span><span class="bl-mr lang-mr">कैवल्य उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Kaivalya</span><span class="bl-mr lang-mr">कैवल्य</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html"><span class="bl-en lang-en">Khaṇḍa 1 — The Teaching: Renunciation and the Self in the Heart</span><span class="bl-mr lang-mr">खंड 1 — उपदेश: संन्यास आणि हृदयातील आत्मा</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Mantra 10</span><span class="bl-mr lang-mr">मंत्र 10</span></span>
+</div>
+<h1><span class="bl-en lang-en">Mantra 10</span><span class="bl-mr lang-mr">मंत्र 10</span></h1>
+<p class="meta">Khaṇḍa 1 &middot; प्रथमः खण्डः — ब्रह्मविद्योपदेशः &middot; Unit 10 of 27</p>
+<div class="pillrow"><span class="chandas"><span class="lang-mr">छंद &middot; <span class="deva">अनुष्टुभ्</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Chandas &middot; Anuṣṭubh</span></span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">सर्वभूतस्थम् आत्मानं सर्वभूतानि चात्मनि । संपश्यन् ब्रह्म परमं याति नान्येन हेतुना</div>
+  <div class="verse-iast">sarvabhūtastham ātmānaṃ sarvabhūtāni cātmani | saṃpaśyan brahma paramaṃ yāti nānyena hetunā</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">सर्व-भूत-स्थम् आत्मानं सर्व-भूतानि च आत्मनि । सं-पश्यन् ब्रह्म परमं याति न अन्येन हेतुना ॥</div><div class="vig-iast">sarva-bhūta-stham ātmānaṃ sarva-bhūtāni ca ātmani | saṃ-paśyan brahma paramaṃ yāti na anyena hetunā ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">सर्वभूतस्थम् आत्मानं सर्वभूतानि च आत्मनि संपश्यन् परमं ब्रह्म याति, अन्येन हेतुना न (याति) ॥</div><div class="vig-iast">sarvabhūtastham ātmānaṃ sarvabhūtāni ca ātmani saṃpaśyan paramaṃ brahma yāti, anyena hetunā na (yāti) ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>He only attains Parabrahman who sees in himself all elements and himself in all elements. There is no other means.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सर्व भूतांमध्ये स्थित असलेल्या आत्म्याला आणि सर्व भूते आत्म्यामध्ये (स्थित असलेली) जो सम्यक् पाहतो, तो परम ब्रह्माला प्राप्त होतो; अन्य कोणत्याही हेतूने (तो प्राप्त होत) नाही.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">शङ्करानन्ददीपिका · Śaṅkarānanda&#x27;s Dīpikā</span><span class="bl-mr lang-mr">शङ्करानन्ददीपिका · शंकरानंदांची दीपिका</span></h2>
+<div class="bhashya">
+  <div class="bhashya-label"><span class="bl-en lang-en">मूलम् · the commentary in Sanskrit</span><span class="bl-mr lang-mr">मूलम् · संस्कृत भाष्य</span></div>
+  <div class="deva"><p>&#x27;सर्वभूतस्थं&#x27; निखिलेषु स्थावर-जङ्गमेषु तिष्ठतीति सर्वभूतस्थः, तम्, &#x27;आत्मानम्, अज्ञात-प्रत्यय-व्यवहार-योग्यं, &#x27;सर्वभूतानि च&#x27; निखिलानि स्थावर-जङ्गमानि च, &#x27;चकारः&#x27; आधाराधेय-भाव-व्युत्क्रमार्थः । &#x27;आत्मनि&#x27; आनन्दात्मनि अहंप्रत्यय-योग्ये, &#x27;सम्पश्यन्&#x27; सम्यक् संशय-विपर्यय-मन्तरेणावलोकयन् &#x27;ब्रह्म&#x27; बृहत् देश-काल-वस्तु-परिच्छेद-शून्यं &#x27;परमम्&#x27; उत्कृष्टम् अनुपचरित-(१) मित्यर्थः ; &#x27;याति&#x27; प्राप्नोति, न यातीति देहली-प्रदीप-न्यायेन सम्बध्यते, &#x27;न याति&#x27; न प्राप्नोति, &#x27;अन्येन&#x27; उक्तबोध-व्यतिरिक्तेन &#x27;हेतुना&#x27; कारणेन ॥ १० ॥ ध्यात्वा गच्छतीत्यस्य व्याख्यानं ज्ञात्वा तमित्यादि ; नान्यः पन्था विमुक्तये इत्यस्य व्याख्यानन्तु इदं सर्वभूतस्थमित्यादि । यदा तु एवं ज्ञानं नोपपद्यते, तदा तदुत्पादनोपायमाह,</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>&#x27;Sarvabhūtastham&#x27; — who stands in all beings, stationary and moving — him; &#x27;ātmānam&#x27; — the Self, fit to be the object of the cognition and usage [of &quot;I&quot;] [reading as received]; &#x27;sarvabhūtāni ca&#x27; — and all beings, stationary and moving; the word &#x27;ca&#x27; serves to invert the relation of support and supported. &#x27;Ātmani&#x27; — in the Self of bliss, fit for the I-cognition; &#x27;sampaśyan&#x27; — seeing well, beholding without doubt or error; &#x27;brahma&#x27; — the vast, devoid of limitation by place, time and thing; &#x27;paramam&#x27; — the highest, that is, not in a metaphorical sense; &#x27;yāti&#x27; — he attains; &quot;does not attain&quot; is connected by the maxim of the lamp on the threshold: &#x27;na yāti&#x27; — he does not attain — &#x27;anyena&#x27; — by any other; &#x27;hetunā&#x27; — cause, than the knowledge described. The explanation of &quot;having contemplated, he goes&quot; [v.7] is [the passage beginning] &quot;having known, him...&quot; [v.9]; and the explanation of &quot;there is no other path for liberation&quot; is this [passage beginning] &quot;standing in all beings...&quot; [v.10]. But when knowledge does not arise in this way, he then states the means of producing it:</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>‘सर्वभूतस्थं’ — सर्व स्थावर-जंगम भूतांमध्ये राहणाऱ्या त्याला; ‘आत्मानं’ — [&quot;मी&quot; या] प्रत्ययाचा व व्यवहाराचा विषय होण्यास योग्य असलेल्या आत्म्याला [मूळ वाचनाप्रमाणे]; ‘सर्वभूतानि च’ — आणि सर्व स्थावर-जंगम भूतांना; ‘च’ हा शब्द आधार-आधेय भावाचा व्युत्क्रम दर्शवण्यासाठी आहे. ‘आत्मनि’ — अहंप्रत्ययास योग्य असलेल्या आनंदात्म्यात; ‘सम्पश्यन्’ — नीट पाहत, संशय व विपर्यय यांशिवाय अवलोकन करत; ‘ब्रह्म’ — बृहत्, देश-काल-वस्तु परिच्छेदांनी रहित; ‘परमं’ — सर्वोच्च, म्हणजे उपचरित नव्हे; ‘याति’ — प्राप्त करतो; &quot;प्राप्त करत नाही&quot; हे देहली-प्रदीप न्यायाने जोडले आहे: ‘न याति’ — प्राप्त करत नाही — ‘अन्येन’ — दुसऱ्या कोणत्याही; ‘हेतुना’ — कारणाने, वर्णन केलेल्या ज्ञानाहून वेगळ्या. &quot;ध्यान करून, जातो&quot; [श्लोक 7] याचे स्पष्टीकरण म्हणजे &quot;जाणून, त्याला...&quot; [श्लोक 9] हा [भाग]; आणि &quot;मुक्तीसाठी दुसरा मार्ग नाही&quot; याचे स्पष्टीकरण म्हणजे हा &quot;सर्व भूतांमध्ये राहणारा...&quot; [श्लोक 10] हा [भाग]. परंतु अशा प्रकारे ज्ञान उत्पन्न होत नसेल, तर तो ते उत्पन्न करण्याचा उपाय सांगतो:</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्वभूतस्थम्</span>
+    <span class="word-iast">sarvabhūtastham</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. m., compound sarva-bhūta-stha</span><span class="bl-mr lang-mr">द्वितीया एकवचन पुल्लिंगी, समास sarva-bhūta-stha</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: sarvabhūtastham</span><span class="bl-mr lang-mr">या मंत्रात: sarvabhūtastham</span></div>
+  <p class="word-meaning lang-en">abiding in all beings — standing in all, the moving and the unmoving (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्वभूतांत स्थित — सर्व स्थावर-जंगमांत राहणारा (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आत्मानम्</span>
+    <span class="word-iast">ātmānam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. m. of ātman</span><span class="bl-mr lang-mr">ātman चे द्वितीया एकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: ātmānaṃ</span><span class="bl-mr lang-mr">या मंत्रात: ātmānaṃ</span></div>
+  <p class="word-meaning lang-en">the Self — the one fit to be the object of cognition as unknown, and fit for the &#x27;I&#x27;-notion (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा — अहंप्रत्ययाला योग्य (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्वभूतानि</span>
+    <span class="word-iast">sarvabhūtāni</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. pl. n., compound sarva-bhūta</span><span class="bl-mr lang-mr">द्वितीया अनेकवचन नपुंसकलिंगी, समास sarva-bhūta</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: sarvabhūtāni</span><span class="bl-mr lang-mr">या मंत्रात: sarvabhūtāni</span></div>
+  <p class="word-meaning lang-en">all beings — all the moving and unmoving (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व भूते — सर्व स्थावर-जंगम (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable</span><span class="bl-mr lang-mr">अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: cātmani</span><span class="bl-mr lang-mr">या मंत्रात: cātmani</span></div>
+  <p class="word-meaning lang-en">and — marking the reversal of the container-contained relation (Dīpikā: ādhārādheya-bhāva-vyutkramārthaḥ)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि — आधार-आधेय भावाचा व्युत्क्रम दर्शवणारा (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आत्मनि</span>
+    <span class="word-iast">ātmani</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">loc. sg. m. of ātman</span><span class="bl-mr lang-mr">ātman चे सप्तमी एकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: cātmani</span><span class="bl-mr lang-mr">या मंत्रात: cātmani</span></div>
+  <p class="word-meaning lang-en">in the Self — in the bliss-Self fit for the &#x27;I&#x27;-notion (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्म्यात — अहंप्रत्यययोग्य आनन्दात्म्यात (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">संपश्यन्</span>
+    <span class="word-iast">saṃpaśyan</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m., pres. part. of sam-√paś (dṛś)</span><span class="bl-mr lang-mr">sam-√paś ('dṛś') चे प्रथमा एकवचन पुल्लिंगी, वर्तमानकाळ भाग रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: saṃpaśyan</span><span class="bl-mr lang-mr">या मंत्रात: saṃpaśyan</span></div>
+  <p class="word-meaning lang-en">seeing fully — beholding without doubt or error (Dīpikā: saṃśaya-viparyayam antareṇa avalokayan)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सम्यक् पाहणारा — संशय व विपर्ययाशिवाय अवलोकन करणारा (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्रह्म</span>
+    <span class="word-iast">brahma</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. n. of brahman</span><span class="bl-mr lang-mr">brahman चे द्वितीया एकवचन नपुंसकलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: brahma</span><span class="bl-mr lang-mr">या मंत्रात: brahma</span></div>
+  <p class="word-meaning lang-en">Brahman — the vast, free of limit by place, time and thing (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्म — बृहत्, देश-काल-वस्तुपरिच्छेदशून्य (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परमम्</span>
+    <span class="word-iast">paramam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. n. of para</span><span class="bl-mr lang-mr">para चे द्वितीया एकवचन नपुंसकलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: paramaṃ</span><span class="bl-mr lang-mr">या मंत्रात: paramaṃ</span></div>
+  <p class="word-meaning lang-en">the supreme — the highest, not figuratively so (Dīpikā: utkṛṣṭam anupacaritam)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परम — उत्कृष्ट, अनुपचरित (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">याति</span>
+    <span class="word-iast">yāti</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pres. 3rd sg. of √yā</span><span class="bl-mr lang-mr">√yā चे वर्तमानकाळ तृतीय पुरुष एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: yāti</span><span class="bl-mr lang-mr">या मंत्रात: yāti</span></div>
+  <p class="word-meaning lang-en">attains — and, by the lamp-on-the-threshold figure, serves the negative clause as well: does not attain (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्राप्त होतो — आणि देहली-प्रदीप न्यायाने नकारार्थी वाक्यातही: प्राप्त होत नाही (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">न</span>
+    <span class="word-iast">na</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable</span><span class="bl-mr lang-mr">अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: nānyena</span><span class="bl-mr lang-mr">या मंत्रात: nānyena</span></div>
+  <p class="word-meaning lang-en">not</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाही</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्येन</span>
+    <span class="word-iast">anyena</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">instr. sg. of anya</span><span class="bl-mr lang-mr">anya चे तृतीया एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: nānyena</span><span class="bl-mr lang-mr">या मंत्रात: nānyena</span></div>
+  <p class="word-meaning lang-en">by another — other than the knowledge described (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अन्याने — वर्णिलेल्या बोधाव्यतिरिक्त (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हेतुना</span>
+    <span class="word-iast">hetunā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">instr. sg. m. of hetu</span><span class="bl-mr lang-mr">hetu चे तृतीया एकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: hetunā</span><span class="bl-mr lang-mr">या मंत्रात: hetunā</span></div>
+  <p class="word-meaning lang-en">by a means, a cause (Dīpikā: kāraṇena)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हेतूने — कारणाने (दीपिका)</p>
+
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>This verse, the Dīpikā says, is itself the exposition of the previous verse&#x27;s &#x27;no other path&#x27;: liberation comes from one seeing alone. The Self is seen abiding in all beings, the moving and the unmoving; and all beings are seen abiding in the Self — the ca marking the deliberate reversal of container and contained. Who sees thus, without doubt and without error, attains the supreme Brahman — the vast one, unlimited by place, time and thing, and &#x27;supreme&#x27; not by courtesy but in reality. And by the lamp-on-the-threshold figure the verb does double duty: by no other means does he attain it.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>दीपिका म्हणते, हा श्लोकच मागील श्लोकातील &#x27;दुसरा मार्ग नाही&#x27; याचे व्याख्यान आहे: मुक्ती एकाच दर्शनाने मिळते. आत्मा सर्व भूतांमध्ये — स्थावर व जंगम — स्थित असलेला पाहिला जातो, आणि सर्व भूते आत्म्यामध्ये स्थित असलेली पाहिली जातात — &#x27;च&#x27;कार आधार-आधेय भावाचा व्युत्क्रम दर्शवतो. जो असे संशय व विपर्ययाशिवाय पाहतो, तो परम ब्रह्माला प्राप्त होतो — देश-काल-वस्तुपरिच्छेदशून्य बृहत्, आणि &#x27;परम&#x27; केवळ उपचाराने नव्हे तर खरोखर. आणि देहली-प्रदीप न्यायाने क्रियापद दोन्हीकडे लागू होते: अन्य हेतूने तो प्राप्त होत नाही.</p></div>
+
+
+<div class="recnote"><b><span class="bl-en lang-en">Textual note.</span><span class="bl-mr lang-mr">पाठविषयक टीप.</span></b> <span class="bl-en lang-en">Editor&#x27;s note (1872): at the gloss&#x27;s anupacaritam the footnote (1) reads &#x27;अनुपपचरतः&#x27; (anupapacarataḥ), as printed.</span><span class="bl-mr lang-mr">संपादकीय टीप (1872): टीकेतील anupacaritam येथे तळटीप (1) मध्ये छापल्याप्रमाणे &#x27;अनुपपचरतः&#x27; (anupapacarataḥ) आहे.</span></div>
+
+<div class="pagenav"><a href="mantra-9.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Mantra 9</span><span class="bl-mr lang-mr">मंत्र 9</span></div></a><a class="next" href="mantra-11.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Mantra 11</span><span class="bl-mr lang-mr">मंत्र 11</span></div></a></div>
+
+<div class="jayjay end deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Kaivalya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">कैवल्य उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'kaivalya-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

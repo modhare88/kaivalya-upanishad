@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Mantra 7 — Kaivalya Upaniṣad: “उमासहायं परमेश्वरं प्रभुं त्रिलोचनं नीलकण्ठं प्रशान्तम् । ध्यात्वा मुनिर् गच्छति भूतयोनिं…” — English and Marathi translation, word-by-word analysis and commentary. Kaivalya Upaniṣad Study.">
+<title>Mantra 7 — Kaivalya Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Kaivalya Upaniṣad Study</span><span class="bl-mr lang-mr">कैवल्य उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Kaivalya</span><span class="bl-mr lang-mr">कैवल्य</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html"><span class="bl-en lang-en">Khaṇḍa 1 — The Teaching: Renunciation and the Self in the Heart</span><span class="bl-mr lang-mr">खंड 1 — उपदेश: संन्यास आणि हृदयातील आत्मा</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Mantra 7</span><span class="bl-mr lang-mr">मंत्र 7</span></span>
+</div>
+<h1><span class="bl-en lang-en">Mantra 7</span><span class="bl-mr lang-mr">मंत्र 7</span></h1>
+<p class="meta">Khaṇḍa 1 &middot; प्रथमः खण्डः — ब्रह्मविद्योपदेशः &middot; Unit 7 of 27</p>
+<div class="pillrow"><span class="chandas"><span class="lang-mr">रूप &middot; पद्य</span><span class="lang-sep"> &middot; </span><span class="lang-en">Form &middot; padya (verse) &middot; Verse (padya) — segments of 23, 22 syllables (counted from the received text)</span></span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">उमासहायं परमेश्वरं प्रभुं त्रिलोचनं नीलकण्ठं प्रशान्तम् । ध्यात्वा मुनिर् गच्छति भूतयोनिं समस्तसाक्षिं तमसः परस्तात्</div>
+  <div class="verse-iast">umāsahāyaṃ parameśvaraṃ prabhuṃ trilocanaṃ nīlakaṇṭhaṃ praśāntam | dhyātvā munir gacchati bhūtayoniṃ samastasākṣiṃ tamasaḥ parastāt</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">उमा-सहायं परमेश्वरं प्रभुं त्रि-लोचनं नील-कण्ठं प्रशान्तम् । ध्यात्वा मुनिः गच्छति भूत-योनिं समस्त-साक्षिं तमसः परस्तात् ॥</div><div class="vig-iast">umā-sahāyaṃ parameśvaraṃ prabhuṃ tri-locanaṃ nīla-kaṇṭhaṃ praśāntam | dhyātvā muniḥ gacchati bhūta-yoniṃ samasta-sākṣiṃ tamasaḥ parastāt ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">मुनिः उमासहायं परमेश्वरं प्रभुं त्रिलोचनं नीलकण्ठं प्रशान्तं ध्यात्वा भूतयोनिं समस्तसाक्षिं तमसः परस्तात् गच्छति ॥</div><div class="vig-iast">muniḥ umāsahāyaṃ parameśvaraṃ prabhuṃ trilocanaṃ nīlakaṇṭhaṃ praśāntaṃ dhyātvā bhūtayoniṃ samastasākṣiṃ tamasaḥ parastāt gacchati ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>who is always with His consort Ūma, who is pure and free from sorrow, who is the Lord (of all), who has three eyes, who has a blue neck, (Nīlakaṇtha), and who is serenity (itself)—the Muni attains Paramāṭmā, the womb of all elements, the All-Witness, and above Tamas.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>उमेसह असलेल्या, परमेश्वर, प्रभु, त्रिलोचन, नीलकण्ठ व प्रशान्त अशा (त्याचे) ध्यान करून मुनी भूतयोनी, समस्तसाक्षी आणि तमाच्या पलीकडे असलेल्या (परमात्म्या)ला प्राप्त होतो.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">शङ्करानन्ददीपिका · Śaṅkarānanda&#x27;s Dīpikā</span><span class="bl-mr lang-mr">शङ्करानन्ददीपिका · शंकरानंदांची दीपिका</span></h2>
+<div class="bhashya">
+  <div class="bhashya-label"><span class="bl-en lang-en">मूलम् · the commentary in Sanskrit</span><span class="bl-mr lang-mr">मूलम् · संस्कृत भाष्य</span></div>
+  <div class="deva"><p>&#x27;उमासहायं&#x27; ब्रह्मविद्या भवानी, सहायः कामादि-पाटच्चर-भक्षकः (१) अर्धनारी-शरीरत्वेन वामाङ्ग-(२) स्थितानुपम-युवति-रूपत्वेन वा यस्य स उमासहायः तं, &#x27;परमेश्वरम्&#x27; उत्कृष्ट-ब्रह्मादि-नियन्तारं &#x27;प्रभुं&#x27; समर्थं &#x27;त्रिलोचनं&#x27; त्रीणि सोम-सूर्याग्न्यात्मकानि लोचनानि यस्य स त्रिलोचनः तं, &#x27;नीलकण्ठं&#x27; कृष्णकण्ठं &#x27;प्रशान्तं&#x27; प्रसन्नवदनेन्द्रियं, &#x27;ध्यात्वा&#x27; प्रत्यय-प्रवाहेण साक्षात् कृत्वा &#x27;मुनिः&#x27; मननशीलः &#x27;गच्छति&#x27; प्राप्नोति &#x27;भूतयोनिम्&#x27; आकाशादि-महाभूत-कारणम् । तर्हि किं कारणत्वोराधिकमित्याशङ्का नेत्याह, &#x27;समस्तसाक्षिं, समस्त-साक्षिणं सर्वबुद्धि-प्रचार-द्रष्टारम् । साक्षित्वमपि न केवलस्य इत्यत आह, &#x27;तमसः&#x27; आवरण-शक्ति-विक्षेप-रूपाया अविद्यायाः, &#x27;परस्तात्&#x27; परतः अविद्या-सम्बन्ध-शून्यमित्यर्थः, उमासहायोपासनातः प्राप्यो निरवद्यो विद्यादशायां सर्वात्मेत्यर्थः ॥ ७ ॥</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>&#x27;Umāsahāyam&#x27; — him whose companion is Umā — Umā being brahma-vidyā — the companion being either the devourer of the thieves such as desire, or [the goddess present] in the form of an incomparable young woman stationed on the left side [of his body], in the body that is half female; &#x27;parameśvaram&#x27; — the supreme Lord, the controller of Brahmā and the other exalted ones; &#x27;prabhum&#x27; — the capable one; &#x27;trilocanam&#x27; — whose three eyes are the moon, the sun and fire; &#x27;nīlakaṇṭham&#x27; — the dark-throated one; &#x27;praśāntam&#x27; — with serene countenance and senses; &#x27;dhyātvā&#x27; — having contemplated, that is, having directly realised through the stream of cognitions; &#x27;muniḥ&#x27; — the contemplative one; &#x27;gacchati&#x27; — attains; &#x27;bhūtayonim&#x27; — the cause of the great elements beginning with ākāśa. But then, is [what is attained] merely something more than cause-hood? The doubt being raised, he says no: &#x27;samasta-sākṣi&#x27; — the witness of all, the seer of the movements of all intellects. Nor does witnesshood belong to the Absolute alone; therefore he says: &#x27;tamasah parastāt&#x27; — beyond tamas, that is, ignorance, whose nature is the powers of veiling and projection — that is, untouched by any relation to ignorance. [The sense is:] what is attained through the worship of Umāsahāya is stainless, and in the state of knowledge it is the Self of all.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>‘उमासहायं’ — उमा म्हणजे ब्रह्मविद्या ही ज्याची सहाय्यक आहे त्याला — सहाय्यक म्हणजे कामादी चोरांचा भक्षक, किंवा अर्धनारी शरीरात डाव्या अंगाला बसलेल्या अनुपम युवतीच्या रूपात [असलेली]; ‘परमेश्वरं’ — ब्रह्मादी श्रेष्ठांचा नियंता असलेला परमेश्वर; ‘प्रभुं’ — समर्थ; ‘त्रिलोचनं’ — चंद्र, सूर्य व अग्नी ही तीन ज्याची लोचने आहेत असा; ‘नीलकण्ठं’ — कृष्णकंठ; ‘प्रशान्तं’ — प्रसन्न मुख व इंद्रिये असलेला; ‘ध्यात्वा’ — ध्यान करून, म्हणजे कल्पनाप्रवाहाने साक्षात्कार करून; ‘मुनिः’ — मननशील; ‘गच्छति’ — प्राप्त करतो; ‘भूतयोनिं’ — आकाशादी महाभूतांचे कारण. मग, [प्राप्त होणारे] केवळ कारणत्वाहून अधिक काही आहे काय? ही शंका उपस्थित झाल्यावर, नाही असे तो म्हणतो: ‘समस्तसाक्षिं’ — सर्वांचा साक्षी, सर्व बुद्धींच्या व्यवहारांचा द्रष्टा. साक्षित्व केवळ केवलाचेच [म्हणजे निरपेक्ष ब्रह्माचेच] नाही; म्हणून तो म्हणतो: ‘तमसः परस्तात्’ — आवरण व विक्षेप या शक्तींचे स्वरूप असलेल्या तमाच्या, म्हणजे अज्ञानाच्या, पलीकडे — म्हणजे अज्ञानाशी कोणताही संबंध नसलेला. [अर्थ असा:] उमासहायाच्या उपासनेने प्राप्त होणारे ते निरवद्य आहे, आणि विद्येच्या अवस्थेत ते सर्वांचा आत्मा आहे.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उमासहायम्</span>
+    <span class="word-iast">umāsahāyam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. m., compound umā-sahāya</span><span class="bl-mr lang-mr">द्वितीया एकवचन पुल्लिंगी, समास umā-sahāya</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: umāsahāyaṃ</span><span class="bl-mr lang-mr">या मंत्रात: umāsahāyaṃ</span></div>
+  <p class="word-meaning lang-en">whose helper is Umā — Umā being brahmavidyā, Bhagavatī, the devourer of the thieves desire etc.; or whose left side bears the matchless maiden-form, in the half-female body (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उमासहाय — उमा म्हणजे ब्रह्मविद्या भवानी, कामादी चोरांची भक्षक; किंवा अर्धनारीशरीरात डाव्या अंगी असलेले अनुपम युवतीरूप (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परमेश्वरम्</span>
+    <span class="word-iast">parameśvaram</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. m., compound parama-īśvara</span><span class="bl-mr lang-mr">द्वितीया एकवचन पुल्लिंगी, समास parama-īśvara</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: parameśvaraṃ</span><span class="bl-mr lang-mr">या मंत्रात: parameśvaraṃ</span></div>
+  <p class="word-meaning lang-en">the supreme Lord — ruler over even the exalted Brahmā and the rest (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परमेश्वर — उत्कृष्ट ब्रह्मादींचाही नियन्ता (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रभुम्</span>
+    <span class="word-iast">prabhum</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. m. of prabhu</span><span class="bl-mr lang-mr">prabhu चे द्वितीया एकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: prabhuṃ</span><span class="bl-mr lang-mr">या मंत्रात: prabhuṃ</span></div>
+  <p class="word-meaning lang-en">the Lord — the capable one (Dīpikā: samartham)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रभु — समर्थ (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">त्रिलोचनम्</span>
+    <span class="word-iast">trilocanam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. m., compound tri-locana</span><span class="bl-mr lang-mr">द्वितीया एकवचन पुल्लिंगी, समास tri-locana</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: trilocanaṃ</span><span class="bl-mr lang-mr">या मंत्रात: trilocanaṃ</span></div>
+  <p class="word-meaning lang-en">the three-eyed — whose eyes are moon, sun and fire (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्रिलोचन — सोम, सूर्य व अग्नी ही तीन लोचने असलेला (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नीलकण्ठम्</span>
+    <span class="word-iast">nīlakaṇṭham</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. m., compound nīla-kaṇṭha</span><span class="bl-mr lang-mr">द्वितीया एकवचन पुल्लिंगी, समास nīla-kaṇṭha</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: nīlakaṇṭhaṃ</span><span class="bl-mr lang-mr">या मंत्रात: nīlakaṇṭhaṃ</span></div>
+  <p class="word-meaning lang-en">the blue-throated (Dīpikā: kṛṣṇa-kaṇṭham)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नीलकण्ठ — कृष्णकण्ठ (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रशान्तम्</span>
+    <span class="word-iast">praśāntam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg., past pass. part. of pra-√śam</span><span class="bl-mr lang-mr">pra-√śam चे द्वितीया एकवचन, भूतकाळ कर्मणि भाग रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: praśāntaṃ</span><span class="bl-mr lang-mr">या मंत्रात: praśāntaṃ</span></div>
+  <p class="word-meaning lang-en">the serene — of gracious face and senses (Dīpikā: prasanna-vadanendriyam)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रशान्त — प्रसन्न मुख व इन्द्रिये असलेला (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ध्यात्वा</span>
+    <span class="word-iast">dhyātvā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">gerund of √dhyā (dhyai)</span><span class="bl-mr lang-mr">√dhyā ('dhyai') चे पूर्वकालवाचक धातुसाधित</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: dhyātvā</span><span class="bl-mr lang-mr">या मंत्रात: dhyātvā</span></div>
+  <p class="word-meaning lang-en">having meditated — having made directly present through the stream of thought (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ध्यान करून — विचारप्रवाहाने साक्षात् करून (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मुनिः</span>
+    <span class="word-iast">muniḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m.</span><span class="bl-mr lang-mr">प्रथमा एकवचन पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: munir</span><span class="bl-mr lang-mr">या मंत्रात: munir</span></div>
+  <p class="word-meaning lang-en">the sage — one given to reflection (Dīpikā: manana-śīlaḥ)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुनी — मननशील (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गच्छति</span>
+    <span class="word-iast">gacchati</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pres. 3rd sg. of √gam</span><span class="bl-mr lang-mr">√gam चे वर्तमानकाळ तृतीय पुरुष एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: gacchati</span><span class="bl-mr lang-mr">या मंत्रात: gacchati</span></div>
+  <p class="word-meaning lang-en">goes to, attains (Dīpikā: prāpnoti)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जातो, प्राप्त होतो (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भूतयोनिम्</span>
+    <span class="word-iast">bhūtayonim</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg., compound bhūta-yoni</span><span class="bl-mr lang-mr">द्वितीया एकवचन, समास bhūta-yoni</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: bhūtayoniṃ</span><span class="bl-mr lang-mr">या मंत्रात: bhūtayoniṃ</span></div>
+  <p class="word-meaning lang-en">the womb of beings — cause of the great elements beginning with ākāśa (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भूतयोनी — आकाशादी महाभूतांचे कारण (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">समस्तसाक्षिम्</span>
+    <span class="word-iast">samastasākṣim</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg., compound samasta-sākṣin</span><span class="bl-mr lang-mr">द्वितीया एकवचन, समास samasta-sākṣin</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: samastasākṣiṃ</span><span class="bl-mr lang-mr">या मंत्रात: samastasākṣiṃ</span></div>
+  <p class="word-meaning lang-en">the witness of all — seer of the movements of every intellect (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>समस्तसाक्षी — सर्व बुद्धिव्यापारांचा द्रष्टा (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तमसः</span>
+    <span class="word-iast">tamasaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">abl. sg. n. of tamas</span><span class="bl-mr lang-mr">tamas चे पंचमी एकवचन नपुंसकलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: tamasaḥ</span><span class="bl-mr lang-mr">या मंत्रात: tamasaḥ</span></div>
+  <p class="word-meaning lang-en">of darkness — of ignorance, whose nature is the veiling power and projection (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तमाचे — आवरणशक्ती व विक्षेपरूपी अविद्येचे (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परस्तात्</span>
+    <span class="word-iast">parastāt</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable</span><span class="bl-mr lang-mr">अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: parastāt</span><span class="bl-mr lang-mr">या मंत्रात: parastāt</span></div>
+  <p class="word-meaning lang-en">beyond — free of any relation to ignorance (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पलीकडे — अविद्यासंबंधशून्य (दीपिका)</p>
+
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The formless object of the previous verse is now meditated as the Lord with Umā — and the Dīpikā at once reads the form inwardly: Umā is brahmavidyā, Bhagavatī herself, the helper who devours the thieves that are desire and the rest (or, outwardly, the matchless maiden-form on his left side); the three eyes are moon, sun and fire; the blue throat is his gracious aspect. Meditating thus, until the meditation becomes direct sight, the reflective sage attains the source of the great elements who is yet only the witness of every intellect&#x27;s movement, standing beyond ignorance — its veiling-and-projecting darkness — altogether untouched by it: attained through this meditation, in the state of knowledge he is faultless, the Self of all.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मागील श्लोकातील अरूप वस्तूचे आता उमेसह असलेल्या ईश्वराच्या रूपाने ध्यान केले जाते — आणि दीपिका लगेच ते रूप आतून वाचते: उमा म्हणजे ब्रह्मविद्या, स्वतः भगवती, कामादी चोरांना खाणारी सहाय्यक (किंवा बाह्यतः डाव्या अंगावर असलेले अनुपम युवतीरूप); तीन नेत्र म्हणजे सोम, सूर्य व अग्नी. असे ध्यान करून — ध्यान साक्षात्कारात परिणत होईपर्यंत — मननशील मुनी महाभूतांच्या कारणाला प्राप्त होतो, जो मात्र सर्व बुद्धिव्यापारांचा केवळ साक्षी आहे आणि आवरण-विक्षेपरूपी अविद्येच्या तमाच्या पलीकडे, तिच्याशी संबंधशून्य उभा आहे: या उपासनेने प्राप्त होणारा तो विद्यादशेत निरवद्य, सर्वांचा आत्मा आहे.</p></div>
+
+
+<div class="recnote"><b><span class="bl-en lang-en">Textual note.</span><span class="bl-mr lang-mr">पाठविषयक टीप.</span></b> <span class="bl-en lang-en">Editor&#x27;s note (1872): in the other Dīpikā (Nārāyaṇa&#x27;s), the reading at bhakṣakaḥ is bhakṣakam. Editor&#x27;s note (1872): &#x27;वामाङ्गं&#x27; (vāmāṅgam) — the footnote gives this form at the gloss&#x27;s vāmāṅga-, as printed.</span><span class="bl-mr lang-mr">संपादकीय टीप (1872): दुसऱ्या (नारायणाच्या) दीपिकेत bhakṣakaḥ येथे bhakṣakam हा पाठ आहे. संपादकीय टीप (1872): &#x27;वामाङ्गं&#x27; (vāmāṅgam) — टीकेतील vāmāṅga- येथे तळटीप हे रूप छापल्याप्रमाणे देते.</span></div>
+
+<div class="pagenav"><a href="mantra-6.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Mantra 6</span><span class="bl-mr lang-mr">मंत्र 6</span></div></a><a class="next" href="mantra-8.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Mantra 8</span><span class="bl-mr lang-mr">मंत्र 8</span></div></a></div>
+
+<div class="jayjay end deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Kaivalya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">कैवल्य उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'kaivalya-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

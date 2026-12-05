@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Mantra 4 — Kaivalya Upaniṣad: “ते ब्रह्मलोकेषु परान्तकाले परामृताः परिमुच्यन्ति सर्वे । विविक्तदेशे च सुखासनस्थः शुचिः…” — English and Marathi translation, word-by-word analysis and commentary. Kaivalya Upaniṣad Study.">
+<title>Mantra 4 — Kaivalya Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Kaivalya Upaniṣad Study</span><span class="bl-mr lang-mr">कैवल्य उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Kaivalya</span><span class="bl-mr lang-mr">कैवल्य</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html"><span class="bl-en lang-en">Khaṇḍa 1 — The Teaching: Renunciation and the Self in the Heart</span><span class="bl-mr lang-mr">खंड 1 — उपदेश: संन्यास आणि हृदयातील आत्मा</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Mantra 4</span><span class="bl-mr lang-mr">मंत्र 4</span></span>
+</div>
+<h1><span class="bl-en lang-en">Mantra 4</span><span class="bl-mr lang-mr">मंत्र 4</span></h1>
+<p class="meta">Khaṇḍa 1 &middot; प्रथमः खण्डः — ब्रह्मविद्योपदेशः &middot; Unit 4 of 27</p>
+<div class="pillrow"><span class="chandas"><span class="lang-mr">छंद &middot; <span class="deva">त्रिष्टुभ्</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Chandas &middot; Triṣṭubh</span></span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">ते ब्रह्मलोकेषु परान्तकाले परामृताः परिमुच्यन्ति सर्वे । विविक्तदेशे च सुखासनस्थः शुचिः समग्रीवशिरःशरीरः</div>
+  <div class="verse-iast">te brahmalokeṣu parāntakāle parāmṛtāḥ parimucyanti sarve | viviktadeśe ca sukhāsanasthaḥ śuciḥ samagrīvaśiraḥśarīraḥ</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">ते ब्रह्म-लोकेषु परान्त-काले परामृताः परिमुच्यन्ति सर्वे । विविक्त-देशे च सुख-आसन-स्थः शुचिः सम-ग्रीव-शिरः-शरीरः ॥</div><div class="vig-iast">te brahma-lokeṣu parānta-kāle parāmṛtāḥ parimucyanti sarve | vivikta-deśe ca sukha-āsana-sthaḥ śuciḥ sama-grīva-śiraḥ-śarīraḥ ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">ते सर्वे परामृताः ब्रह्मलोकेषु परान्तकाले परिमुच्यन्ति । (साधकः) विविक्तदेशे सुखासनस्थः शुचिः समग्रीवशिरःशरीरः (भवेत्) ॥</div><div class="vig-iast">te sarve parāmṛtāḥ brahmalokeṣu parāntakāle parimucyanti | (sādhakaḥ) viviktadeśe sukhāsanasthaḥ śuciḥ samagrīvaśiraḥśarīraḥ (bhavet) ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>They all attain Paramāṭmā in the Brahma-world and are (finally) emancipated. Being seated in a pleasant posture in an unfrequented place with a pure mind, and with his neck, head, and body erect,</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ते सर्व (यती) ब्रह्मलोकांमध्ये परान्तकाळी परामृत होऊन पूर्णपणे मुक्त होतात. एकान्त ठिकाणी सुखासनावर बसलेला, शुचिर्भूत, मान, डोके व शरीर सरळ ठेवलेला (साधक) —</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">शङ्करानन्ददीपिका · Śaṅkarānanda&#x27;s Dīpikā</span><span class="bl-mr lang-mr">शङ्करानन्ददीपिका · शंकरानंदांची दीपिका</span></h2>
+<div class="bhashya">
+  <div class="bhashya-label"><span class="bl-en lang-en">मूलम् · the commentary in Sanskrit</span><span class="bl-mr lang-mr">मूलम् · संस्कृत भाष्य</span></div>
+  <div class="deva"><p>एवम्भूता अपि कुतश्चित् प्रतिबन्धादस्मिन् शरीरे अनुत्पन्न-साक्षात्काराश्चेत्, तदा &#x27;ते&#x27; उक्ता यतयः &#x27;ब्रह्मलोकेषु&#x27; ब्रह्मणः कार्यस्यैक एव लोकोऽनेक-भूमिका-प्रासादवदध उपर्यादिभागेनावस्थिता बहव एव तेनाभिधीयन्ते, तेषु ब्रह्मलोकेषु &#x27;परान्तकाले&#x27; परस्य कार्यस्य ब्रह्मणः अन्तकालो विनाशकालः द्विपरार्धावसानः परान्तकालः, तस्मिन्, &#x27;परामृतात्&#x27; उत्कृष्टात् अमरण-धर्मिणोऽव्याकृतात् &#x27;परिमुच्यन्ति&#x27; परिमुच्यन्ते सर्वतो विमुक्ता भवन्ति, &#x27;सर्वे&#x27; निखिलाः । इदानीं ब्रह्मज्ञानावाप्त्यर्थमुपासनं कर्तुम् उपवेशनार्थं देशविशेषादिकमाह, &#x27;विविक्तदेशे&#x27; एकान्तदेशे, चशब्दादव्याकुल-कालेऽपि, &#x27;सुखासनस्थः&#x27; सुखम् अनुद्वेगकरं दर्भाद्यासनं सुखासनं, तस्मिन् तिष्ठतीति सुखासनस्थः, &#x27;शुचिः&#x27; बहिरन्तः-शौचवान्, &#x27;समग्रीव-शिरः-शरीरः&#x27; समं ग्रीवा च शिरश्च शरीरञ्च यस्य स समग्रीव-शिरः-शरीरः, ऋजुकायः पद्म-स्वस्तिकाद्यासनस्थ इत्यर्थः ॥ ४ ॥</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>If, however, even such [yatis], owing to some obstruction, do not have direct realisation produced in this very body, then &#x27;te&#x27; — those yatis just described — &#x27;brahmalokeṣu&#x27; — the world of the effected Brahman is a single world, but it is spoken of as many because, like a palace of many storeys, it stands divided into lower and upper parts; in those brahma-worlds — &#x27;parāntakāle&#x27; — at the final end: the end-time of the effected Brahman is its time of dissolution, the close of the two parārdhas; at that final time — &#x27;parāmṛtāt&#x27; — from the highest unmanifest (avyākṛta), which is of the nature of non-dying — &#x27;parimucyanti&#x27; — they are completely released, freed on every side — &#x27;sarve&#x27; — all of them. Now, in order to teach contemplation (upāsana) for the attainment of the knowledge of Brahman, he states the particular place and so forth for sitting: &#x27;vivikta-deśe&#x27; — in a solitary place — and, by the word &quot;ca&quot; (and), at an undisturbed time as well; &#x27;sukhāsanasthaḥ&#x27; — a pleasant seat, of darbha grass and the like, which causes no unease, is a sukhāsana; one who is seated on that is sukhāsanasthaḥ; &#x27;śuciḥ&#x27; — possessed of outer and inner purity; &#x27;sama-grīva-śiraḥ-śarīraḥ&#x27; — one whose neck, head and body are [held] level — that is, with body erect, seated in the padma, svastika or other posture.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>परंतु अशा [यतींनाही] एखाद्या अडथळ्यामुळे याच शरीरात साक्षात्कार उत्पन्न झाला नाही, तर ‘ते’ — वर्णन केलेले ते यती — ‘ब्रह्मलोकेषु’ — कार्यब्रह्माचा लोक एकच असला, तरी अनेक मजल्यांच्या राजवाड्याप्रमाणे तो खालच्या व वरच्या भागांनी विभागलेला असल्याने त्याला अनेक म्हटले आहे; त्या ब्रह्मलोकांमध्ये — ‘परान्तकाले’ — परान्तकाळी: कार्यब्रह्माचा अंतकाळ म्हणजे त्याचा विनाशकाळ, दोन परार्धांचा शेवट; त्या परान्तकाळी — ‘परामृतात्’ — अमरणधर्मी असलेल्या सर्वोच्च अव्याकृतापासून — ‘परिमुच्यन्ति’ — ते पूर्णपणे मुक्त होतात, सर्व बाजूंनी सुटतात — ‘सर्वे’ — ते सर्व. आता, ब्रह्मज्ञानाच्या प्राप्तीसाठी उपासना सांगण्याकरता, बसण्यासाठीचा विशेष देश इत्यादी तो सांगतो: ‘विविक्तदेशे’ — एकान्त देशात — आणि &quot;च&quot; या शब्दाने, अव्याकुल काळात देखील; ‘सुखासनस्थः’ — दर्भादींचे, त्रास न देणारे सुखद आसन म्हणजे सुखासन; त्यावर बसलेला तो सुखासनस्थ; ‘शुचिः’ — बाह्य व आंतरिक शौच असलेला; ‘समग्रीव-शिरः-शरीरः’ — ज्याची मान, शिर व शरीर सम [सरळ] आहेत असा — म्हणजे शरीर सरळ ठेवून, पद्म, स्वस्तिक इत्यादी आसनात बसलेला.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ते</span>
+    <span class="word-iast">te</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. pl. m. of tad</span><span class="bl-mr lang-mr">tad चे प्रथमा अनेकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: te</span><span class="bl-mr lang-mr">या मंत्रात: te</span></div>
+  <p class="word-meaning lang-en">they — the yatis described (Dīpikā: uktā yatayaḥ)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते — वर्णिलेले यती (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्रह्मलोकेषु</span>
+    <span class="word-iast">brahmalokeṣu</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">loc. pl. m., compound brahma-loka</span><span class="bl-mr lang-mr">सप्तमी अनेकवचन पुल्लिंगी, समास brahma-loka</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: brahmalokeṣu</span><span class="bl-mr lang-mr">या मंत्रात: brahmalokeṣu</span></div>
+  <p class="word-meaning lang-en">in the worlds of Brahmā — the single world of the created Brahmā, spoken of in the plural for its parts above and below, like a many-storeyed palace (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्मलोकांमध्ये — कार्यब्रह्माचा एकच लोक, अनेक मजली प्रासादाप्रमाणे बहुवचनात म्हटलेला (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परान्तकाले</span>
+    <span class="word-iast">parāntakāle</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">loc. sg. m., compound parānta-kāla</span><span class="bl-mr lang-mr">सप्तमी एकवचन पुल्लिंगी, समास parānta-kāla</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: parāntakāle</span><span class="bl-mr lang-mr">या मंत्रात: parāntakāle</span></div>
+  <p class="word-meaning lang-en">at the time of the final end — when the created Brahmā&#x27;s span, ending with two parārdhas, closes (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परान्तकाळी — कार्यब्रह्माचा द्विपरार्धावसान विनाशकाळ (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परामृताः</span>
+    <span class="word-iast">parāmṛtāḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. pl. m., compound para-amṛta</span><span class="bl-mr lang-mr">प्रथमा अनेकवचन पुल्लिंगी, समास para-amṛta</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: parāmṛtāḥ</span><span class="bl-mr lang-mr">या मंत्रात: parāmṛtāḥ</span></div>
+  <p class="word-meaning lang-en">supremely immortal — the Dīpikā glosses with the ablative: released from the highest, deathless unmanifest (Dīpikā: parāmṛtāt, utkṛṣṭād amaraṇadharmiṇo &#x27;vyākṛtāt)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परामृत — दीपिका पंचमीने अर्थ करते: उत्कृष्ट अमरणधर्मी अव्यक्तापासून (मुक्त)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परिमुच्यन्ति</span>
+    <span class="word-iast">parimucyanti</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pres. 3rd pl. pass. of pari-√muc</span><span class="bl-mr lang-mr">pari-√muc चे वर्तमानकाळ तृतीय पुरुष अनेकवचन कर्मणि रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: parimucyanti</span><span class="bl-mr lang-mr">या मंत्रात: parimucyanti</span></div>
+  <p class="word-meaning lang-en">are utterly released — freed on every side (Dīpikā: parimucyante, sarvato vimuktā bhavanti)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पूर्णपणे मुक्त होतात — सर्व बाजूंनी विमुक्त (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्वे</span>
+    <span class="word-iast">sarve</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. pl. m. of sarva</span><span class="bl-mr lang-mr">sarva चे प्रथमा अनेकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: sarve</span><span class="bl-mr lang-mr">या मंत्रात: sarve</span></div>
+  <p class="word-meaning lang-en">all (Dīpikā: nikhilāḥ)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व (दीपिका: निखिलाः)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विविक्तदेशे</span>
+    <span class="word-iast">viviktadeśe</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">loc. sg. m., compound vivikta-deśa</span><span class="bl-mr lang-mr">सप्तमी एकवचन पुल्लिंगी, समास vivikta-deśa</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: viviktadeśe</span><span class="bl-mr lang-mr">या मंत्रात: viviktadeśe</span></div>
+  <p class="word-meaning lang-en">in a secluded place (Dīpikā: ekānta-deśe)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एकान्त ठिकाणी (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable</span><span class="bl-mr lang-mr">अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: ca</span><span class="bl-mr lang-mr">या मंत्रात: ca</span></div>
+  <p class="word-meaning lang-en">and — also taking in an unagitated time (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि — अव्याकुल काळाचाही समावेश (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सुखासनस्थः</span>
+    <span class="word-iast">sukhāsanasthaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m., compound sukha-āsana-stha</span><span class="bl-mr lang-mr">प्रथमा एकवचन पुल्लिंगी, समास sukha-āsana-stha</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: sukhāsanasthaḥ</span><span class="bl-mr lang-mr">या मंत्रात: sukhāsanasthaḥ</span></div>
+  <p class="word-meaning lang-en">seated on a comfortable seat — an undisturbing seat of darbha grass and the like (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुखासनावर बसलेला — उद्वेग न करणारे दर्भादी आसन (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शुचिः</span>
+    <span class="word-iast">śuciḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m.</span><span class="bl-mr lang-mr">प्रथमा एकवचन पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: śuciḥ</span><span class="bl-mr lang-mr">या मंत्रात: śuciḥ</span></div>
+  <p class="word-meaning lang-en">pure — possessed of outer and inner purity (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शुचि — बाह्य व आन्तर शौच असलेला (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">समग्रीवशिरःशरीरः</span>
+    <span class="word-iast">samagrīvaśiraḥśarīraḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m., compound sama-grīva-śiras-śarīra</span><span class="bl-mr lang-mr">प्रथमा एकवचन पुल्लिंगी, समास sama-grīva-śiras-śarīra</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: samagrīvaśiraḥśarīraḥ</span><span class="bl-mr lang-mr">या मंत्रात: samagrīvaśiraḥśarīraḥ</span></div>
+  <p class="word-meaning lang-en">with neck, head and body held even — the body straight, seated in padma, svastika or another posture (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मान, डोके व शरीर सम ठेवलेला — ऋजुकाय, पद्म-स्वस्तिकादी आसनात (दीपिका)</p>
+
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Two destinies stand side by side. If some obstruction keeps direct realisation from arising in this body, the renouncers of the previous verse reach the worlds of Brahmā — one world of the created Brahmā spoken of as many, like the storeys of a palace — and at the end of the created order itself, when Brahmā&#x27;s two-parārdha span closes, they are released utterly, from the highest deathless unmanifest itself. Then the text turns back to practice here and now: the place is to be secluded (and the time undisturbed, the Dīpikā adds on the ca), the seat easy, the meditator pure within and without, neck, head and trunk held in one line — the bodily frame for the meditation in the heart that follows.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>येथे दोन गती शेजारी-शेजारी मांडल्या आहेत. या शरीरात साक्षात्कार उत्पन्न होण्यास काही प्रतिबंध झाला तर मागील श्लोकातील यती ब्रह्मलोकांत जातात — कार्यब्रह्माचा एकच लोक, प्रासादाच्या मजल्यांप्रमाणे अनेक म्हटला जातो — आणि विश्वाच्या अन्तकाळी, ब्रह्मदेवाचा द्विपरार्ध काळ संपताना, ते उत्कृष्ट अमरणधर्मी अव्यक्तापासूनही पूर्णपणे मुक्त होतात. मग मजकूर येथल्या साधनेकडे वळतो: स्थान एकान्त असावे (आणि &#x27;च&#x27;कारावरून काळही अव्याकुल, असे दीपिका म्हणते), आसन सुखकर, साधक आतून-बाहेरून शुचि, मान-डोके-शरीर एका रेषेत — पुढे येणाऱ्या हृदयातील ध्यानाची ही शारीरिक चौकट आहे.</p></div>
+
+
+<div class="recnote"><b><span class="bl-en lang-en">Textual note.</span><span class="bl-mr lang-mr">पाठविषयक टीप.</span></b> <span class="bl-en lang-en">The primary text's apparatus records the variant parāmṛtāt for parāmṛtāḥ; the itx main text agrees with the primary's parāmṛtāḥ. The mūla stands as printed.</span><span class="bl-mr lang-mr">प्रधान पाठाच्या टिपांत parāmṛtāḥ साठी parāmṛtāt हा पाठभेद नोंदवला आहे; itx चा मुख्य पाठ प्रधान पाठाच्या parāmṛtāḥ शी जुळतो. मूल छापल्याप्रमाणेच ठेवले आहे.</span></div>
+
+<div class="pagenav"><a href="mantra-3.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Mantra 3</span><span class="bl-mr lang-mr">मंत्र 3</span></div></a><a class="next" href="mantra-5.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Mantra 5</span><span class="bl-mr lang-mr">मंत्र 5</span></div></a></div>
+
+<div class="jayjay end deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Kaivalya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">कैवल्य उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'kaivalya-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

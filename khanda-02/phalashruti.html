@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Phalaśruti — Kaivalya Upaniṣad: “यः शतरूद्रीयम् अधीते सो ऽग्निपूतो भवति स वायुपूतो भवति, स आत्मपूतो भवति स सुरापानात् पूतो भवति स…” — English and Marathi translation, word-by-word analysis and commentary. Kaivalya Upaniṣad Study.">
+<title>Phalaśruti — Kaivalya Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Kaivalya Upaniṣad Study</span><span class="bl-mr lang-mr">कैवल्य उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Kaivalya</span><span class="bl-mr lang-mr">कैवल्य</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html"><span class="bl-en lang-en">Khaṇḍa 2 — The Vision and the Fruit: 'I Am All This' and Kaivalya</span><span class="bl-mr lang-mr">खंड 2 — दर्शन आणि फळ: 'हे सर्व मीच आहे' आणि कैवल्य</span></a><span>&rsaquo;</span>
+  <span class="here">Phalaśruti</span>
+</div>
+<h1>Phalaśruti</h1>
+<p class="meta">Khaṇḍa 2 &middot; द्वितीयः खण्डः — कैवल्यफलम् &middot; Unit 27 of 27</p>
+<div class="pillrow"><span class="chandas"><span class="lang-mr">गद्य &mdash; 2 वाक्ये</span><span class="lang-sep"> &middot; </span><span class="lang-en">Form &middot; gadya (prose) &mdash; 2 sentences</span></span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">यः शतरूद्रीयम् अधीते सो ऽग्निपूतो भवति स वायुपूतो भवति, स आत्मपूतो भवति स सुरापानात् पूतो भवति स ब्रह्महत्यात्पूतो भवति स सुवर्णस्तेयात् पूतो भवति स कृत्याकृत्यात् पूतो भवति तस्माद् अविमुक्तम् आश्रितो भवत्य् आश्रमी सर्वदा सकृद् वा जपेत्</div>
+  <div class="verse-iast">yaḥ śatarūdrīyam adhīte so &#x27;gnipūto bhavati sa vāyupūto bhavati, sa ātmapūto bhavati sa surāpānāt pūto bhavati sa brahmahatyātpūto bhavati sa suvarṇasteyāt pūto bhavati sa kṛtyākṛtyāt pūto bhavati tasmād avimuktam āśrito bhavaty āśramī sarvadā sakṛd vā japet</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">यः शत-रूद्रीयम् अधीते सः अग्नि-पूतः भवति । सः वायु-पूतः भवति । सः आत्म-पूतः भवति । सः सुरा-पानात् पूतः भवति । सः ब्रह्म-हत्यात् पूतः भवति । सः सुवर्ण-स्तेयात् पूतः भवति । सः कृत्य-अ-कृत्यात् पूतः भवति । तस्मात् अ-वि-मुक्तम् आश्रितः भवति । आश्रमी सर्वदा सकृत् वा जपेत् ।</div><div class="vig-iast">yaḥ śata-rūdrīyam adhīte saḥ agni-pūtaḥ bhavati | saḥ vāyu-pūtaḥ bhavati | saḥ ātma-pūtaḥ bhavati | saḥ surā-pānāt pūtaḥ bhavati | saḥ brahma-hatyāt pūtaḥ bhavati | saḥ suvarṇa-steyāt pūtaḥ bhavati | saḥ kṛtya-a-kṛtyāt pūtaḥ bhavati | tasmāt a-vi-muktam āśritaḥ bhavati | āśramī sarvadā sakṛt vā japet |</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">यः शतरूद्रीयम् अधीते सः अग्निपूतः भवति । सः वायुपूतः भवति । सः आत्मपूतः भवति । सः सुरापानात् पूतः भवति । सः ब्रह्महत्यात् पूतः भवति । सः सुवर्णस्तेयात् पूतः भवति । सः कृत्याकृत्यात् पूतः भवति । तस्मात् (सः) अविमुक्तम् आश्रितः भवति । आश्रमी सर्वदा सकृत् वा (शतरूद्रीयं) जपेत् ।</div><div class="vig-iast">yaḥ śatarūdrīyam adhīte saḥ agnipūtaḥ bhavati | saḥ vāyupūtaḥ bhavati | saḥ ātmapūtaḥ bhavati | saḥ surāpānāt pūtaḥ bhavati | saḥ brahmahatyāt pūtaḥ bhavati | saḥ suvarṇasteyāt pūtaḥ bhavati | saḥ kṛtyākṛtyāt pūtaḥ bhavati | tasmāt (saḥ) avimuktam āśritaḥ bhavati | āśramī sarvadā sakṛt vā (śatarūdrīyam) japet |</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Whoever recites this Upanishaḍ belonging to Yajurveḍa, he becomes as pure as Agni (fire). He becomes purified from the sins of theft of gold. He becomes purified from the sins of drinking alcohol. He becomes purified from the sins of murder of a Brahman. He becomes purified from the sins of commission (of those that ought not to be done) and the sins of omission (of those that ought to be done). Therefore he becomes a follower of Brāhman. Were one who has stepped beyond the duties of the four orders of life to recite (this Upanishaḍ) always or even once, he acquires the wisdom that destroys the ocean of Samsāra.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>जो शतरुद्रीयाचे (रुद्राध्यायाचे) पठण करतो, तो अग्नीने पवित्र होतो, तो वायूने पवित्र होतो, तो आत्म्याने पवित्र होतो; तो सुरापानापासून पवित्र होतो, तो ब्रह्महत्येपासून पवित्र होतो, तो सुवर्णचोरीपासून पवित्र होतो, तो कृत्य-अकृत्यापासून पवित्र होतो; म्हणून (तो) अविमुक्ताला आश्रित होतो; आश्रमीने नेहमी किंवा एकदाच जप करावा.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">शङ्करानन्ददीपिका · Śaṅkarānanda&#x27;s Dīpikā</span><span class="bl-mr lang-mr">शङ्करानन्ददीपिका · शंकरानंदांची दीपिका</span></h2>
+<div class="bhashya">
+  <div class="bhashya-label"><span class="bl-en lang-en">मूलम् · the commentary in Sanskrit</span><span class="bl-mr lang-mr">मूलम् · संस्कृत भाष्य</span></div>
+  <div class="deva"><p>एवम्भूतं परमात्मानं प्रतिपत्तुमशक्तस्य अशुद्धान्तःकरणस्य अन्तःकरण-शुद्ध्यर्थमाह, &#x27;यः&#x27; प्रसिद्धः मुमुक्षुः अनुत्पन्न-साक्षात्कारः, &#x27;शतरुद्रियं&#x27; नमस्ते रुद्र इत्यादि रुद्राध्यायम् &#x27;अधीते&#x27; पठति &#x27;यथाशक्ति&#x27; नित्यं, &#x27;सः&#x27; शतरुद्रियाध्यापकः &#x27;अग्निभिः&#x27; श्रौतैः स्मार्तैः पवित्रीकृतः &#x27;पूतो भवति&#x27; स्पष्टम् ; &#x27;सुरापानात्&#x27; मदिरापानात् महापातक-दोषात् &#x27;पूतो भवति&#x27; स्पष्टम् ; &#x27;ब्रह्म-हत्यात्&#x27; ब्रह्महत्यायाः ब्रह्महत्यारूपात् महापातक-दोषात् &#x27;पूतो भवति&#x27; स्पष्टम् ; &#x27;कृत्याकृत्यात्&#x27; कृत्यं करणीयं बुद्धिपूर्वकं पापम्, &#x27;अकृत्यम्&#x27; अबुद्धिपूर्वकं पापं, कृत्यम् अकृत्यञ्च कृत्याकृत्यं, तस्मात्, पूतो भवतीति स्पष्टम् ; &#x27;तस्मात्&#x27; शतरुद्रियाध्यापनात् अविमुक्त-विरुद्धत्वेन मुक्ताः विमुक्ताः पशवः, तेभ्यो व्यतिरिक्तः &#x27;अविमुक्तः&#x27; पशुपतिः, तम् &#x27;आश्रितो भवति&#x27; स्पष्टम् ; &#x27;अत्याश्रमी&#x27; अत्याश्रमः उक्त-परमहंस-लक्षणः, स यस्यास्तीति, सोऽत्याश्रमी, &#x27;सर्वदा&#x27; निरन्तरम्, &#x27;सकृदा&#x27; कदाचिद्वा दिवसे दिवसे एकवारमित्यर्थः ।</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>For one who is unable to attain the Paramātman as thus described, and whose inner organ is impure, [the text] speaks for the sake of the purification of the inner organ. &#x27;Who&#x27; — the well-known seeker of liberation, in whom direct realisation has not yet arisen — &#x27;studies&#x27; — recites — &#x27;the Śatarudrīya&#x27; — the Rudra chapter beginning &#x27;namas te rudra&#x27; — &#x27;according to his ability&#x27; — daily; &#x27;he&#x27; — the student of the Śatarudrīya — &#x27;becomes pure&#x27; — is clear — &#x27;purified by the fires&#x27; — made pure by the śrauta and smārta fires; &#x27;from drinking liquor&#x27; — from the fault of the great sin of drinking liquor — &#x27;he becomes pure&#x27; — is clear; &#x27;from brahman-murder&#x27; — from the fault of the great sin consisting in the murder of a brāhmaṇa — &#x27;he becomes pure&#x27; — is clear; &#x27;from what is done and what is not done&#x27; — &#x27;done&#x27; is sin committed deliberately, &#x27;not done&#x27; is sin committed undeliberately; &#x27;done&#x27; and &#x27;not done&#x27; [together make] &#x27;done-and-not-done&#x27;; from that [he becomes pure] — is clear; &#x27;therefore&#x27; — because of the study of the Śatarudrīya — the beasts who are freed [stand] in contrast with the Never-freed; distinct from them, &#x27;the Never-freed&#x27; (avimukta) is Paśupati; &#x27;he has resorted to him&#x27; — is clear; &#x27;the one of the highest āśrama&#x27; (atyāśramī) — the highest āśrama is the one characterised above as the paramahaṃsa; he who has it is the atyāśramī — &#x27;always&#x27; — uninterruptedly — &#x27;or once&#x27; — or sometimes, once a day — this is the sense.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अशा प्रकारच्या परमात्म्याला प्राप्त करण्यास असमर्थ असलेल्या व ज्याचे अंतःकरण अशुद्ध आहे अशासाठी, अंतःकरणाच्या शुद्धीसाठी [ग्रंथ] सांगतो. &#x27;यः&#x27; — प्रसिद्ध मुमुक्षू, ज्याच्यात साक्षात्कार उत्पन्न झालेला नाही — &#x27;शतरुद्रियं&#x27; — &#x27;नमस्ते रुद्र&#x27; इत्यादी रुद्राध्याय — &#x27;अधीते&#x27; — पठण करतो — &#x27;यथाशक्ति&#x27; — नित्य; &#x27;सः&#x27; — शतरुद्रियाचा अध्यापक — &#x27;अग्निभिः&#x27; — श्रौत व स्मार्त अग्नींनी पवित्रीकृत झालेला — &#x27;पूतो भवति&#x27; — स्पष्ट आहे; &#x27;सुरापानात्&#x27; — मदिरापानाच्या महापातकरूप दोषापासून — &#x27;पूतो भवति&#x27; — स्पष्ट आहे; &#x27;ब्रह्महत्यात्&#x27; — ब्रह्महत्यारूप महापातकदोषापासून — &#x27;पूतो भवति&#x27; — स्पष्ट आहे; &#x27;कृत्याकृत्यात्&#x27; — &#x27;कृत्य&#x27; म्हणजे बुद्धिपूर्वक केलेले पाप, &#x27;अकृत्य&#x27; म्हणजे अबुद्धिपूर्वक केलेले पाप; कृत्य व अकृत्य मिळून कृत्याकृत्य; त्यापासून [तो पूत होतो] — स्पष्ट आहे; &#x27;तस्मात्&#x27; — शतरुद्रियाच्या अध्ययनामुळे — मुक्त झालेले पशू अविमुक्ताच्या विरुद्ध [उभे आहेत]; त्यांहून व्यतिरिक्त असा &#x27;अविमुक्तः&#x27; म्हणजे पशुपती; &#x27;तम् आश्रितो भवति&#x27; — स्पष्ट आहे; &#x27;अत्याश्रमी&#x27; — अत्याश्रम म्हणजे वर सांगितलेल्या परमहंसलक्षणांचा आश्रम; तो ज्याला आहे तो अत्याश्रमी — &#x27;सर्वदा&#x27; — निरंतर — &#x27;सकृदा&#x27; — अथवा कधीतरी, दिवसेंदिवस एकदा — असा अर्थ.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यः</span>
+    <span class="word-iast">yaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun (yad), masc., nom. sg.</span><span class="bl-mr lang-mr">सर्वनाम (yad), पुल्लिंगी, प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this passage: yaḥ</span><span class="bl-mr lang-mr">या परिच्छेदात: yaḥ</span></div>
+  <p class="word-meaning lang-en">who, whoever</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जो, जो कोणी</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शत</span>
+    <span class="word-iast">śata</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">numeral adjective stem (in compound śata-rūdrīya)</span><span class="bl-mr lang-mr">संख्यावाचक विशेषण प्रातिपदिक (मध्ये समास śata-rūdrīya)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this passage: śatarūdrīyam</span><span class="bl-mr lang-mr">या परिच्छेदात: śatarūdrīyam</span></div>
+  <p class="word-meaning lang-en">a hundred</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शंभर, शत</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">रूद्रीयम्</span>
+    <span class="word-iast">rūdrīyam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective, neut., acc. sg. (in compound)</span><span class="bl-mr lang-mr">विशेषण, नपुंसकलिंगी, द्वितीया एकवचन (समास या पदात)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this passage: śatarūdrīyam</span><span class="bl-mr lang-mr">या परिच्छेदात: śatarūdrīyam</span></div>
+  <p class="word-meaning lang-en">relating to Rudra — śatarūdrīya: the Rudra hymn; the Dīpikā: the Rudrādhyāya beginning &#x27;namaste rudra&#x27;</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रुद्रासंबंधी — शतरुद्रीय: दीपिका: &#x27;नमस्ते रुद्र&#x27; इत्यादी रुद्राध्याय</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अधीते</span>
+    <span class="word-iast">adhīte</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb, present tense, 3rd person sg. (from √i with adhi, &#x27;to study&#x27;)</span><span class="bl-mr lang-mr">क्रियापद, वर्तमान काळ, तृतीय पुरुष एकवचन (√i पासून adhi सह, 'अभ्यास करणे')</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this passage: adhīte</span><span class="bl-mr lang-mr">या परिच्छेदात: adhīte</span></div>
+  <p class="word-meaning lang-en">studies, recites — the Dīpikā: paṭhati, he recites, as far as he is able, daily</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अभ्यासतो, पठण करतो — दीपिका: यथाशक्ती नित्य पठण करतो</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सः</span>
+    <span class="word-iast">saḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun (tad), masc., nom. sg.</span><span class="bl-mr lang-mr">सर्वनाम (tad), पुल्लिंगी, प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this passage: so</span><span class="bl-mr lang-mr">या परिच्छेदात: so</span></div>
+  <p class="word-meaning lang-en">he — the Dīpikā: the seeker of liberation in whom direct realisation has not yet arisen</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो — दीपिका: ज्याला अजून साक्षात्कार झालेला नाही असा मुमुक्षू</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अग्नि</span>
+    <span class="word-iast">agni</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">masc. noun stem (in compound agni-pūta)</span><span class="bl-mr lang-mr">पुल्लिंगी नाम प्रातिपदिक (मध्ये समास agni-pūta)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this passage: agnipūto</span><span class="bl-mr lang-mr">या परिच्छेदात: agnipūto</span></div>
+  <p class="word-meaning lang-en">fire — agnipūta: purified by fire; the Dīpikā: purified by the śrauta and smārta fires</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अग्नी — अग्निपूत: दीपिका: श्रौत व स्मार्त अग्नींनी पवित्र केलेला</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पूतः</span>
+    <span class="word-iast">pūtaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">past passive participle of √pū, adjective, masc., nom. sg.</span><span class="bl-mr lang-mr">भूतकालवाचक कर्मणि कृदंत √pū चे, विशेषण, पुल्लिंगी, प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this passage: pūto</span><span class="bl-mr lang-mr">या परिच्छेदात: pūto</span></div>
+  <p class="word-meaning lang-en">purified, cleansed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पवित्र झालेला, शुद्ध</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भवति</span>
+    <span class="word-iast"><span class="bl-en lang-en">bhavati</span><span class="bl-mr lang-mr">bhavati</span></span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb, present tense, 3rd person sg. (from √bhū, &#x27;to be&#x27;)</span><span class="bl-mr lang-mr">क्रियापद, वर्तमान काळ, तृतीय पुरुष एकवचन (√bhū पासून, 'असणे')</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this passage: bhavati</span><span class="bl-mr lang-mr">या परिच्छेदात: bhavati</span></div>
+  <p class="word-meaning lang-en">becomes, is</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>होतो</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वायु</span>
+    <span class="word-iast">vāyu</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">masc. noun stem (in compound vāyu-pūta)</span><span class="bl-mr lang-mr">पुल्लिंगी नाम प्रातिपदिक (मध्ये समास vāyu-pūta)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this passage: vāyupūto</span><span class="bl-mr lang-mr">या परिच्छेदात: vāyupūto</span></div>
+  <p class="word-meaning lang-en">wind, air — vāyupūta: purified by the wind (this clause stands in the primary text only; the Dīpikā does not gloss it)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वायू — वायुपूत: वायूने पवित्र झालेला (ही वाक्यरचना फक्त मुख्य पाठात आहे; दीपिका यावर भाष्य करत नाही)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आत्म</span>
+    <span class="word-iast">ātma</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">masc. noun stem (in compound ātma-pūta)</span><span class="bl-mr lang-mr">पुल्लिंगी नाम प्रातिपदिक (मध्ये समास ātma-pūta)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this passage: ātmapūto</span><span class="bl-mr lang-mr">या परिच्छेदात: ātmapūto</span></div>
+  <p class="word-meaning lang-en">the Self — ātmapūta: purified by the Self (this clause, too, stands in the primary text only and is not glossed by the Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा — आत्मपूत: आत्म्याने पवित्र झालेला (ही वाक्यरचनाही फक्त मुख्य पाठात आहे; दीपिका यावर भाष्य करत नाही)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सुरा</span>
+    <span class="word-iast">surā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">fem. noun stem (in compound surā-pāna)</span><span class="bl-mr lang-mr">feपुल्लिंगी नाम प्रातिपदिक (मध्ये समास surā-pāna)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this passage: surāpānāt</span><span class="bl-mr lang-mr">या परिच्छेदात: surāpānāt</span></div>
+  <p class="word-meaning lang-en">liquor, wine</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुरा, मदिरा</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पानात्</span>
+    <span class="word-iast">pānāt</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">neut. noun, abl. sg. (in compound)</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम, पंचमी एकवचन (समास या पदात)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this passage: surāpānāt</span><span class="bl-mr lang-mr">या परिच्छेदात: surāpānāt</span></div>
+  <p class="word-meaning lang-en">from drinking — surāpānāt: from (the sin of) liquor-drinking; the Dīpikā: from the great-sin fault of drinking liquor</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पिण्यापासून — सुरापानात्: दीपिका: मदिरापानाच्या महापातक-दोषापासून</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्रह्म</span>
+    <span class="word-iast">brahma</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">masc. noun stem (in compound brahma-hatyā)</span><span class="bl-mr lang-mr">पुल्लिंगी नाम प्रातिपदिक (मध्ये समास brahma-hatyā)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this passage: brahmahatyāt</span><span class="bl-mr lang-mr">या परिच्छेदात: brahmahatyāt</span></div>
+  <p class="word-meaning lang-en">a brāhmaṇa (in brahma-hatyā, the killing of a brāhmaṇa)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्राह्मण (ब्रह्महत्या म्हणजे ब्राह्मणाचा वध)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हत्यात्</span>
+    <span class="word-iast">hatyāt</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">fem. noun, abl. sg. (in compound)</span><span class="bl-mr lang-mr">feपुल्लिंगी नाम, पंचमी एकवचन (समास या पदात)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this passage: brahmahatyāt</span><span class="bl-mr lang-mr">या परिच्छेदात: brahmahatyāt</span></div>
+  <p class="word-meaning lang-en">from killing, murder — brahmahatyāt: the Dīpikā: from the great-sin fault that is brahman-murder</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हत्येपासून — ब्रह्महत्यात्: दीपिका: ब्रह्महत्यारूप महापातक-दोषापासून</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सुवर्ण</span>
+    <span class="word-iast">suvarṇa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">neut. noun stem (in compound suvarṇa-steya)</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम प्रातिपदिक (मध्ये समास suvarṇa-steya)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this passage: suvarṇasteyāt</span><span class="bl-mr lang-mr">या परिच्छेदात: suvarṇasteyāt</span></div>
+  <p class="word-meaning lang-en">gold</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुवर्ण, सोने</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्तेयात्</span>
+    <span class="word-iast">steyāt</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">neut. noun, abl. sg. (in compound)</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम, पंचमी एकवचन (समास या पदात)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this passage: suvarṇasteyāt</span><span class="bl-mr lang-mr">या परिच्छेदात: suvarṇasteyāt</span></div>
+  <p class="word-meaning lang-en">from theft — suvarṇasteyāt: from (the sin of) stealing gold (the Dīpikā passes over this clause)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चोरीपासून — सुवर्णस्तेयात्: सोने चोरण्याच्या पापापासून (या वाक्यरचनेवर दीपिका भाष्य करत नाही)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कृत्य</span>
+    <span class="word-iast">kṛtya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">neut. noun stem (in compound kṛtya-akṛtya)</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम प्रातिपदिक (मध्ये समास kṛtya-akṛtya)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this passage: kṛtyākṛtyāt</span><span class="bl-mr lang-mr">या परिच्छेदात: kṛtyākṛtyāt</span></div>
+  <p class="word-meaning lang-en">what is done — the Dīpikā: a sin committed deliberately (buddhi-pūrvaka)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>केलेले कृत्य — दीपिका: बुद्धिपुरस्सर केलेले पाप</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अ</span>
+    <span class="word-iast">a</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">negative prefix (nañ), indeclinable</span><span class="bl-mr lang-mr">निषेधार्थक उपसर्ग (nañ), अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this passage: kṛtyākṛtyāt, avimuktam</span><span class="bl-mr lang-mr">या परिच्छेदात: kṛtyākṛtyāt, avimuktam</span></div>
+  <p class="word-meaning lang-en">not, un- (negation prefix)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नकारवाचक उपसर्ग</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कृत्यात्</span>
+    <span class="word-iast">kṛtyāt</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">neut. noun, abl. sg. (in compound kṛtya-a-kṛtya, final member)</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम, पंचमी एकवचन (मध्ये समास kṛtya-a-kṛtya, अंतिम घटक)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this passage: kṛtyākṛtyāt</span><span class="bl-mr lang-mr">या परिच्छेदात: kṛtyākṛtyāt</span></div>
+  <p class="word-meaning lang-en">from what is done and not done — kṛtyākṛtyāt: the Dīpikā: from sin deliberately and undeliberately committed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कृत्याकृत्यापासून — दीपिका: बुद्धिपुरस्सर व अबुद्धिपुरस्सर केलेल्या पापापासून</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तस्मात्</span>
+    <span class="word-iast">tasmāt</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun (tad), abl. sg., used adverbially</span><span class="bl-mr lang-mr">सर्वनाम (tad), पंचमी एकवचन, क्रियाविशेषण म्हणून वापरलेले</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this passage: tasmād</span><span class="bl-mr lang-mr">या परिच्छेदात: tasmād</span></div>
+  <p class="word-meaning lang-en">therefore</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>म्हणून</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वि</span>
+    <span class="word-iast">vi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verbal/adjectival prefix (upasarga), indeclinable</span><span class="bl-mr lang-mr">क्रियावाचक/विशेषणात्मक उपसर्ग (upasarga), अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this passage: avimuktam</span><span class="bl-mr lang-mr">या परिच्छेदात: avimuktam</span></div>
+  <p class="word-meaning lang-en">apart, asunder</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उपसर्ग: वेगळे</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मुक्तम्</span>
+    <span class="word-iast">muktam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">past passive participle stem of √muc (in compound a-vi-mukta), masc., acc. sg.</span><span class="bl-mr lang-mr">भूतकालवाचक कर्मणि कृदंत प्रातिपदिक √muc चे (मध्ये समास a-vi-mukta), पुल्लिंगी, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this passage: avimuktam</span><span class="bl-mr lang-mr">या परिच्छेदात: avimuktam</span></div>
+  <p class="word-meaning lang-en">freed, released — avimukta: the Never-Forsaking one; the Dīpikā: Paśupati, distinct from the freed paśus</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुक्त — अविमुक्त: दीपिका: मुक्त झालेल्या पशूंपासून वेगळा पशुपती, कधीही न सोडणारा</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आश्रितः</span>
+    <span class="word-iast">āśritaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">past passive participle of √śri with ā, masc., nom. sg.</span><span class="bl-mr lang-mr">भूतकालवाचक कर्मणि कृदंत √śri चे ā सह, पुल्लिंगी, प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this passage: āśrito</span><span class="bl-mr lang-mr">या परिच्छेदात: āśrito</span></div>
+  <p class="word-meaning lang-en">having resorted to, taking refuge in</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आश्रय घेतलेला, शरण गेलेला</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आश्रमी</span>
+    <span class="word-iast">āśramī</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">masc. noun, nom. sg.</span><span class="bl-mr lang-mr">पुल्लिंगी नाम, प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this passage: āśramī</span><span class="bl-mr lang-mr">या परिच्छेदात: āśramī</span></div>
+  <p class="word-meaning lang-en">one who belongs to an āśrama — the Dīpikā&#x27;s lemma reads atyāśramī: one who has stepped beyond the āśramas, marked by the marks of the paramahaṃsa (see the note on this page)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आश्रमी — दीपिकेचा पाठ अत्याश्रमी: आश्रमांच्या पलीकडे गेलेला, परमहंसलक्षणांनी युक्त (या पानावरील टीप पाहा)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्वदा</span>
+    <span class="word-iast"><span class="bl-en lang-en">sarvadā</span><span class="bl-mr lang-mr">sarvadā</span></span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable adverb</span><span class="bl-mr lang-mr">अव्यय क्रियाविशेषण</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this passage: sarvadā</span><span class="bl-mr lang-mr">या परिच्छेदात: sarvadā</span></div>
+  <p class="word-meaning lang-en">always — the Dīpikā: nirantaram, without break</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सदैव — दीपिका: निरंतर</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सकृत्</span>
+    <span class="word-iast">sakṛt</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable adverb</span><span class="bl-mr lang-mr">अव्यय क्रियाविशेषण</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this passage: sakṛd</span><span class="bl-mr lang-mr">या परिच्छेदात: sakṛd</span></div>
+  <p class="word-meaning lang-en">once — the Dīpikā: kadācid vā, or once, day by day</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एकदा — दीपिका: किंवा रोज एकदा</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वा</span>
+    <span class="word-iast">vā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable particle</span><span class="bl-mr lang-mr">अव्यय निपात</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this passage: vā</span><span class="bl-mr lang-mr">या परिच्छेदात: vā</span></div>
+  <p class="word-meaning lang-en">or</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>किंवा</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जपेत्</span>
+    <span class="word-iast">japet</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb, optative, 3rd person sg. (from √jap, &#x27;to murmur, repeat&#x27;)</span><span class="bl-mr lang-mr">क्रियापद, विध्यर्थ, तृतीय पुरुष एकवचन (√jap पासून, &#x27;murmur, repeat&#x27;)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this passage: japet</span><span class="bl-mr lang-mr">या परिच्छेदात: japet</span></div>
+  <p class="word-meaning lang-en">he should repeat, recite (as japa)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जप करावा</p>
+
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The Dīpikā states the phalaśruti&#x27;s purpose exactly: it is spoken for the seeker whose inner organ is still impure and who cannot yet realise the Paramātman, for the purification of that organ. Reciting the Śatarudrīya — the Rudra chapter beginning &#x27;namaste rudra&#x27; — he is purified as by the sacred fires themselves, and the great sins fall away: liquor-drinking, brahman-murder, and sin committed deliberately or undeliberately alike; the clauses on purification by wind and by the Self, and on gold-theft, the Dīpikā passes over in silence, and their sense rests on the mūla alone. Therefore he takes refuge in Avimukta, Paśupati the Never-Forsaking, who stands distinct from the freed paśus; and the one beyond the āśramas — so the Dīpikā&#x27;s lemma reads, atyāśramī, marked by the marks of the paramahaṃsa — repeats it always, or even once a day.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>दीपिका फलश्रुतीचा उद्देश अचूक सांगते: ज्याचे अंतःकरण अजून अशुद्ध आहे आणि ज्याला परमात्म्याचा साक्षात्कार अजून शक्य नाही, त्याच्या अंतःकरणशुद्धीसाठी हे सांगितले आहे. &#x27;नमस्ते रुद्र&#x27;ने सुरू होणाऱ्या रुद्राध्यायाचे — शतरुद्रीयाचे — पठण केल्याने तो पवित्र अग्नींनी शुद्ध झाल्यासारखा होतो आणि महापापे गळून पडतात: सुरापान, ब्रह्महत्या आणि बुद्धिपुरस्सर वा अबुद्धिपुरस्सर केलेली पापेही; वायूने व आत्म्याने पवित्र होण्याच्या आणि सुवर्णचोरीच्या वाक्यरचनांवर दीपिका मौन बाळगते, त्यांचा अर्थ मूळ पाठावरच अवलंबून आहे. म्हणून तो अविमुक्ताला — मुक्त पशूंपासून वेगळ्या, कधीही न सोडणाऱ्या पशुपतीला — शरण जातो; आणि आश्रमांच्या पलीकडे गेलेला (दीपिकेचा पाठ: अत्याश्रमी, परमहंसलक्षणांनी युक्त) त्याचा जप नेहमी किंवा रोज एकदाही करतो.</p></div>
+
+
+<div class="recnote"><b><span class="bl-en lang-en">Textual note.</span><span class="bl-mr lang-mr">पाठविषयक टीप.</span></b> <span class="bl-en lang-en">The primary text carries seven purification clauses, adding sa vāyupūto bhavati (&#x27;he becomes purified by Vāyu&#x27;) and sa ātmapūto bhavati (&#x27;he becomes purified by the Self&#x27;); the itx witness has five, and Aiyar renders exactly those five — in his order, gold-theft before alcohol — with neither added clause. The primary text reads śatarūdrīyam (with long ū); the itx witness reads śatarudriyam, and Śaṅkarānanda&#x27;s Dīpikā quotes the lemma as śatarudriyaṃ, with the itx form. The mūla stands as printed. The primary text prints brahmahatyāt (ablative without visarga, as printed); the itx witness reads brahmahatyāyāḥ. The Dīpikā&#x27;s lemma is brahmahatyāt, glossed brahmahatyāyāḥ — the commentary of the same edition thus supports the primary reading. The primary text closes with āśramī; the itx witness reads atyāśramī, the Dīpikā&#x27;s lemma is atyāśramī, and Aiyar renders atyāśramī (&#x27;one who has stepped beyond the duties of the four orders of life&#x27;). The mūla stands as printed. The Dīpikā&#x27;s gloss comments on the agni, surāpāna, brahmahatyā and kṛtyākṛtya clauses — marking each &#x27;clear&#x27; (स्पष्टम्) — and passes over the vāyupūta, ātmapūta and suvarṇasteya clauses without separate comment. Editor&#x27;s note (1872): at bhavaty āśramī in the mūla, the reading bhavadatyāśramī is approved by Śaṅkarānanda (śaṅkara-sammataḥ) and is the consistent one. This prose stands in the text between 23* and v. 24, and the edition&#x27;s Dīpikā glosses it and v. 24 continuously, in textual order; the gloss is split at v. 24&#x27;s pratīka (anena) — this page carries the phalaśruti&#x27;s part, and Mantra 24&#x27;s page carries the verse&#x27;s part.</span><span class="bl-mr lang-mr">प्रधान पाठात सात शुद्धिवाक्ये आहेत; त्यात sa vāyupūto bhavati (&#x27;तो वायूने पवित्र होतो&#x27;) आणि sa ātmapūto bhavati (&#x27;तो आत्म्याने पवित्र होतो&#x27;) ही अधिक आहेत; itx साक्षीपाठात पाच आहेत, आणि अय्यर नेमकी तीच पाच भाषांतरित करतात — त्यांच्या क्रमात सुवर्णचोरी मद्यपानाआधी — दोन्ही अधिक वाक्यांशिवाय. प्रधान पाठ śatarūdrīyam (दीर्घ ū) वाचतो; itx साक्षीपाठ śatarudriyam, आणि शंकरानंदांची दीपिका itx रूपासह śatarudriyaṃ हे प्रतीक घेते. मूल छापल्याप्रमाणे ठेवले आहे. प्रधान पाठ brahmahatyāt (विसर्गाशिवाय पंचमी, छापल्याप्रमाणे) छापतो; itx साक्षीपाठ brahmahatyāyāḥ. दीपिकेचे प्रतीक brahmahatyāt आहे, अर्थ brahmahatyāyāḥ — अशा रीतीने त्याच आवृत्तीची टीका प्रधान पाठाला आधार देते. प्रधान पाठ āśramī ने संपतो; itx साक्षीपाठ atyāśramī, दीपिकेचे प्रतीक atyāśramī, आणि अय्यर atyāśramī (&#x27;चार आश्रमांची कर्तव्ये ओलांडलेला&#x27;) असे भाषांतर करतात. मूल छापल्याप्रमाणे ठेवले आहे. दीपिकेची टीका अग्नी, सुरापान, ब्रह्महत्या आणि कृत्याकृत्य या वाक्यांवर बोलते — प्रत्येकाला &#x27;स्पष्टम्&#x27; म्हणते — आणि vāyupūta, ātmapūta व suvarṇasteya या वाक्यांवर वेगळे भाष्य न करता पुढे जाते. संपादकीय टीप (1872): मूलातील bhavaty āśramī येथे bhavadatyāśramī हा पाठ शंकरानंदांना मान्य (śaṅkara-sammataḥ) आणि सुसंगत आहे. हे गद्य पाठात 23* आणि श्लोक 24 यांच्यामध्ये येते, आणि आवृत्तीची दीपिका त्यावर आणि श्लोक 24 वर पाठक्रमाने सलग टीका करते; टीका श्लोक 24 च्या प्रतीकावर (anena) विभागली आहे — या पानावर फलश्रुतीचा भाग, मंत्र 24 च्या पानावर श्लोकाचा भाग.</span></div>
+
+<div class="pagenav"><a href="mantra-26.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Mantra 24</span><span class="bl-mr lang-mr">मंत्र 24</span></div></a><a class="next" href="index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Kaivalya index</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Kaivalya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">कैवल्य उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'kaivalya-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

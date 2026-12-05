@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Mantra 24 — Kaivalya Upaniṣad: “अनेन ज्ञानम् आप्नोति संसारार्णवनाशनम् । तस्माद् एवं विदित्वैनं कैवल्यं पदम् अश्नुते । कैवल्यं पदम्…” — English and Marathi translation, word-by-word analysis and commentary. Kaivalya Upaniṣad Study.">
+<title>Mantra 24 — Kaivalya Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Kaivalya Upaniṣad Study</span><span class="bl-mr lang-mr">कैवल्य उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Kaivalya</span><span class="bl-mr lang-mr">कैवल्य</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html"><span class="bl-en lang-en">Khaṇḍa 2 — The Vision and the Fruit: 'I Am All This' and Kaivalya</span><span class="bl-mr lang-mr">खंड 2 — दर्शन आणि फळ: 'हे सर्व मीच आहे' आणि कैवल्य</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Mantra 24</span><span class="bl-mr lang-mr">मंत्र 24</span></span>
+</div>
+<h1><span class="bl-en lang-en">Mantra 24</span><span class="bl-mr lang-mr">मंत्र 24</span></h1>
+<p class="meta">Khaṇḍa 2 &middot; द्वितीयः खण्डः — कैवल्यफलम् &middot; Unit 26 of 27</p>
+<div class="pillrow"><span class="chandas"><span class="lang-mr">रूप &middot; पद्य</span><span class="lang-sep"> &middot; </span><span class="lang-en">Form &middot; padya (verse) &middot; Verse (padya) — segments of 16, 16, 8 syllables (counted from the received text)</span></span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">अनेन ज्ञानम् आप्नोति संसारार्णवनाशनम् । तस्माद् एवं विदित्वैनं कैवल्यं पदम् अश्नुते । कैवल्यं पदम् अश्नुते</div>
+  <div class="verse-iast">anena jñānam āpnoti saṃsārārṇavanāśanam | tasmād evaṃ viditvainaṃ kaivalyaṃ padam aśnute | kaivalyaṃ padam aśnute</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">अनेन ज्ञानम् आप्नोति संसार-अर्णव-नाशनम् । तस्मात् एवं विदित्वा एनं कैवल्यं पदम् अश्नुते । कैवल्यं पदम् अश्नुते ॥</div><div class="vig-iast">anena jñānam āpnoti saṃsāra-arṇava-nāśanam | tasmāt evaṃ viditvā enaṃ kaivalyaṃ padam aśnute | kaivalyaṃ padam aśnute ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">अनेन (सः) संसार-अर्णव-नाशनम् ज्ञानम् आप्नोति । तस्मात् एवं एनं विदित्वा (सः) कैवल्यं पदम् अश्नुते । कैवल्यं पदम् अश्नुते ॥</div><div class="vig-iast">anena (saḥ) saṃsāra-arṇava-nāśanam jñānam āpnoti | tasmāt evaṃ enaṃ viditvā (saḥ) kaivalyaṃ padam aśnute | kaivalyaṃ padam aśnute ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Therefore having known Him, he attains the Kaivalya State (or state of isolation or emancipation)—yea, he attains the Kaivalya State.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>याद्वारे संसारसागराचा नाश करणारे ज्ञान प्राप्त होते; म्हणून असे त्याला (परमात्म्याला) जाणून (मनुष्य) कैवल्यपद प्राप्त करतो — कैवल्यपद प्राप्त करतो.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">शङ्करानन्ददीपिका · Śaṅkarānanda&#x27;s Dīpikā</span><span class="bl-mr lang-mr">शङ्करानन्ददीपिका · शंकरानंदांची दीपिका</span></h2>
+<div class="bhashya">
+  <div class="bhashya-label"><span class="bl-en lang-en">मूलम् · the commentary in Sanskrit</span><span class="bl-mr lang-mr">मूलम् · संस्कृत भाष्य</span></div>
+  <div class="deva"><p>&#x27;अनेन&#x27; रुद्राध्यायजपेन &#x27;ज्ञानम्&#x27; अहं ब्रह्मास्मीति साक्षात्काररूपम् &#x27;आप्नोति&#x27; प्राप्नोति &#x27;संसारार्णव-नाशनं&#x27; संसार-सागर-शोषणम् । यस्मात् रुद्राध्यायजपः अशेष-पाप-निर्हरणद्वारा ब्रह्मज्ञानहेतुः &#x27;तस्मात्&#x27; ततः &#x27;एवम्&#x27; उक्तेन प्रकारेण त्रिनेत्रध्यान-रुद्राध्यायाध्ययनेन &#x27;विदित्वा&#x27; साक्षात्कृत्वा &#x27;एनं&#x27; परमात्मानं &#x27;कैवल्यं&#x27; केवलस्य आत्मनो भावः कैवल्यं, तत् &#x27;फलं&#x27; पुरुषाभिलाष-विषयं सर्वपुरुषार्थ-समाप्तिभूतम् &#x27;अश्नुते&#x27; प्राप्नोति, &#x27;कैवल्यं फलमश्नुते&#x27; व्याख्यातम् । पदाभ्यासः उपनिषत्-समाप्त्यर्थः ।</p><p>इति श्रीपरमहंस-परिव्राजकाचार्यानन्दात्म-(१)पूज्यपाद-शिष्यस्य श्रीशङ्करानन्द-भगवतः कृतिः कैवल्योपनिषद्दीपिका समाप्ता ।</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>&#x27;By this&#x27; — by the repetition (japa) of the Rudra chapter — &#x27;knowledge&#x27; — of the form of the direct realisation &#x27;I am Brahman&#x27; — &#x27;he obtains&#x27; — attains — &#x27;the destroyer of the ocean of saṃsāra&#x27; — the drier-up of the sea of saṃsāra. Since the japa of the Rudra chapter is a cause of the knowledge of Brahman, through the removal of all sins, &#x27;therefore&#x27; — from that — &#x27;thus&#x27; — in the manner stated, by meditation on the Three-eyed One and by study of the Rudra chapter — &#x27;having known&#x27; — having realised — &#x27;him&#x27; — the Paramātman — &#x27;kaivalya&#x27; — the state of the absolute Self is kaivalya — that &#x27;fruit&#x27; — the object of man&#x27;s desire, in which all human aims are consummated — &#x27;he attains&#x27; — reaches; &#x27;attains the fruit, kaivalya&#x27; — already explained. The repetition of the words [in the verse] is for the conclusion of the Upaniṣad.</p><p>Here ends the Dīpikā on the Kaivalya Upaniṣad, the work of the venerable Śaṅkarānanda, disciple of the worshipful Ānandātman, teacher of paramahaṃsa wandering ascetics.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>&#x27;अनेन&#x27; — रुद्राध्यायाच्या जपाने — &#x27;ज्ञानम्&#x27; — &#x27;अहं ब्रह्मास्मि&#x27; या साक्षात्काररूप — &#x27;आप्नोति&#x27; — प्राप्त करतो — &#x27;संसारार्णवनाशनं&#x27; — संसारसागराचे शोषण करणारे. रुद्राध्यायाचा जप हा अशेष पापांच्या निर्हरणाद्वारे ब्रह्मज्ञानाचा हेतू असल्याने, &#x27;तस्मात्&#x27; — म्हणून — &#x27;एवम्&#x27; — उक्त प्रकारे, त्रिनेत्राचे ध्यान व रुद्राध्यायाचे अध्ययन यांनी — &#x27;विदित्वा&#x27; — साक्षात्कार करून — &#x27;एनं&#x27; — परमात्म्याला — &#x27;कैवल्यं&#x27; — केवल आत्म्याचा भाव म्हणजे कैवल्य — ते &#x27;फलं&#x27; — पुरुषाच्या अभिलाषेचा विषय, सर्व पुरुषार्थांची समाप्ती असलेले — &#x27;अश्नुते&#x27; — प्राप्त करतो; &#x27;कैवल्यं फलमश्नुते&#x27; — व्याख्यान झाले. पदांचा अभ्यास उपनिषदाच्या समाप्तीसाठी आहे.</p><p>परमहंस परिव्राजकाचार्य, पूज्यपाद आनंदात्मा यांचे शिष्य श्रीशंकरानंद भगवंत यांची कृती, कैवल्योपनिषद्दीपिका, येथे समाप्त झाली.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनेन</span>
+    <span class="word-iast">anena</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun (idam/etad), neut., instr. sg.</span><span class="bl-mr lang-mr">सर्वनाम (idam/etad), नपुंसकलिंगी, तृतीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: anena</span><span class="bl-mr lang-mr">या मंत्रात: anena</span></div>
+  <p class="word-meaning lang-en">by this — the Dīpikā specifies: by the repetition (japa) of the Rudra chapter</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>याद्वारे — दीपिका स्पष्ट करते: रुद्राध्यायाच्या जपाने</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ज्ञानम्</span>
+    <span class="word-iast">jñānam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">neut. noun, acc. sg.</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: jñānam</span><span class="bl-mr lang-mr">या मंत्रात: jñānam</span></div>
+  <p class="word-meaning lang-en">knowledge — the Dīpikā: the direct realisation in the form &#x27;I am Brahman&#x27;</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञान — दीपिका: &#x27;मी ब्रह्म आहे&#x27; या रूपाचा साक्षात्कार</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आप्नोति</span>
+    <span class="word-iast">āpnoti</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb, present tense, 3rd person sg. (from √āp, &#x27;to obtain&#x27;)</span><span class="bl-mr lang-mr">क्रियापद, वर्तमान काळ, तृतीय पुरुष एकवचन (√āp पासून, 'मिळवणे')</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: āpnoti</span><span class="bl-mr lang-mr">या मंत्रात: āpnoti</span></div>
+  <p class="word-meaning lang-en">attains, obtains</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्राप्त करतो</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">संसार</span>
+    <span class="word-iast">saṃsāra</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">masc. noun stem (in compound saṃsāra-arṇava)</span><span class="bl-mr lang-mr">पुल्लिंगी नाम प्रातिपदिक (मध्ये समास saṃsāra-arṇava)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: saṃsārārṇavanāśanam</span><span class="bl-mr lang-mr">या मंत्रात: saṃsārārṇavanāśanam</span></div>
+  <p class="word-meaning lang-en">the round of rebirth, worldly existence</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संसार, जन्ममृत्यूचा फेरा</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अर्णव</span>
+    <span class="word-iast">arṇava</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">masc. noun stem (in compound)</span><span class="bl-mr lang-mr">पुल्लिंगी नाम प्रातिपदिक (समास या पदात)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: saṃsārārṇavanāśanam</span><span class="bl-mr lang-mr">या मंत्रात: saṃsārārṇavanāśanam</span></div>
+  <p class="word-meaning lang-en">the ocean</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सागर, अर्णव</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नाशनम्</span>
+    <span class="word-iast">nāśanam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective, neut., acc. sg. (in compound)</span><span class="bl-mr lang-mr">विशेषण, नपुंसकलिंगी, द्वितीया एकवचन (समास या पदात)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: saṃsārārṇavanāśanam</span><span class="bl-mr lang-mr">या मंत्रात: saṃsārārṇavanāśanam</span></div>
+  <p class="word-meaning lang-en">destroying, drying up — saṃsārārṇavanāśana: the Dīpikā: that which dries up the ocean of saṃsāra</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाश करणारे — संसारार्णवनाशन: दीपिका: संसारसागर शोषून टाकणारे</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तस्मात्</span>
+    <span class="word-iast">tasmāt</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun (tad), abl. sg., used adverbially</span><span class="bl-mr lang-mr">सर्वनाम (tad), पंचमी एकवचन, क्रियाविशेषण म्हणून वापरलेले</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: tasmād</span><span class="bl-mr lang-mr">या मंत्रात: tasmād</span></div>
+  <p class="word-meaning lang-en">therefore — the Dīpikā: because the Rudra-japa, by removing all sin, is a cause of the knowledge of Brahman</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>म्हणून — दीपिका: रुद्रजप सर्व पापे नष्ट करून ब्रह्मज्ञानाचे कारण असल्यामुळे</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एवं</span>
+    <span class="word-iast">evaṃ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable adverb</span><span class="bl-mr lang-mr">अव्यय क्रियाविशेषण</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: evaṃ</span><span class="bl-mr lang-mr">या मंत्रात: evaṃ</span></div>
+  <p class="word-meaning lang-en">thus — the Dīpikā: in the manner stated, by meditation on the three-eyed one and by study of the Rudra chapter</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असे — दीपिका: सांगितलेल्या प्रकारे, त्रिनेत्राचे ध्यान व रुद्राध्यायाचे अध्ययन करून</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विदित्वा</span>
+    <span class="word-iast">viditvā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">absolutive (gerund) of √vid, &#x27;to know&#x27;</span><span class="bl-mr lang-mr">√vid चे पूर्वकालवाचक धातुसाधित, 'जाणणे'</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: viditvainaṃ</span><span class="bl-mr lang-mr">या मंत्रात: viditvainaṃ</span></div>
+  <p class="word-meaning lang-en">having known, having realised</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जाणून, साक्षात्कार करून</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एनं</span>
+    <span class="word-iast">enaṃ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun (enad), masc., acc. sg.</span><span class="bl-mr lang-mr">सर्वनाम (enad), पुल्लिंगी, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: viditvainaṃ</span><span class="bl-mr lang-mr">या मंत्रात: viditvainaṃ</span></div>
+  <p class="word-meaning lang-en">Him, this one — the Dīpikā: enaṃ paramātmānam, this supreme Self</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याला — दीपिका: या परमात्म्याला</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कैवल्यं</span>
+    <span class="word-iast">kaivalyaṃ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">neut. noun, acc. sg.</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: kaivalyaṃ</span><span class="bl-mr lang-mr">या मंत्रात: kaivalyaṃ</span></div>
+  <p class="word-meaning lang-en">absolute aloneness, liberation — the Dīpikā: the state (bhāva) of the Self as the alone</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कैवल्य, परिपूर्ण मुक्ती — दीपिका: केवल आत्म्याचा भाव</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पदम्</span>
+    <span class="word-iast">padam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">neut. noun, acc. sg.</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: padam</span><span class="bl-mr lang-mr">या मंत्रात: padam</span></div>
+  <p class="word-meaning lang-en">the state, the goal — the Dīpikā construes the word as phalam, the fruit (see the note on this page)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पद, अवस्था, ध्येय — दीपिका याचा अर्थ &#x27;फल&#x27; असा घेते (या पानावरील टीप पाहा)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अश्नुते</span>
+    <span class="word-iast">aśnute</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb, present tense, 3rd person sg. (from √aś, &#x27;to reach, enjoy&#x27;)</span><span class="bl-mr lang-mr">क्रियापद, वर्तमान काळ, तृतीय पुरुष एकवचन (√aś पासून, 'पोहोचणे, भोगणे')</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: aśnute</span><span class="bl-mr lang-mr">या मंत्रात: aśnute</span></div>
+  <p class="word-meaning lang-en">attains, reaches</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्राप्त करतो</p>
+
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The Upaniṣad closes by tying its fruit to its means: by this — by the repetition of the Rudra chapter, says the Dīpikā, which washes away every sin and so makes knowledge possible — one obtains the knowledge &#x27;I am Brahman&#x27; in direct realisation, the knowledge that dries up the ocean of saṃsāra. Therefore, having realised Him in the manner taught, one attains the state of kaivalya, the Self&#x27;s being alone. Śaṅkarānanda construes the closing word as phalam, the fruit in which all human aims are completed, and notes that the repeated pāda — kaivalyaṃ padam aśnute, twice — marks the completion of the Upaniṣad.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>उपनिषद शेवटी फळाला साधनाशी जोडते: याद्वारे — रुद्राध्यायाच्या जपाने, असे दीपिका म्हणते, जो जप सर्व पापे धुवून ज्ञान शक्य करतो — &#x27;मी ब्रह्म आहे&#x27; या साक्षात्काररूप ज्ञानाची प्राप्ती होते, संसारसागर शोषून टाकणाऱ्या ज्ञानाची. म्हणून, शिकवल्या प्रकारे त्याचा साक्षात्कार करून, कैवल्यपदाची — आत्म्याच्या केवळ असण्याची — प्राप्ती होते. शंकरानंद शेवटच्या शब्दाचा अर्थ &#x27;फल&#x27; असा घेतात, ज्यामध्ये सर्व पुरुषार्थ पूर्ण होतात, आणि &#x27;कैवल्यं पदम् अश्नुते&#x27; या चरणाची पुनरावृत्ती उपनिषदाची समाप्ती दर्शवते असे नोंदवतात.</p></div>
+
+
+<div class="recnote"><b><span class="bl-en lang-en">Textual note.</span><span class="bl-mr lang-mr">पाठविषयक टीप.</span></b> <span class="bl-en lang-en">Both main texts read padam — kaivalyaṃ padam aśnute, the closing pāda repeated, as the received text prints it; the primary text&#x27;s apparatus records the variant phalam. The mūla stands as printed. Śaṅkarānanda&#x27;s Dīpikā construes the closing word as phalam: its gloss runs &#x27;कैवल्यं फलमश्नुते&#x27; (kaivalyaṃ phalam aśnute) and remarks that the repetition of the pāda (padābhyāsaḥ) marks the completion of the Upaniṣad. Editor&#x27;s note (1872): the footnote at Ānandātma- in the colophon below begins &#x27;दीपिकायां, चार्यनन्दात्म-&#x27; and breaks off — it is truncated in the edition itself and is recorded as printed. The edition prints no ॥ २४ ॥ marker after this verse: its Dīpikā segment glosses the phalaśruti prose and this verse continuously, in textual order. The gloss is split at this verse&#x27;s pratīka (anena) — the phalaśruti&#x27;s part stands on the Phalaśruti page, this verse&#x27;s part here. The segment then runs on into the edition&#x27;s colophon, appended above as the closing paragraph; it names the work as Śaṅkarānanda&#x27;s Dīpikā on the Kaivalya Upaniṣad, his guru being Ānandātma-pūjyapāda.</span><span class="bl-mr lang-mr">दोन्ही मुख्य पाठ padam वाचतात — kaivalyaṃ padam aśnute, परंपरेने आलेल्या पाठाप्रमाणे समारोपाचा चरण पुनरुक्त; प्रधान पाठाच्या टिपांत phalam हा पाठभेद नोंदला आहे. मूल छापल्याप्रमाणे ठेवले आहे. शंकरानंदांची दीपिका शेवटचा शब्द phalam असा घेते: तिची टीका &#x27;कैवल्यं फलमश्नुते&#x27; (kaivalyaṃ phalam aśnute) अशी आहे आणि चरणाची पुनरावृत्ती (padābhyāsaḥ) उपनिषदाची समाप्ती दर्शवते असे नमूद करते. संपादकीय टीप (1872): खालील समाप्तिवाक्यातील Ānandātma- वरील तळटीप &#x27;दीपिकायां, चार्यनन्दात्म-&#x27; अशी सुरू होऊन तुटते — आवृत्तीतच ती अपूर्ण आहे आणि छापल्याप्रमाणे नोंदली आहे. आवृत्ती या श्लोकानंतर ॥ २४ ॥ खूण छापत नाही: तिचा दीपिकाखंड फलश्रुतीचे गद्य आणि हा श्लोक यांवर पाठक्रमाने सलग टीका करतो. टीका या श्लोकाच्या प्रतीकावर (anena) विभागली आहे — फलश्रुतीचा भाग फलश्रुती पानावर, या श्लोकाचा भाग येथे. खंड पुढे आवृत्तीच्या समाप्तिवाक्यात जातो, जे वर शेवटचा परिच्छेद म्हणून जोडले आहे; ते या ग्रंथाला कैवल्य उपनिषदावरील शंकरानंदांची दीपिका म्हणते, त्यांचे गुरू आनंदात्म-पूज्यपाद.</span></div>
+
+<div class="pagenav"><a href="mantra-25.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Mantra 23*</div></a><a class="next" href="phalashruti.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Phalaśruti</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Kaivalya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">कैवल्य उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'kaivalya-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

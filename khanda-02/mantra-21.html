@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Mantra 20 — Kaivalya Upaniṣad: “अणोर् अणियान् अहम् एव तद्वन् महान् अहं विश्वम् अहं विचित्रम् । पुरातनो ऽहं पुरुषो ऽहम् ईशो हिरण्मयो…” — English and Marathi translation, word-by-word analysis and commentary. Kaivalya Upaniṣad Study.">
+<title>Mantra 20 — Kaivalya Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Kaivalya Upaniṣad Study</span><span class="bl-mr lang-mr">कैवल्य उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Kaivalya</span><span class="bl-mr lang-mr">कैवल्य</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html"><span class="bl-en lang-en">Khaṇḍa 2 — The Vision and the Fruit: 'I Am All This' and Kaivalya</span><span class="bl-mr lang-mr">खंड 2 — दर्शन आणि फळ: 'हे सर्व मीच आहे' आणि कैवल्य</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Mantra 20</span><span class="bl-mr lang-mr">मंत्र 20</span></span>
+</div>
+<h1><span class="bl-en lang-en">Mantra 20</span><span class="bl-mr lang-mr">मंत्र 20</span></h1>
+<p class="meta">Khaṇḍa 2 &middot; द्वितीयः खण्डः — कैवल्यफलम् &middot; Unit 21 of 27</p>
+<div class="pillrow"><span class="chandas"><span class="lang-mr">छंद &middot; <span class="deva">त्रिष्टुभ्</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Chandas &middot; Triṣṭubh</span></span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">अणोर् अणियान् अहम् एव तद्वन् महान् अहं विश्वम् अहं विचित्रम् । पुरातनो ऽहं पुरुषो ऽहम् ईशो हिरण्मयो ऽहं शिवरूपम् अस्मि</div>
+  <div class="verse-iast">aṇor aṇiyān aham eva tadvan mahān ahaṃ viśvam ahaṃ vicitram | purātano &#x27;haṃ puruṣo &#x27;ham īśo hiraṇmayo &#x27;haṃ śivarūpam asmi</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">अणोः अणीयान् अहम् एव तत्-वत् महान् अहम् विश्वम् अहम् वि-चित्रम् । पुरातनः अहम् पुरुषः अहम् ईशः हिरण्मयः अहम् शिव-रूपम् अस्मि ॥</div><div class="vig-iast">aṇoḥ aṇiyān aham eva tat-vat mahān aham viśvam aham vi-citraṃ | purātanaḥ aham puruṣaḥ aham īśaḥ hiraṇmayaḥ aham śiva-rūpam asmi ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">अणोः अणीयान् अहम् एव । तत्-वत् महान् अहम् । विश्वम् अहम् । वि-चित्रं (विश्वम्) अहम् । पुरातनः अहम् । पुरुषः अहम् । ईशः अहम् । हिरण्मयः अहम् । शिव-रूपम् अहम् अस्मि ॥</div><div class="vig-iast">aṇoḥ aṇiyān aham eva | tat-vat mahān aham | viśvam aham | vi-citraṃ (viśvam) aham | purātanaḥ aham | puruṣaḥ aham | īśaḥ aham | hiraṇmayaḥ aham | śiva-rūpam aham asmi ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>I am the atom of atoms; so am I the biggest (of all). I am this diversified universe. I am the oldest of all. I am Purusha. I am Īśa (the Lord). I am of the form of Jyoṭis (light) and of the form of happiness.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मी अणूहूनही अणू आहे; त्याचप्रमाणे मी महान आहे; मी हे विश्व आहे; मी विचित्र (नानारूप) आहे; मी पुरातन आहे; मी पुरुष आहे; मी ईश आहे; मी हिरण्मय आहे; मी शिवरूप आहे.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">शङ्करानन्ददीपिका · Śaṅkarānanda&#x27;s Dīpikā</span><span class="bl-mr lang-mr">शङ्करानन्ददीपिका · शंकरानंदांची दीपिका</span></h2>
+<div class="bhashya">
+  <div class="bhashya-label"><span class="bl-en lang-en">मूलम् · the commentary in Sanskrit</span><span class="bl-mr lang-mr">मूलम् · संस्कृत भाष्य</span></div>
+  <div class="deva"><p>&#x27;अणोः&#x27; अणुपरिमाणात् (१) &#x27;अणीयान्&#x27; अतिशयेनाणुः &#x27;अहमेव&#x27; जगत्कारणम् अहंप्रत्यय-व्यवहारस्य योग्यः, नत्वन्यः, &#x27;तद्वत्&#x27; यथा अणुः, तथा महान् सर्वस्मादभ्यधिकः, अहं व्याख्यातम् ; अणीयसां महताञ्च कारणानां यथा भेदः, तथा तत्रापि स्यादित्यत आह, &#x27;विश्वं&#x27; साविद्यं भूत-भौतिकं प्रपञ्चजातम्, अहं व्याख्यातम् ; अस्य तत्त्वाभेद-राहित्ये स्वस्मादप्यभेदः स्यादित्यत आह, &#x27;विचित्रं&#x27; विविधं स्वयमनन्तभेदवदित्यर्थः । तदभिन्नस्य तस्य तवाप्याधुनिकत्वं स्यादित्यत आह, &#x27;पुरातनः&#x27; चिरन्तनः आधुनिक-सर्पधारा-बलीवर्द-मूत्रितत्वाद्यभिन्ना चिरन्तनी रज्जुरिव, अहं व्याख्यातम् ; &#x27;पुरुषः&#x27; परिपूर्णो वस्तुतः, अहं व्याख्यातम् ; अविद्यादशायाम् &#x27;ईशः&#x27; नियन्ता, नियन्तृत्वे सामर्थ्यमाह, &#x27;हिरण्मयः&#x27; ज्ञानप्रचुरः तत्प्रधानो वा आदित्यस्थः सर्वकार्यकारणात्मा, अहं व्याख्यातम्, &#x27;शिवरूपं&#x27; मङ्गल-स्वरूपं ब्रह्म &#x27;अस्मि&#x27; भवामि ॥ २० ॥</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>&#x27;Smaller than the small&#x27; — exceedingly small beyond that which has atomic measure — &#x27;I alone&#x27; — the cause of the world, fit for the usage of the &#x27;I&#x27;-cognition, and no other. &#x27;Likewise&#x27; — as [I am] the small, so [I am] the great, exceeding all; &#x27;I&#x27; — already explained. [Objection:] As there is difference among the smaller and greater causes, so there might be [difference] there too. To this [the text] says: &#x27;the universe&#x27; — the aggregate of expanse, of beings and what is made of beings, together with ignorance; &#x27;I&#x27; — already explained. [Objection:] If this [universe] were in reality devoid of difference [from me], non-difference from itself too might follow. To this [the text] says: &#x27;varied&#x27; — manifold, itself possessed of endless distinctions — this is the sense. [Objection:] If that [substrate] is non-different from it [the superimposition], you too might be something recent. To this [the text] says: &#x27;the ancient&#x27; — the long-enduring, like the long-standing rope, non-different from the present-day serpent-stream, the ox&#x27;s urine-stream, and the like; &#x27;I&#x27; — already explained; &#x27;the Puruṣa&#x27; — in reality the all-full; &#x27;I&#x27; — already explained; in the state of ignorance, &#x27;the Lord&#x27; — the controller; [the text] states the capacity in controllership: &#x27;the golden&#x27; — abounding in knowledge, or having that as predominant, abiding in the sun, the Self of all effects and causes; &#x27;I&#x27; — already explained — &#x27;whose form is Śiva&#x27; — Brahman, whose nature is auspiciousness — &#x27;I am&#x27;.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>&#x27;अणोः अणीयान्&#x27; — अणुपरिमाणापेक्षाही अत्यंत अणु — &#x27;अहमेव&#x27; — जगत्कारण, अहंप्रत्ययाच्या व्यवहारास योग्य, अन्य कोणी नव्हे. &#x27;तद्वत्&#x27; — जसा अणु, तसाच महान्, सर्वांहून अधिक; &#x27;अहं&#x27; — व्याख्यान झाले. [शंका:] अणीयान व महान कारणांमध्ये जसा भेद असतो, तसा तेथेही असेल. यावर [ग्रंथ] म्हणतो: &#x27;विश्वं&#x27; — अविद्यासहित भूत-भौतिक प्रपंचसमूह; &#x27;अहं&#x27; — व्याख्यान झाले. [शंका:] याचा तत्त्वतः अभेद-राहित्य असल्यास स्वतःपासूनही अभेद होईल. यावर [ग्रंथ] म्हणतो: &#x27;विचित्रं&#x27; — विविध, स्वतः अनंत भेदांनी युक्त — असा अर्थ. [शंका:] त्याहून अभिन्न असलेल्या तुझ्यातही आधुनिकत्व येईल. यावर [ग्रंथ] म्हणतो: &#x27;पुरातनः&#x27; — चिरंतन, आधुनिक सर्पधारा, बलीवर्दाचा मूत्रप्रवाह इत्यादींहून अभिन्न असलेल्या चिरंतन दोरीप्रमाणे; &#x27;अहं&#x27; — व्याख्यान झाले; &#x27;पुरुषः&#x27; — वस्तुतः परिपूर्ण; &#x27;अहं&#x27; — व्याख्यान झाले; अविद्यादशेत &#x27;ईशः&#x27; — नियंता; नियंतृत्वातील सामर्थ्य सांगतो: &#x27;हिरण्मयः&#x27; — ज्ञानप्रचुर, अथवा ज्ञानप्रधान, आदित्यात स्थित, सर्व कार्य-कारणांचा आत्मा; &#x27;अहं&#x27; — व्याख्यान झाले — &#x27;शिवरूपं&#x27; — मंगलस्वरूप ब्रह्म — &#x27;अस्मि&#x27; — मी आहे.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अणोः</span>
+    <span class="word-iast">aṇoḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">masc. noun, abl. sg.</span><span class="bl-mr lang-mr">पुल्लिंगी नाम, पंचमी एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: aṇor</span><span class="bl-mr lang-mr">या मंत्रात: aṇor</span></div>
+  <p class="word-meaning lang-en">than an atom — the Dīpikā: than what is of atomic measure</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अणूपेक्षा — दीपिका: अणुपरिमाण असलेल्यापेक्षा</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अणीयान्</span>
+    <span class="word-iast">aṇiyān</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective (comparative of aṇu), masc., nom. sg.</span><span class="bl-mr lang-mr">विशेषण (तुलनार्थक aṇu चे), पुल्लिंगी, प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: aṇiyān</span><span class="bl-mr lang-mr">या मंत्रात: aṇiyān</span></div>
+  <p class="word-meaning lang-en">smaller, subtler — the Dīpikā: atiśayenāṇuḥ, exceedingly fine, more atomic still</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अधिक अणू, अधिक सूक्ष्म — दीपिका: अतिशय अणू</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अहम्</span>
+    <span class="word-iast">aham</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun (asmad), nom. sg.</span><span class="bl-mr lang-mr">सर्वनाम (asmad), प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: aham</span><span class="bl-mr lang-mr">या मंत्रात: aham</span></div>
+  <p class="word-meaning lang-en">I — the Dīpikā: the cause of the world, the one fit to be spoken of by the notion &#x27;I&#x27;</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी — दीपिका: जगाचे कारण, &#x27;मी&#x27; या प्रत्ययाचा विषय</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एव</span>
+    <span class="word-iast">eva</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable particle</span><span class="bl-mr lang-mr">अव्यय निपात</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: eva</span><span class="bl-mr lang-mr">या मंत्रात: eva</span></div>
+  <p class="word-meaning lang-en">alone, only, indeed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>च, केवळ</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तत्</span>
+    <span class="word-iast">tat</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun (tad), neut., nom. sg. (in compound tat-vat)</span><span class="bl-mr lang-mr">सर्वनाम (tad), नपुंसकलिंगी, प्रथमा एकवचन (मध्ये समास tat-vat)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: tadvan</span><span class="bl-mr lang-mr">या मंत्रात: tadvan</span></div>
+  <p class="word-meaning lang-en">that</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वत्</span>
+    <span class="word-iast">vat</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">suffix (taddhita -vat), indeclinable in sense</span><span class="bl-mr lang-mr">प्रत्यय (taddhita -vat), अव्यय मध्ये अर्थ</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: tadvan</span><span class="bl-mr lang-mr">या मंत्रात: tadvan</span></div>
+  <p class="word-meaning lang-en">like, as — tadvat: in the same way, likewise</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रत्यय: -सारखा, -प्रमाणे — तद्वत्: त्याचप्रमाणे</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">महान्</span>
+    <span class="word-iast">mahān</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective, masc., nom. sg.</span><span class="bl-mr lang-mr">विशेषण, पुल्लिंगी, प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: mahān</span><span class="bl-mr lang-mr">या मंत्रात: mahān</span></div>
+  <p class="word-meaning lang-en">great, the greatest</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>महान, सर्वांत मोठा</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विश्वम्</span>
+    <span class="word-iast">viśvam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">neut. noun, nom. sg.</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम, प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: viśvam</span><span class="bl-mr lang-mr">या मंत्रात: viśvam</span></div>
+  <p class="word-meaning lang-en">the universe — the Dīpikā: the aggregate of the world of elements and elementals, together with ignorance</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विश्व — दीपिका: अविद्यासह भूत-भौतिक प्रपंचाचा समूह</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वि</span>
+    <span class="word-iast">vi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verbal/adjectival prefix (upasarga), indeclinable</span><span class="bl-mr lang-mr">क्रियावाचक/विशेषणात्मक उपसर्ग (upasarga), अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: vicitram</span><span class="bl-mr lang-mr">या मंत्रात: vicitram</span></div>
+  <p class="word-meaning lang-en">variously, in manifold ways</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उपसर्ग: विविध प्रकारे</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चित्रम्</span>
+    <span class="word-iast">citraṃ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective, neut., nom. sg. (in compound vi-citra)</span><span class="bl-mr lang-mr">विशेषण, नपुंसकलिंगी, प्रथमा एकवचन (मध्ये समास vi-citra)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: vicitram</span><span class="bl-mr lang-mr">या मंत्रात: vicitram</span></div>
+  <p class="word-meaning lang-en">variegated, manifold — vicitra: the Dīpikā: manifold, itself possessed of endless divisions</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विचित्र, नाना प्रकारचे — दीपिका: स्वतः अनंत भेदांनी युक्त विविध</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पुरातनः</span>
+    <span class="word-iast">purātanaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective, masc., nom. sg.</span><span class="bl-mr lang-mr">विशेषण, पुल्लिंगी, प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: purātano</span><span class="bl-mr lang-mr">या मंत्रात: purātano</span></div>
+  <p class="word-meaning lang-en">the ancient one — the Dīpikā: cirantanaḥ, the long-enduring</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुरातन — दीपिका: चिरंतन</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पुरुषः</span>
+    <span class="word-iast">puruṣaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">masc. noun, nom. sg.</span><span class="bl-mr lang-mr">पुल्लिंगी नाम, प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: puruṣo</span><span class="bl-mr lang-mr">या मंत्रात: puruṣo</span></div>
+  <p class="word-meaning lang-en">Puruṣa, the Person — the Dīpikā: in reality the all-full (paripūrṇa)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुरुष — दीपिका: वस्तुतः परिपूर्ण</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ईशः</span>
+    <span class="word-iast">īśaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">masc. noun, nom. sg.</span><span class="bl-mr lang-mr">पुल्लिंगी नाम, प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: īśo</span><span class="bl-mr lang-mr">या मंत्रात: īśo</span></div>
+  <p class="word-meaning lang-en">the Lord — the Dīpikā: the controller (niyantā) in the state of ignorance</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ईश, प्रभू — दीपिका: अविद्यादशेत नियंत्रक</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हिरण्मयः</span>
+    <span class="word-iast">hiraṇmayaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective, masc., nom. sg.</span><span class="bl-mr lang-mr">विशेषण, पुल्लिंगी, प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: hiraṇmayo</span><span class="bl-mr lang-mr">या मंत्रात: hiraṇmayo</span></div>
+  <p class="word-meaning lang-en">golden — the Dīpikā: abounding in knowledge, abiding in the sun, the Self of all cause and effect</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हिरण्मय, तेजोमय — दीपिका: ज्ञानप्रचुर, आदित्यात असलेला, सर्व कार्य-कारणांचा आत्मा</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शिव</span>
+    <span class="word-iast">śiva</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">masc. noun/adjective stem (in compound śiva-rūpa)</span><span class="bl-mr lang-mr">पुल्लिंगी नाम/विशेषण प्रातिपदिक (मध्ये समास śiva-rūpa)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: śivarūpam</span><span class="bl-mr lang-mr">या मंत्रात: śivarūpam</span></div>
+  <p class="word-meaning lang-en">auspicious, benign</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शिव, कल्याणकारी</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">रूपम्</span>
+    <span class="word-iast">rūpam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">neut. noun, nom. sg. (in compound)</span><span class="bl-mr lang-mr">नपुंसकलिंगी नाम, प्रथमा एकवचन (समास या पदात)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: śivarūpam</span><span class="bl-mr lang-mr">या मंत्रात: śivarūpam</span></div>
+  <p class="word-meaning lang-en">form, nature — śivarūpa: of auspicious form; the Dīpikā: Brahman whose nature is auspiciousness</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रूप, स्वरूप — शिवरूप: दीपिका: मंगलस्वरूप ब्रह्म</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अस्मि</span>
+    <span class="word-iast">asmi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb, present tense, 1st person sg. (from √as, &#x27;to be&#x27;)</span><span class="bl-mr lang-mr">क्रियापद, वर्तमान काळ, प्रथम पुरुष एकवचन (√as पासून, 'असणे')</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: asmi</span><span class="bl-mr lang-mr">या मंत्रात: asmi</span></div>
+  <p class="word-meaning lang-en">I am</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी आहे</p>
+
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Khaṇḍa 2 opens with the Self speaking in the first person at full stretch. He is smaller than the atom and, in the very same way, the greatest — and the Dīpikā blocks the inference that the cause must therefore differ from case to case: he is himself the manifold universe, variegated with endless divisions, yet also the ancient one, the all-full Puruṣa; in the state of ignorance he is Īśa, the controller, golden with knowledge as the Self of every cause and effect in the sun; and his form is sheer auspiciousness — Brahman itself.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>दुसरा खंड आत्म्याच्या प्रथमपुरुषी विस्तृत वाण्याने सुरू होतो. तो अणूहून अणू आहे आणि अगदी त्याचप्रमाणे सर्वांत महान आहे — आणि म्हणून कारण प्रत्येक ठिकाणी वेगळे असावे असा निष्कर्ष दीपिका थांबवते: तो स्वतःच हे नानाविध विश्व आहे, अनंत भेदांनी विचित्र, तरी तोच पुरातन, परिपूर्ण पुरुष; अविद्यादशेत तो ईश म्हणजे नियंत्रक आहे, सूर्यामध्ये सर्व कार्य-कारणांचा आत्मा म्हणून ज्ञानाने हिरण्मय आहे; आणि त्याचे रूप निव्वळ कल्याण आहे — ब्रह्मच.</p></div>
+
+
+<div class="recnote"><b><span class="bl-en lang-en">Textual note.</span><span class="bl-mr lang-mr">पाठविषयक टीप.</span></b> <span class="bl-en lang-en">Editor&#x27;s note (1872): in the other Dīpikā (Nārāyaṇa&#x27;s), at aṇoḥ the reading is &#x27;अणुपरिमाणत्वात्&#x27; (aṇuparimāṇatvāt), as printed.</span><span class="bl-mr lang-mr">संपादकीय टीप (1872): दुसऱ्या (नारायणाच्या) दीपिकेत aṇoḥ येथे &#x27;अणुपरिमाणत्वात्&#x27; (aṇuparimāṇatvāt) असा छापील पाठ आहे.</span></div>
+
+<div class="pagenav"><a href="../khanda-01/mantra-20.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Mantra 19</span><span class="bl-mr lang-mr">मंत्र 19</span></div></a><a class="next" href="mantra-22.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Mantra 21</span><span class="bl-mr lang-mr">मंत्र 21</span></div></a></div>
+
+<div class="jayjay end deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Kaivalya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">कैवल्य उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'kaivalya-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

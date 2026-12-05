@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Mantra 5 — Kaivalya Upaniṣad: “अन्त्याश्रमस्थः सकलेन्द्रियाणि निरुध्य भक्त्या स्वगुरुं प्रणम्य । हृत्पुण्डरीकं विरजं विशुद्धं…” — English and Marathi translation, word-by-word analysis and commentary. Kaivalya Upaniṣad Study.">
+<title>Mantra 5 — Kaivalya Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Kaivalya Upaniṣad Study</span><span class="bl-mr lang-mr">कैवल्य उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Kaivalya</span><span class="bl-mr lang-mr">कैवल्य</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html"><span class="bl-en lang-en">Khaṇḍa 1 — The Teaching: Renunciation and the Self in the Heart</span><span class="bl-mr lang-mr">खंड 1 — उपदेश: संन्यास आणि हृदयातील आत्मा</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Mantra 5</span><span class="bl-mr lang-mr">मंत्र 5</span></span>
+</div>
+<h1><span class="bl-en lang-en">Mantra 5</span><span class="bl-mr lang-mr">मंत्र 5</span></h1>
+<p class="meta">Khaṇḍa 1 &middot; प्रथमः खण्डः — ब्रह्मविद्योपदेशः &middot; Unit 5 of 27</p>
+<div class="pillrow"><span class="chandas"><span class="lang-mr">छंद &middot; <span class="deva">उपजाति</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Chandas &middot; Upajāti</span></span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">अन्त्याश्रमस्थः सकलेन्द्रियाणि निरुध्य भक्त्या स्वगुरुं प्रणम्य । हृत्पुण्डरीकं विरजं विशुद्धं विचिन्त्य मध्ये विषदं विशोकम्</div>
+  <div class="verse-iast">antyāśramasthaḥ sakalendriyāṇi nirudhya bhaktyā svaguruṃ praṇamya | hṛtpuṇḍarīkaṃ virajaṃ viśuddhaṃ vicintya madhye viṣadaṃ viśokam</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">अन्त्य-आश्रम-स्थः सकल-इन्द्रियाणि निरुध्य भक्त्या स्व-गुरुं प्रणम्य । हृत्-पुण्डरीकं विरजं विशुद्धं विचिन्त्य मध्ये विषदं विशोकम् ॥</div><div class="vig-iast">antya-āśrama-sthaḥ sakala-indriyāṇi nirudhya bhaktyā sva-guruṃ praṇamya | hṛt-puṇḍarīkaṃ virajaṃ viśuddhaṃ vicintya madhye viṣadaṃ viśokam ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">अन्त्याश्रमस्थः सकलेन्द्रियाणि निरुध्य भक्त्या स्वगुरुं प्रणम्य विरजं विशुद्धं हृत्पुण्डरीकं विचिन्त्य मध्ये विषदं विशोकं (ध्यायेत्) ॥</div><div class="vig-iast">antyāśramasthaḥ sakalendriyāṇi nirudhya bhaktyā svaguruṃ praṇamya virajaṃ viśuddhaṃ hṛtpuṇḍarīkaṃ vicintya madhye viṣadaṃ viśokaṃ (dhyāyet) ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>having given up the duties of the (four) orders of life, having subjugated all the organs, having saluted his Guru with devotion, having looked upon the heart (-lotus) as being free from Rajoguṇa and as pure, and having contemplated in its (heart&#x27;s) centre</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अन्त्याश्रमात स्थित असलेला (साधक), सर्व इन्द्रिये आवरून, भक्तीने आपल्या गुरूला प्रणाम करून, विरज व विशुद्ध अशा हृत्पुण्डरीकाचे (हृदयकमळाचे) चिन्तन करून, (त्याच्या) मध्ये निर्मळ व विशोक (तत्त्वाचे ध्यान करतो) —</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">शङ्करानन्ददीपिका · Śaṅkarānanda&#x27;s Dīpikā</span><span class="bl-mr lang-mr">शङ्करानन्ददीपिका · शंकरानंदांची दीपिका</span></h2>
+<div class="bhashya">
+  <div class="bhashya-label"><span class="bl-en lang-en">मूलम् · the commentary in Sanskrit</span><span class="bl-mr lang-mr">मूलम् · संस्कृत भाष्य</span></div>
+  <div class="deva"><p>&#x27;अत्याश्रमस्थः&#x27; अति अधिकः ब्रह्मचारि-गृहस्थ-वानप्रस्थ-कुटीचक-बहूदक-हंसेभ्य आश्रमः पारमहंस्य-लक्षणः अत्याश्रमः, तस्मिन् तिष्ठतीति अत्याश्रमस्थः, &#x27;सकलेन्द्रियाणि&#x27; निखिलानि समनस्कानि ज्ञान-कर्मेन्द्रियाणि &#x27;निरुध्य&#x27; स्व-स्व-प्रकारेभ्योऽवरुध्य &#x27;भक्त्या&#x27; देववत् देवादाधिक्षाद्वा &#x27;स्वगुरुं&#x27; स्वस्य तत्त्वमसीत्यर्थस्यावबोधकं &#x27;प्रणम्य&#x27; प्रकर्षेण नत्वा, अनन्तरं हृत्पुण्डरीकं हृदय-कमलं पञ्च-छिद्रादि-विशेषणं &#x27;विरजं&#x27; विरजस्तम् अपगत--राग-द्वेषादिकं, &#x27;विशुद्धं&#x27; विगत--समस्त--दुःखादिदोषं &#x27;विचिन्त्य&#x27; विशेषेण ध्यात्वा, &#x27;मध्ये&#x27; हृदयपुण्डरीकस्यान्तः, &#x27;विषदं&#x27; निर्मलं शुद्ध-स्फटिक-सङ्काशमित्यर्थः, &#x27;विशोकं&#x27; विगत-शोक-दुःखं विशोकम् आनन्दपूर्ण-हृदयं स्मिताननञ्चेत्यर्थः ॥ ५ ॥</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>&#x27;Atyāśramasthaḥ&#x27; — the atyāśrama is the āśrama that exceeds the brahmacārin, the householder, the forest-dweller, the kuṭīcaka, the bahūdaka and the haṁsa — namely the one characterised by the paramahaṁsa; one who stands in that is atyāśramasthaḥ. &#x27;Sakalendriyāṇi&#x27; — all the senses of knowledge and of action, together with the mind; &#x27;nirudhya&#x27; — having restrained them from their respective modes [of activity]; &#x27;bhaktyā&#x27; — with devotion, as toward a god, or because [the guru is] more than a god [reading as received]; &#x27;svagurum&#x27; — his own guru, who makes known the meaning of &quot;tat tvam asi&quot;; &#x27;praṇamya&#x27; — having bowed down intensely; [then he is to contemplate] the heart-lotus (hṛt-puṇḍarīka), endowed with the qualifications of five apertures and so on; &#x27;virajam&#x27; — free of rajas, that is, with passion, aversion and the like departed; &#x27;viśuddham&#x27; — with all defects such as suffering departed; &#x27;vicintya&#x27; — having contemplated in a special way; &#x27;madhye&#x27; — within the heart-lotus; &#x27;viṣadam&#x27; — pure, that is, resembling pure crystal; &#x27;viśokam&#x27; — free of sorrow and suffering — that is, a heart full of bliss and a smiling face.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>‘अत्याश्रमस्थः’ — अत्याश्रम म्हणजे ब्रह्मचारी, गृहस्थ, वानप्रस्थ, कुटीचक, बहूदक व हंस यांच्याहून अधिक असलेला आश्रम — म्हणजे परमहंसलक्षण असलेला; त्यात राहणारा तो अत्याश्रमस्थ. ‘सकलेन्द्रियाणि’ — मनासह सर्व ज्ञानेंद्रिये व कर्मेंद्रिये; ‘निरुध्य’ — त्यांना त्यांच्या स्वतःच्या प्रकारांपासून आवरून; ‘भक्त्या’ — भक्तीने, देवाप्रमाणे, किंवा [गुरु] देवाहून अधिक असल्यामुळे [मूळ वाचनाप्रमाणे]; ‘स्वगुरुं’ — &quot;तत् त्वम् असि&quot; याचा अर्थ बोध करून देणाऱ्या आपल्या गुरूला; ‘प्रणम्य’ — प्रकर्षाने नमन करून; [नंतर चिंतन करावे] पाच छिद्रे इत्यादी विशेषणांनी युक्त असलेल्या हृत्पुण्डरीकाचे, हृदयकमळाचे; ‘विरजं’ — रजोगुणरहित, म्हणजे राग-द्वेषादी गेलेले; ‘विशुद्धं’ — दुःखादी सर्व दोष गेलेले; ‘विचिन्त्य’ — विशेषत्वाने ध्यान करून; ‘मध्ये’ — हृदयकमळाच्या आत; ‘विषदं’ — निर्मळ, म्हणजे शुद्ध स्फटिकासारखे; ‘विशोकं’ — शोक व दुःख यांनी रहित — म्हणजे आनंदाने भरलेले हृदय व हसरे मुख.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्त्याश्रमस्थः</span>
+    <span class="word-iast">antyāśramasthaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m., compound antya-āśrama-stha</span><span class="bl-mr lang-mr">प्रथमा एकवचन पुल्लिंगी, समास antya-āśrama-stha</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: antyāśramasthaḥ</span><span class="bl-mr lang-mr">या मंत्रात: antyāśramasthaḥ</span></div>
+  <p class="word-meaning lang-en">established in the final āśrama — so the printed text; the Dīpikā&#x27;s lemma reads atyāśramasthaḥ, the state beyond the āśramas — beyond brahmacārin, householder, forest-dweller, kuṭīcaka, bahūdaka and haṃsa — the paramahaṃsa state (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अन्त्याश्रमात स्थित — मुद्रित पाठ; दीपिकेचा पाठ &#x27;अत्याश्रमस्थः&#x27; — ब्रह्मचारी, गृहस्थ, वानप्रस्थ, कुटीचक, बहूदक, हंस यांच्यापलीकडचा पारमहंस्य आश्रम (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सकलेन्द्रियाणि</span>
+    <span class="word-iast">sakalendriyāṇi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. pl. n., compound sakala-indriya</span><span class="bl-mr lang-mr">द्वितीया अनेकवचन नपुंसकलिंगी, समास sakala-indriya</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: sakalendriyāṇi</span><span class="bl-mr lang-mr">या मंत्रात: sakalendriyāṇi</span></div>
+  <p class="word-meaning lang-en">all the senses — the organs of knowledge and of action together with the mind (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व इन्द्रिये — मनासह ज्ञानेंद्रिये व कर्मेंद्रिये (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निरुध्य</span>
+    <span class="word-iast">nirudhya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">gerund of ni-√rudh</span><span class="bl-mr lang-mr">ni-√rudh चे पूर्वकालवाचक धातुसाधित</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: nirudhya</span><span class="bl-mr lang-mr">या मंत्रात: nirudhya</span></div>
+  <p class="word-meaning lang-en">having restrained — having shut them off from their several modes (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आवरून — आपापल्या प्रकारांपासून रोखून (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भक्त्या</span>
+    <span class="word-iast">bhaktyā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">instr. sg. f. of bhakti</span><span class="bl-mr lang-mr">bhakti चे तृतीया एकवचन स्त्रीलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: bhaktyā</span><span class="bl-mr lang-mr">या मंत्रात: bhaktyā</span></div>
+  <p class="word-meaning lang-en">with devotion — as toward a god (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्तीने — देवाप्रमाणे (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्वगुरुम्</span>
+    <span class="word-iast">svagurum</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. m., compound sva-guru</span><span class="bl-mr lang-mr">द्वितीया एकवचन पुल्लिंगी, समास sva-guru</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: svaguruṃ</span><span class="bl-mr lang-mr">या मंत्रात: svaguruṃ</span></div>
+  <p class="word-meaning lang-en">his own guru — the teacher who makes known the meaning of tat tvam asi (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आपला गुरू — &#x27;तत् त्वम् असि&#x27; चा अर्थ बोध करणारा (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रणम्य</span>
+    <span class="word-iast">praṇamya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">gerund of pra-√nam</span><span class="bl-mr lang-mr">pra-√nam चे पूर्वकालवाचक धातुसाधित</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: praṇamya</span><span class="bl-mr lang-mr">या मंत्रात: praṇamya</span></div>
+  <p class="word-meaning lang-en">having bowed low (Dīpikā: prakarṣeṇa natvā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रकर्षाने नमन करून (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हृत्पुण्डरीकम्</span>
+    <span class="word-iast">hṛtpuṇḍarīkam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. n., compound hṛt-puṇḍarīka</span><span class="bl-mr lang-mr">द्वितीया एकवचन नपुंसकलिंगी, समास hṛt-puṇḍarīka</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: hṛtpuṇḍarīkaṃ</span><span class="bl-mr lang-mr">या मंत्रात: hṛtpuṇḍarīkaṃ</span></div>
+  <p class="word-meaning lang-en">the heart-lotus (Dīpikā: hṛdaya-kamalam)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हृत्पुण्डरीक — हृदयकमळ (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विरजम्</span>
+    <span class="word-iast">virajam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. n., compound vi-rajas</span><span class="bl-mr lang-mr">द्वितीया एकवचन नपुंसकलिंगी, समास vi-rajas</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: virajaṃ</span><span class="bl-mr lang-mr">या मंत्रात: virajaṃ</span></div>
+  <p class="word-meaning lang-en">free of rajas — passion, aversion and the rest departed (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विरज — राग-द्वेषादी गेलेले (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विशुद्धम्</span>
+    <span class="word-iast">viśuddham</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. n., past pass. part. of vi-√śudh</span><span class="bl-mr lang-mr">vi-√śudh चे द्वितीया एकवचन नपुंसकलिंगी, भूतकाळ कर्मणि भाग रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: viśuddhaṃ</span><span class="bl-mr lang-mr">या मंत्रात: viśuddhaṃ</span></div>
+  <p class="word-meaning lang-en">thoroughly pure — free of the whole taint of sorrow and the rest (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विशुद्ध — समस्त दुःखादी दोषरहित (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विचिन्त्य</span>
+    <span class="word-iast">vicintya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">gerund of vi-√cint</span><span class="bl-mr lang-mr">vi-√cint चे पूर्वकालवाचक धातुसाधित</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: vicintya</span><span class="bl-mr lang-mr">या मंत्रात: vicintya</span></div>
+  <p class="word-meaning lang-en">having contemplated distinctly (Dīpikā: viśeṣeṇa dhyātvā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विशेष चिन्तन करून (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मध्ये</span>
+    <span class="word-iast">madhye</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">loc. sg. of madhya, used adverbially</span><span class="bl-mr lang-mr">सप्तमी एकवचन madhya चे, क्रियाविशेषण म्हणून वापरलेले</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: madhye</span><span class="bl-mr lang-mr">या मंत्रात: madhye</span></div>
+  <p class="word-meaning lang-en">in the middle — within the heart-lotus (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मध्ये — हृदयकमळाच्या आत (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विषदम्</span>
+    <span class="word-iast">viṣadam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. n.</span><span class="bl-mr lang-mr">द्वितीया एकवचन नपुंसकलिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: viṣadaṃ</span><span class="bl-mr lang-mr">या मंत्रात: viṣadaṃ</span></div>
+  <p class="word-meaning lang-en">clear, pure — spotless, like pure rock-crystal (Dīpikā: nirmalaṃ śuddha-sphaṭika-saṅkāśam); so the printed text, and the Dīpikā&#x27;s lemma agrees</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निर्मळ — शुद्ध स्फटिकासारखे (दीपिका); मुद्रित पाठ हाच, दीपिकेचा पाठही हाच</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विशोकम्</span>
+    <span class="word-iast">viśokam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. n., compound vi-śoka</span><span class="bl-mr lang-mr">द्वितीया एकवचन नपुंसकलिंगी, समास vi-śoka</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: viśokaṃ</span><span class="bl-mr lang-mr">या मंत्रात: viśokaṃ</span></div>
+  <p class="word-meaning lang-en">free of sorrow — the heart full of bliss, with a smiling face (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विशोक — शोकदुःखरहित, आनन्दपूर्ण हृदय (दीपिका)</p>
+
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The practice is now described from the outside in. The meditator stands in the last āśrama; the senses, with the mind, are drawn in from their several objects; and the guru — the one who makes known the meaning of tat tvam asi, says the Dīpikā — is first saluted with devotion, as one salutes a god. Only then is the seat of meditation taken up: the heart-lotus, itself contemplated as cleansed of passion and aversion and free of every taint of sorrow; and within its centre, what is to be contemplated — clear as pure rock-crystal, sorrowless, the heart full of bliss — which the next verse names.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>आता साधना बाहेरून आत अशी वर्णिली आहे. साधक अन्त्याश्रमात स्थित आहे; मनासह सर्व इन्द्रिये आपापल्या विषयांपासून आवरलेली आहेत; आणि प्रथम गुरूला — दीपिका म्हणते, &#x27;तत् त्वम् असि&#x27; चा अर्थ बोध करून देणाऱ्याला — देवाप्रमाणे भक्तीने प्रणाम केला आहे. त्यानंतरच ध्यानाचे स्थान घेतले जाते: हृदयकमळ, ज्याचे स्वतःचे चिन्तन राग-द्वेषरहित व सर्व दुःखदोषांपासून विशुद्ध असे केले जाते; आणि त्याच्या मध्यभागी जे चिन्तन करावयाचे आहे — शुद्ध स्फटिकासारखे निर्मळ, शोकरहित, आनन्दाने पूर्ण हृदय — त्याचे नाव पुढील श्लोकात येते.</p></div>
+
+
+<div class="recnote"><b><span class="bl-en lang-en">Textual note.</span><span class="bl-mr lang-mr">पाठविषयक टीप.</span></b> <span class="bl-en lang-en">The primary text prints antyāśramasthaḥ (&#x27;established in the final āśrama&#x27;); the itx main text reads atyāśramasthaḥ (&#x27;established in the state beyond the āśramas&#x27;), with antyāśramasthaḥ in its apparatus. The mūla stands as printed. Śaṅkarānanda&#x27;s Dīpikā quotes the lemma as atyāśramasthaḥ and glosses atyāśrama at length as the paramahaṃsa state beyond the brahmacārin, householder, forest-dweller and the remaining orders. At viṣadaṃ the Dīpikā&#x27;s lemma agrees with the printed mūla: it quotes &#x27;विषदं&#x27; and glosses it nirmalam, &#x27;pure, clear as rock-crystal&#x27;; the itx main text reads viśadaṃ. The mūla therefore stands as printed (viṣadaṃ), and viśadaṃ is recorded as the itx variant. Aiyar renders the itx readings: atyāśramasthaḥ as &#x27;having given up the duties of the (four) orders of life&#x27;, and the sense of viśadaṃ. Editor&#x27;s note (1872): the mūla reading antyāśramasthaḥ is found in many manuscripts and is approved by Nārāyaṇabhaṭṭa.</span><span class="bl-mr lang-mr">प्रधान पाठ antyāśramasthaḥ (&#x27;अंतिम आश्रमात स्थित&#x27;) छापतो; itx चा मुख्य पाठ atyāśramasthaḥ (&#x27;आश्रमांच्या पलीकडील अवस्थेत स्थित&#x27;) वाचतो, आणि पाठटिपांत antyāśramasthaḥ देतो. मूल छापल्याप्रमाणे ठेवले आहे. शंकरानंदांची दीपिका atyāśramasthaḥ हे प्रतीक घेते आणि atyāśrama म्हणजे ब्रह्मचारी, गृहस्थ, वानप्रस्थ आणि इतर आश्रमांपलीकडील परमहंस अवस्था असे विस्ताराने सांगते. viṣadaṃ येथे दीपिकेचे प्रतीक छापील मूलाशी जुळते: ती &#x27;विषदं&#x27; घेऊन nirmalam, &#x27;शुद्ध, स्फटिकासारखे स्वच्छ&#x27; असा अर्थ करते; itx चा मुख्य पाठ viśadaṃ आहे. म्हणून मूल छापल्याप्रमाणे (viṣadaṃ) ठेवले आहे आणि viśadaṃ हा itx पाठभेद नोंदवला आहे. अय्यर itx च्या पाठांचे भाषांतर करतात: atyāśramasthaḥ म्हणजे &#x27;(चार) आश्रमांची कर्तव्ये सोडलेला&#x27;, आणि viśadaṃ चा अर्थ. संपादकीय टीप (1872): antyāśramasthaḥ हा मूलपाठ अनेक हस्तलिखितांत आढळतो आणि नारायणभट्टांना मान्य आहे.</span></div>
+
+<div class="pagenav"><a href="mantra-4.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Mantra 4</span><span class="bl-mr lang-mr">मंत्र 4</span></div></a><a class="next" href="mantra-6.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Mantra 6</span><span class="bl-mr lang-mr">मंत्र 6</span></div></a></div>
+
+<div class="jayjay end deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Kaivalya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">कैवल्य उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'kaivalya-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

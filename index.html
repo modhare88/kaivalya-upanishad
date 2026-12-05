@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kaivalya Upaniṣad — Mantra by Mantra</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+.ovibar{height:6px;border-radius:3px;background:var(--accent-soft);margin:.5rem 0 .2rem;overflow:hidden}.ovibar i{display:block;height:100%;background:var(--accent);opacity:.75}/*BAR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Kaivalya Upaniṣad Study</span><span class="bl-mr lang-mr">कैवल्य उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+
+<h1>कैवल्योपनिषत्</h1>
+<h2 class="catch" style="margin-top:0;border:0;padding:0"><span class="bl-en lang-en">Kaivalya Upaniṣad — Mantra by Mantra</span><span class="bl-mr lang-mr">कैवल्य उपनिषद — मंत्रानुसार</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The Kaivalya is the Upaniṣad of renunciation and of the aloneness — kaivalya — that gives it its name. The sage Aśvalāyana approaches Brahmā himself and asks for the highest knowledge of Brahman, &#x27;ever cherished by the good, hidden&#x27;; and Brahmā answers with the whole method in a verse: it is known through faith, devotion and the yoga of meditation — not by work, not by offspring, not by wealth, for &#x27;by renunciation alone some attained immortality.&#x27; The goal shines beyond heaven, hidden in the cave of the heart, and the first khaṇḍa leads the meditator to it: a solitary seat, the senses restrained, the guru saluted, and then the Self in the lotus of the heart — stainless, the witness of waking, dream and deep sleep, beyond all three — until the khaṇḍa closes with the Self speaking in the first person: &#x27;In me alone is all born, in me all is established, in me all dissolves; that Brahman without a second am I.&#x27; The short second khaṇḍa states the identity outright — &#x27;Smaller than the small am I, and likewise great; I am this manifold universe&#x27; — watches the constituents of the person dissolve back into the Self, and ends with the fruit: knowledge that destroys the ocean of saṃsāra, and with it the state of kaivalya. A prose phalaśruti seals the text to the study of the Śatarudriya and its purifications.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>कैवल्य म्हणजे संन्यासाचे व त्याला नाव देणाऱ्या एकाकीपणाचे — कैवल्याचे — उपनिषद. ऋषी अश्वलायन स्वतः ब्रह्मदेवाकडे जातो आणि ब्रह्माचे सर्वोच्च ज्ञान विचारतो, &#x27;सज्जनांनी सदैव जपलेले, गूढ&#x27;; आणि ब्रह्मा एका श्लोकात संपूर्ण पद्धतीने उत्तर देतो: ते श्रद्धा, भक्ती व ध्यानयोगाद्वारे कळते — कर्माने नव्हे, संततीने नव्हे, धनाने नव्हे, कारण &#x27;केवळ संन्यासानेच काहींनी अमरत्व मिळवले.&#x27; ध्येय स्वर्गाच्या पलीकडे, हृदयगुहेत लपलेले चमकते, आणि पहिला खंड साधकाला त्याकडे नेतो: एकांत आसन, आवरलेली इंद्रिये, गुरूला वंदन, आणि मग हृदयकमलातील आत्मा — निर्मळ, जाग्रत, स्वप्न व सुषुप्ती यांचा साक्षी, तिन्हींच्या पलीकडे — शेवटी खंड आत्म्याच्या प्रथमपुरुषी वाणीने संपतो: &#x27;माझ्यातच सर्व जन्मते, माझ्यात सर्व प्रतिष्ठित आहे, माझ्यात सर्व लीन होते; ते अद्वितीय ब्रह्म मी आहे.&#x27; लहान दुसरा खंड तादात्म्य सरळ सांगतो — &#x27;अणूहून लहान मी आहे, आणि तसाच महान; मी हे वैविध्यपूर्ण विश्व आहे&#x27; — पुरुषाचे घटक आत्म्यात परत लीन होताना पाहतो, आणि फलाने संपतो: संसारसागर नष्ट करणारे ज्ञान, आणि त्यासोबत कैवल्यपद. गद्य फलश्रुती ग्रंथाला शतरुद्रियाच्या अध्ययनाशी व त्याच्या शुद्धींशी बांधते.</p></div>
+<div class="verse-block">
+  <div class="trans-label">Śānti-mantra · शान्तिमन्त्रः</div>
+  <div class="deva verse-deva" style="font-size:1.25rem;line-height:2">ओं भद्रं कर्णेभिः शृणुयाम देवाः भद्रं पश्येमाक्षभिर् यजत्राः । स्थिरैर् अङ्गैस् तुष्टुवांसस् तनूभिर् व्यशेम देवहितं यदायुः । स्वस्ति न इन्द्रो वृद्धश्रवाः स्वस्ति नः पूषा विश्ववेदाः । स्वस्ति नस् तार्क्ष्यो ऽरिष्टनेमिः स्वस्ति नो बृहस्पतिर् दधातु । ओं शान्तिः शान्तिः शान्तिः</div>
+  <div class="verse-iast">oṃ bhadraṃ karṇebhiḥ śṛṇuyāma devāḥ bhadraṃ paśyemākṣabhir yajatrāḥ | sthirair aṅgais tuṣṭuvāṃsas tanūbhir vyaśema devahitaṃ yadāyuḥ | svasti na indro vṛddhaśravāḥ svasti naḥ pūṣā viśvavedāḥ | svasti nas tārkṣyo &#x27;riṣṭanemiḥ svasti no bṛhaspatir dadhātu | oṃ śāntiḥ śāntiḥ śāntiḥ</div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Om. May we hear with our ears what is auspicious, O gods; may we see with our eyes what is auspicious, O worshipful ones. With firm limbs and bodies, praising, may we attain the life allotted by the gods. May Indra of great glory bless us; may Pūṣan, who knows all, bless us; may Tārkṣya of the unbroken wheel bless us; may Bṛhaspati grant us well-being. Om, peace, peace, peace.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ओं. आम्ही कानांनी शुभ ऐकावे, हे देवांनो; आम्ही डोळ्यांनी शुभ पाहावे, हे पूजनीयांनो. दृढ अवयवांनी व शरीरांनी, स्तुती करत, आम्ही देवांनी नेमलेले आयुष्य मिळवावे. महाकीर्तीचा इंद्र आमचे कल्याण करो; सर्वज्ञ पूषा आमचे कल्याण करो; अखंड चक्राचा तार्क्ष्य आमचे कल्याण करो; बृहस्पती आम्हाला कल्याण देवो. ओं, शांती, शांती, शांती.</p></div></div>
+  <p class="meta" style="text-align:left;margin-top:.8rem"><span class="lang-en">The śānti of the primary recension (the 1872 Atharvaṇa edition, as the GRETIL e-text carries it). GRETIL prints this śānti in brackets, as supplied by the edition&#x27;s convention; the second recension (the itx copy) carries a different śānti, saha nāvavatu, with a maṅgala verse — both are presented on the overview page.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>प्रधान आवृत्तीचा शांतिपाठ (1872 ची अथर्वण आवृत्ती, ग्रेटिल ई-पाठाने वाहिलेल्या रूपात). ग्रेटिल हा शांतिपाठ कंसात छापते, आवृत्तीच्या संकेताने पुरवलेला म्हणून; दुसरी आवृत्ती (itx प्रत) वेगळा शांतिपाठ वाहते, सह नाववतु, एका मंगलश्लोकासह — दोन्ही विहंगमदर्शन (overview) पानावर सादर केले आहेत.</span></p>
+</div>
+<a class="about-card" href="overview.html">
+  <h3><span class="bl-en lang-en">About this Upaniṣad →</span><span class="bl-mr lang-mr">या उपनिषदाविषयी →</span></h3>
+  <p style="margin:0"><span class="lang-en">The whole text at a glance: where the Kaivalya stands in the Atharvaveda and among the Saṃnyāsa Upaniṣads, its frame — Aśvalāyana&#x27;s question to Brahmā — its teaching of renunciation and the Self in the heart, its two recensions and the numbering of its verses, the sources of this edition, and its classical commentary, Śaṅkarānanda&#x27;s Dīpikā (there is no bhāṣya of Śaṅkara on this Upaniṣad).</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>संपूर्ण ग्रंथ एका दृष्टिक्षेपात: कैवल्य अथर्ववेदात व संन्यास-उपनिषदांमध्ये कुठे बसते, त्याची चौकट — ब्रह्माला अश्वलायनाचा प्रश्न — संन्यासाचे व हृदयातील आत्म्याचे त्याचे शिक्षण, त्याच्या दोन आवृत्त्या व श्लोकांची क्रमांकन-पद्धत, या आवृत्तीचे स्रोत, आणि त्याची शास्त्रीय टीका, शंकरानंदाची दीपिका (या उपनिषदावर शंकराचार्यांचे भाष्य नाही).</span></p>
+</a>
+
+<a class="ch-card" href="chandas.html">
+  <h3><span class="bl-en lang-en">Metres in this Kaivalya Upaniṣad →</span><span class="bl-mr lang-mr">कैवल्य उपनिषदातील छंद →</span></h3>
+  <div class="deva">छंद</div>
+  <p class="meta"><span class="bl-en lang-en">19 of 27 mantras carry a verified metre · Triṣṭubh, Upajāti, Anuṣṭubh, Upendravajrā</span><span class="bl-mr lang-mr">27 मंत्रांपैकी 19 साठी पडताळलेले छंद आहे · Triṣṭubh, Upajāti, Anuṣṭubh, Upendravajrā</span></p>
+</a>
+<div class="glance"><h3><span class="bl-en lang-en">At a glance</span><span class="bl-mr lang-mr">एका दृष्टिक्षेपात</span></h3><ul><li><span class="bl-en lang-en">2 sections and 27 pages, one for each mantra. The longest section is Khaṇḍa 1 (20 pages).</span><span class="bl-mr lang-mr">2 विभाग आणि 27 पाने. सर्वांत मोठा विभाग: खंड 1 (20 पाने).</span></li></ul></div>
+<div class="glance"><h3><span class="bl-en lang-en">Where to start</span><span class="bl-mr lang-mr">कुठून सुरुवात करावी</span></h3><ul><li><a href="overview.html"><span class="bl-en lang-en">Overview</span><span class="bl-mr lang-mr">विहंगावलोकन</span></a>: <span class="bl-en lang-en">the text, its place in the Veda, its commentaries and how to read this library.</span><span class="bl-mr lang-mr">ग्रंथ, वेदातील त्याचे स्थान, भाष्ये आणि हे ग्रंथालय कसे वाचावे.</span></li><li><a href="khanda-01/index.html"><span class="bl-en lang-en">First section</span><span class="bl-mr lang-mr">पहिला विभाग</span></a>: <span class="bl-en lang-en">Khaṇḍa 1 — The Teaching: Renunciation and the Self in the Heart</span><span class="bl-mr lang-mr">खंड 1 — उपदेश: संन्यास आणि हृदयातील आत्मा</span></li></ul></div>
+<h2 class="catch"><span class="bl-en lang-en">The two khaṇḍas</span><span class="bl-mr lang-mr">दोन खंड</span></h2>
+
+<a class="ch-card" href="khanda-01/index.html">
+  <h3><span class="bl-en lang-en">Khaṇḍa 1 — The Teaching: Renunciation and the Self in the Heart</span><span class="bl-mr lang-mr">खंड 1 — उपदेश: संन्यास आणि हृदयातील आत्मा</span></h3>
+  <div class="deva">प्रथमः खण्डः — ब्रह्मविद्योपदेशः</div>
+  <p class="meta"><span class="bl-en lang-en">Aśvalāyana asks Brahmā for the highest knowledge of Brahman; Brahmā teaches faith, devotion and meditation, renunciation as the one means, the Self hidden in the heart-lotus, the three states and their witness, and the declaration that there is no other path · Mantras 1–19 and 14* (library units 1–20) · Mantras 1–19 · 20 mantras</span><span class="bl-mr lang-mr">आश्वलायन ब्रह्मदेवाकडे ब्रह्माचे परम ज्ञान मागतात; ब्रह्मदेव श्रद्धा, भक्ती आणि ध्यान, त्याग हेच एकमेव साधन, हृदयकमळात दडलेला आत्मा, तीन अवस्था आणि त्यांचा साक्षी, आणि दुसरा मार्ग नाही ही घोषणा शिकवतात · मंत्र 1–19 आणि 14* (ग्रंथालय एकके 1–20) · मंत्र 1–19 · 20 मंत्र</span></p>
+  <div class="ovibar" title="20 pages"><i style="width:100%"></i></div>
+  <p><span class="lang-en">The first khaṇḍa is the teaching proper. Aśvalāyana&#x27;s question draws from Brahmā the whole method of the Upaniṣad in a single verse — faith, devotion and meditation, with renunciation as the sole means to immortality — and the rest of the khaṇḍa unfolds it: the goal hidden in the heart&#x27;s cave beyond heaven, the seated practice with restrained senses and a saluted guru, and then the long inward meditation on the Self in the heart-lotus, stainless, the witness of the three states, until the khaṇḍa closes not with an instruction but with the Self&#x27;s own declaration in the first person: all is born in me, established in me, dissolved in me — that Brahman without a second am I.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>पहिला खंड म्हणजे स्वतः उपदेश. अश्वलायनाचा प्रश्न ब्रह्माकडून एकाच श्लोकात उपनिषदाची संपूर्ण पद्धत काढतो — श्रद्धा, भक्ती व ध्यान, अमरत्वाचे एकमेव साधन म्हणून संन्यासासह — आणि खंडाचा उर्वरित भाग ती उलगडतो: स्वर्गाच्या पलीकडे हृदयगुहेत लपलेले ध्येय, आवरलेल्या इंद्रियांसह व वंदन केलेल्या गुरूसह बसून केलेली साधना, आणि मग हृदयकमलातील आत्म्यावरील दीर्घ आंतरिक ध्यान, निर्मळ, तीन अवस्थांचा साक्षी, शेवटी खंड एखाद्या सूचनेने नव्हे तर आत्म्याच्या स्वतःच्या प्रथमपुरुषी घोषणेने संपतो: सर्व माझ्यात जन्मते, माझ्यात प्रतिष्ठित आहे, माझ्यात लीन होते — ते अद्वितीय ब्रह्म मी आहे.</span></p>
+</a>
+<a class="ch-card" href="khanda-02/index.html">
+  <h3><span class="bl-en lang-en">Khaṇḍa 2 — The Vision and the Fruit: &#x27;I Am All This&#x27; and Kaivalya</span><span class="bl-mr lang-mr">खंड 2 — दर्शन आणि फळ: 'हे सर्व मीच आहे' आणि कैवल्य</span></h3>
+  <div class="deva">द्वितीयः खण्डः — कैवल्यफलम्</div>
+  <p class="meta"><span class="bl-en lang-en">The Self declares itself as all beings and the manifold world, smaller than the small and likewise great; the constituents (kalās) of the person dissolve into it; by this knowledge the ocean of saṃsāra is destroyed and the state of kaivalya attained — and the phalaśruti on studying the Śatarudriya · Mantras 20–24 and 23*, and the Phalaśruti (library units 21–27) · Mantras 20–24 + Phalaśruti · 6 mantras + the phalaśruti</span><span class="bl-mr lang-mr">आत्मा स्वतःला सर्व भूते आणि विविध जग म्हणून घोषित करतो, अणूहून लहान आणि तसाच महान; पुरुषाच्या कला त्यात विलीन होतात; या ज्ञानाने संसारसागर नष्ट होतो आणि कैवल्य प्राप्त होते — आणि शतरुद्रीयाच्या अध्ययनाची फलश्रुती · मंत्र 20–24 आणि 23*, व फलश्रुती (ग्रंथालय एकके 21–27) · मंत्र 20–24 + फलश्रुती · 6 मंत्र + फलश्रुती</span></p>
+  <div class="ovibar" title="6 pages"><i style="width:30%"></i></div>
+  <p><span class="lang-en">The second khaṇḍa is the vision and the fruit. The Self hidden in the heart now declares itself in the first person as all that is — smaller than the small and great, ancient and golden, acting without organs and known by none because it is the knower in all — and the constituents of the person dissolve back into it. The last verse names the fruit: knowledge that destroys the ocean of saṃsāra, and with it the state of kaivalya. The prose phalaśruti then seals the text to its practice, the study of the Śatarudriya and its purifications, and the colophon — in both recensions — names the Atharvaveda: &#x27;Here ends the Kaivalya Upaniṣad of the Atharvaveda.&#x27;</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>दुसरा खंड म्हणजे दर्शन व फल. हृदयात लपलेला आत्मा आता प्रथमपुरुषात स्वतःला जे काही आहे ते सर्व म्हणून घोषित करतो — अणूहून लहान व महान, पुरातन व हिरण्मय, इंद्रियेशिवाय करणारा आणि कोणालाही न जाणवणारा कारण तो सर्वांमध्ये जाणणारा आहे — आणि पुरुषाचे घटक त्यातच परत लीन होतात. शेवटचा श्लोक फल सांगतो: संसारसागर नष्ट करणारे ज्ञान, आणि त्यासोबत कैवल्यपद. मग गद्य फलश्रुती ग्रंथाला त्याच्या साधनेशी, शतरुद्रियाच्या अध्ययनाशी व त्याच्या शुद्धींशी, बांधते, आणि समाप्तिवाक्य — दोन्ही आवृत्त्यांमध्ये — अथर्ववेदाचे नाव घेते: &#x27;येथे अथर्ववेदाची कैवल्योपनिषद संपते.&#x27;</span></p>
+</a>
+<h2 class="catch"><span class="bl-en lang-en">The units — map of the whole text</span><span class="bl-mr lang-mr">एकके — संपूर्ण ग्रंथाचा नकाशा</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The 26 verse units of the whole text and its phalaśruti, in its two khaṇḍas. The division is the 1872 edition&#x27;s own — 24 numbered verses and two starred single hemistichs (14*, 23*) — and the arc runs from Aśvalāyana&#x27;s question and Brahmā&#x27;s answer, through renunciation and the meditation on the Self in the heart, to the first-person vision of the second khaṇḍa, the dissolution of the kalās, and the state of kaivalya.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>संपूर्ण ग्रंथाची 26 पद्य-एकके व त्याची फलश्रुती, त्याच्या दोन खंडांत. विभागणी 1872 च्या आवृत्तीची स्वतःची आहे — 24 क्रमांकित श्लोक व दोन तारांकित एकेक अर्धश्लोक (14*, 23*) — आणि वळण अश्वलायनाच्या प्रश्नापासून व ब्रह्माच्या उत्तरापासून, संन्यासातून व हृदयातील आत्म्यावरील ध्यानातून, दुसऱ्या खंडाच्या प्रथमपुरुषी दर्शनाकडे, कलांच्या लयाकडे व कैवल्यपदाकडे जाते.</p></div>
+<table class="tbl"><tr><th>Unit</th><th>First line</th><th>Khaṇḍa</th><th>Sanskrit Documents (itx) numbering</th></tr><tr><td><a href="khanda-01/mantra-1.html"><span class="bl-en lang-en">Mantra 1</span><span class="bl-mr lang-mr">मंत्र 1</span></a></td><td><span class="deva">अथाश्वलायनो भगवन्तं परमेष्ठिनम् उपसमेत्योवाच</span></td><td><span class="bl-en lang-en">Khaṇḍa 1 — The Teaching: Renunciation and the Self in the Heart</span><span class="bl-mr lang-mr">खंड 1 — उपदेश: संन्यास आणि हृदयातील आत्मा</span></td><td>itx 1</td></tr><tr><td><a href="khanda-01/mantra-2.html"><span class="bl-en lang-en">Mantra 2</span><span class="bl-mr lang-mr">मंत्र 2</span></a></td><td><span class="deva">तस्मै स होवाच पितामहश् च श्रद्धाभक्तिध्यानयोगाद् अवैहि । न कर्मणा न प्रजया धनेन त्यागेनैके अमृतत्वम् आनशुः</span></td><td><span class="bl-en lang-en">Khaṇḍa 1 — The Teaching: Renunciation and the Self in the Heart</span><span class="bl-mr lang-mr">खंड 1 — उपदेश: संन्यास आणि हृदयातील आत्मा</span></td><td>itx 2 + itx 3, hemistich 1</td></tr><tr><td><a href="khanda-01/mantra-3.html"><span class="bl-en lang-en">Mantra 3</span><span class="bl-mr lang-mr">मंत्र 3</span></a></td><td><span class="deva">परेण नाकं निहितं गुहायां विभ्राजते यद् यतयो विशन्ति । वेदान्तविज्ञानसुनिश्चितार्थाः संन्यासयोगाद् यतयः शुद्धसत्त्वाः</span></td><td><span class="bl-en lang-en">Khaṇḍa 1 — The Teaching: Renunciation and the Self in the Heart</span><span class="bl-mr lang-mr">खंड 1 — उपदेश: संन्यास आणि हृदयातील आत्मा</span></td><td>itx 3, hemistich 2 + itx 4, hemistich 1</td></tr><tr><td><a href="khanda-01/mantra-4.html"><span class="bl-en lang-en">Mantra 4</span><span class="bl-mr lang-mr">मंत्र 4</span></a></td><td><span class="deva">ते ब्रह्मलोकेषु परान्तकाले परामृताः परिमुच्यन्ति सर्वे । विविक्तदेशे च सुखासनस्थः शुचिः समग्रीवशिरःशरीरः</span></td><td><span class="bl-en lang-en">Khaṇḍa 1 — The Teaching: Renunciation and the Self in the Heart</span><span class="bl-mr lang-mr">खंड 1 — उपदेश: संन्यास आणि हृदयातील आत्मा</span></td><td>itx 4, hemistich 2 + itx 5, hemistich 1</td></tr><tr><td><a href="khanda-01/mantra-5.html"><span class="bl-en lang-en">Mantra 5</span><span class="bl-mr lang-mr">मंत्र 5</span></a></td><td><span class="deva">अन्त्याश्रमस्थः सकलेन्द्रियाणि निरुध्य भक्त्या स्वगुरुं प्रणम्य । हृत्पुण्डरीकं विरजं विशुद्धं विचिन्त्य मध्ये विषदं विशोकम्</span></td><td><span class="bl-en lang-en">Khaṇḍa 1 — The Teaching: Renunciation and the Self in the Heart</span><span class="bl-mr lang-mr">खंड 1 — उपदेश: संन्यास आणि हृदयातील आत्मा</span></td><td>itx 5, hemistich 2 + itx 6, hemistich 1</td></tr><tr><td><a href="khanda-01/mantra-6.html"><span class="bl-en lang-en">Mantra 6</span><span class="bl-mr lang-mr">मंत्र 6</span></a></td><td><span class="deva">अचिन्त्यम् अव्यक्तम् अनन्तरूपं शिवं प्रशान्तम् अमृतं ब्रह्मयोनिम् । तम् आदिमध्यान्तविहीनम् एकं विभुं चिदानन्दम् अरूपम् अद्भुतम्</span></td><td><span class="bl-en lang-en">Khaṇḍa 1 — The Teaching: Renunciation and the Self in the Heart</span><span class="bl-mr lang-mr">खंड 1 — उपदेश: संन्यास आणि हृदयातील आत्मा</span></td><td>itx 6, hemistich 2 + itx 7, hemistich 1</td></tr><tr><td><a href="khanda-01/mantra-7.html"><span class="bl-en lang-en">Mantra 7</span><span class="bl-mr lang-mr">मंत्र 7</span></a></td><td><span class="deva">उमासहायं परमेश्वरं प्रभुं त्रिलोचनं नीलकण्ठं प्रशान्तम् । ध्यात्वा मुनिर् गच्छति भूतयोनिं समस्तसाक्षिं तमसः परस्तात्</span></td><td><span class="bl-en lang-en">Khaṇḍa 1 — The Teaching: Renunciation and the Self in the Heart</span><span class="bl-mr lang-mr">खंड 1 — उपदेश: संन्यास आणि हृदयातील आत्मा</span></td><td>itx 7, hemistichs 2–3</td></tr><tr><td><a href="khanda-01/mantra-8.html"><span class="bl-en lang-en">Mantra 8</span><span class="bl-mr lang-mr">मंत्र 8</span></a></td><td><span class="deva">स ब्रह्मा स शिवः सेन्द्रः सो ऽक्षरः परमः स्वराट् । स एव विष्णुः स प्राणः स कालो ऽग्निः स चन्द्रमाः</span></td><td><span class="bl-en lang-en">Khaṇḍa 1 — The Teaching: Renunciation and the Self in the Heart</span><span class="bl-mr lang-mr">खंड 1 — उपदेश: संन्यास आणि हृदयातील आत्मा</span></td><td>itx 8</td></tr><tr><td><a href="khanda-01/mantra-9.html"><span class="bl-en lang-en">Mantra 9</span><span class="bl-mr lang-mr">मंत्र 9</span></a></td><td><span class="deva">स एव सर्वं यद् भूतं यच् च भव्यं सनातनम् । ज्ञात्वा तं मृत्युम् अत्येति नान्यः पन्था विमुक्तये</span></td><td><span class="bl-en lang-en">Khaṇḍa 1 — The Teaching: Renunciation and the Self in the Heart</span><span class="bl-mr lang-mr">खंड 1 — उपदेश: संन्यास आणि हृदयातील आत्मा</span></td><td>itx 9</td></tr><tr><td><a href="khanda-01/mantra-10.html"><span class="bl-en lang-en">Mantra 10</span><span class="bl-mr lang-mr">मंत्र 10</span></a></td><td><span class="deva">सर्वभूतस्थम् आत्मानं सर्वभूतानि चात्मनि । संपश्यन् ब्रह्म परमं याति नान्येन हेतुना</span></td><td><span class="bl-en lang-en">Khaṇḍa 1 — The Teaching: Renunciation and the Self in the Heart</span><span class="bl-mr lang-mr">खंड 1 — उपदेश: संन्यास आणि हृदयातील आत्मा</span></td><td>itx 10</td></tr><tr><td><a href="khanda-01/mantra-11.html"><span class="bl-en lang-en">Mantra 11</span><span class="bl-mr lang-mr">मंत्र 11</span></a></td><td><span class="deva">आत्मानम् अरणिं कृत्वा प्रणवं चोत्तरारणिम् । ज्ञाननिर्मथनाभ्यासात् पापं दहति पण्डितः</span></td><td><span class="bl-en lang-en">Khaṇḍa 1 — The Teaching: Renunciation and the Self in the Heart</span><span class="bl-mr lang-mr">खंड 1 — उपदेश: संन्यास आणि हृदयातील आत्मा</span></td><td>itx 11</td></tr><tr><td><a href="khanda-01/mantra-12.html"><span class="bl-en lang-en">Mantra 12</span><span class="bl-mr lang-mr">मंत्र 12</span></a></td><td><span class="deva">स एव मायापरिमोहितात्मा शरीरम् आस्थाय करोति सर्वम् । स्त्रियन्नपानादिविचित्रभोगैः स एव जाग्रत् परितृप्तिम् एति</span></td><td><span class="bl-en lang-en">Khaṇḍa 1 — The Teaching: Renunciation and the Self in the Heart</span><span class="bl-mr lang-mr">खंड 1 — उपदेश: संन्यास आणि हृदयातील आत्मा</span></td><td>itx 12</td></tr><tr><td><a href="khanda-01/mantra-13.html"><span class="bl-en lang-en">Mantra 13</span><span class="bl-mr lang-mr">मंत्र 13</span></a></td><td><span class="deva">स्वप्न स जीवः सुखदुःखभोक्ता स्वमायया कल्पितजीवलोके । सुषुप्तिकाले सकले विलीने तमो ऽभिभूतः सुखरूपम् एति</span></td><td><span class="bl-en lang-en">Khaṇḍa 1 — The Teaching: Renunciation and the Self in the Heart</span><span class="bl-mr lang-mr">खंड 1 — उपदेश: संन्यास आणि हृदयातील आत्मा</span></td><td>itx 13</td></tr><tr><td><a href="khanda-01/mantra-14.html"><span class="bl-en lang-en">Mantra 14</span><span class="bl-mr lang-mr">मंत्र 14</span></a></td><td><span class="deva">पुनश् च जन्मान्तरकर्मयोगात् स एव जीवः स्वपिति प्रबुद्धः । पुरत्रये क्रीडति यश् च जीवस् ततस् तु जातं सकलं विचित्रम्</span></td><td><span class="bl-en lang-en">Khaṇḍa 1 — The Teaching: Renunciation and the Self in the Heart</span><span class="bl-mr lang-mr">खंड 1 — उपदेश: संन्यास आणि हृदयातील आत्मा</span></td><td>itx 14, hemistichs 1–2</td></tr><tr><td><a href="khanda-01/mantra-15.html">Mantra 14*</a></td><td><span class="deva">आधारम् आनन्दम् अखण्डबोधं यस्मिंल् लयं याति पुरत्रयं च</span></td><td><span class="bl-en lang-en">Khaṇḍa 1 — The Teaching: Renunciation and the Self in the Heart</span><span class="bl-mr lang-mr">खंड 1 — उपदेश: संन्यास आणि हृदयातील आत्मा</span></td><td>itx 14, hemistich 3</td></tr><tr><td><a href="khanda-01/mantra-16.html"><span class="bl-en lang-en">Mantra 15</span><span class="bl-mr lang-mr">मंत्र 15</span></a></td><td><span class="deva">एतस्माज् जायते प्राणो मनः सर्वेन्द्रियाणि च । खं वायुर् ज्योतिर् आपः पृथिवी विश्वस्य धारिणी</span></td><td><span class="bl-en lang-en">Khaṇḍa 1 — The Teaching: Renunciation and the Self in the Heart</span><span class="bl-mr lang-mr">खंड 1 — उपदेश: संन्यास आणि हृदयातील आत्मा</span></td><td>itx 15</td></tr><tr><td><a href="khanda-01/mantra-17.html"><span class="bl-en lang-en">Mantra 16</span><span class="bl-mr lang-mr">मंत्र 16</span></a></td><td><span class="deva">यत् परं ब्रह्म सर्वात्मा विश्वस्यायतनं महत् । सूक्ष्मात् सूक्ष्मतरं नित्यं तत् त्वम् एव त्वम् एव तत्</span></td><td><span class="bl-en lang-en">Khaṇḍa 1 — The Teaching: Renunciation and the Self in the Heart</span><span class="bl-mr lang-mr">खंड 1 — उपदेश: संन्यास आणि हृदयातील आत्मा</span></td><td>itx 16</td></tr><tr><td><a href="khanda-01/mantra-18.html"><span class="bl-en lang-en">Mantra 17</span><span class="bl-mr lang-mr">मंत्र 17</span></a></td><td><span class="deva">जाग्रत्स्वप्नसुषुप्त्यादिप्रपञ्चं यत् प्रकाशते । तद् ब्रह्माहम् इति ज्ञात्वा सर्वबन्धैः प्रमुच्यते</span></td><td><span class="bl-en lang-en">Khaṇḍa 1 — The Teaching: Renunciation and the Self in the Heart</span><span class="bl-mr lang-mr">खंड 1 — उपदेश: संन्यास आणि हृदयातील आत्मा</span></td><td>itx 17</td></tr><tr><td><a href="khanda-01/mantra-19.html"><span class="bl-en lang-en">Mantra 18</span><span class="bl-mr lang-mr">मंत्र 18</span></a></td><td><span class="deva">त्रिषु धामसु यद् भोग्यं भोक्ता भोगश् च यद् भवेत् । तेभ्यो विलक्षणः साक्षी चिन्मात्रो ऽहं सदा शिवः</span></td><td><span class="bl-en lang-en">Khaṇḍa 1 — The Teaching: Renunciation and the Self in the Heart</span><span class="bl-mr lang-mr">खंड 1 — उपदेश: संन्यास आणि हृदयातील आत्मा</span></td><td>itx 18</td></tr><tr><td><a href="khanda-01/mantra-20.html"><span class="bl-en lang-en">Mantra 19</span><span class="bl-mr lang-mr">मंत्र 19</span></a></td><td><span class="deva">मय्य् एव सकलं जातं मयि सर्वं प्रतिष्ठितम् । मयि सर्वंल् लयं याति तद् ब्रह्माद्वयम् अस्म्य् अहम्</span></td><td><span class="bl-en lang-en">Khaṇḍa 1 — The Teaching: Renunciation and the Self in the Heart</span><span class="bl-mr lang-mr">खंड 1 — उपदेश: संन्यास आणि हृदयातील आत्मा</span></td><td>itx 19</td></tr><tr><td><a href="khanda-02/mantra-21.html"><span class="bl-en lang-en">Mantra 20</span><span class="bl-mr lang-mr">मंत्र 20</span></a></td><td><span class="deva">अणोर् अणियान् अहम् एव तद्वन् महान् अहं विश्वम् अहं विचित्रम् । पुरातनो ऽहं पुरुषो ऽहम् ईशो हिरण्मयो ऽहं शिवरूपम् अस्मि</span></td><td><span class="bl-en lang-en">Khaṇḍa 2 — The Vision and the Fruit: 'I Am All This' and Kaivalya</span><span class="bl-mr lang-mr">खंड 2 — दर्शन आणि फळ: 'हे सर्व मीच आहे' आणि कैवल्य</span></td><td>itx 20</td></tr><tr><td><a href="khanda-02/mantra-22.html"><span class="bl-en lang-en">Mantra 21</span><span class="bl-mr lang-mr">मंत्र 21</span></a></td><td><span class="deva">अपाणिपादो ऽहम् अचिन्त्यशक्तिः पश्याम्य् अचक्षुः स शृणोम्य् अकर्णः । अहं विजानामि विविक्तरूपो न चास्ति वेत्ता मम चित् सदाहम्</span></td><td><span class="bl-en lang-en">Khaṇḍa 2 — The Vision and the Fruit: 'I Am All This' and Kaivalya</span><span class="bl-mr lang-mr">खंड 2 — दर्शन आणि फळ: 'हे सर्व मीच आहे' आणि कैवल्य</span></td><td>itx 21</td></tr><tr><td><a href="khanda-02/mantra-23.html"><span class="bl-en lang-en">Mantra 22</span><span class="bl-mr lang-mr">मंत्र 22</span></a></td><td><span class="deva">वेदैर् अनेकैर् अहम् एव वेद्यो वेदान्तकृद् वेदविद् एव चाहम् । न पुण्यपापे मम नास्ति नाशो न जन्म देहेन्द्रियबुद्धिर् अस्ति</span></td><td><span class="bl-en lang-en">Khaṇḍa 2 — The Vision and the Fruit: 'I Am All This' and Kaivalya</span><span class="bl-mr lang-mr">खंड 2 — दर्शन आणि फळ: 'हे सर्व मीच आहे' आणि कैवल्य</span></td><td>itx 22</td></tr><tr><td><a href="khanda-02/mantra-24.html"><span class="bl-en lang-en">Mantra 23</span><span class="bl-mr lang-mr">मंत्र 23</span></a></td><td><span class="deva">न भूमिर् आपो न च वह्निर् अस्ति न चानिलो मे ऽस्ति न चाम्बरं च । एवं विदित्वा परमात्मरूपं गुहाशयं निष्कलम् अद्वितीयम्</span></td><td><span class="bl-en lang-en">Khaṇḍa 2 — The Vision and the Fruit: 'I Am All This' and Kaivalya</span><span class="bl-mr lang-mr">खंड 2 — दर्शन आणि फळ: 'हे सर्व मीच आहे' आणि कैवल्य</span></td><td>itx 23, hemistichs 1–2</td></tr><tr><td><a href="khanda-02/mantra-25.html">Mantra 23*</a></td><td><span class="deva">समस्तसाक्षिं सदसद्विहीनं प्रयाति शुद्धं परमात्मरूपम्</span></td><td><span class="bl-en lang-en">Khaṇḍa 2 — The Vision and the Fruit: 'I Am All This' and Kaivalya</span><span class="bl-mr lang-mr">खंड 2 — दर्शन आणि फळ: 'हे सर्व मीच आहे' आणि कैवल्य</span></td><td><span class="bl-en lang-en">itx 23, trailing hemistich (unnumbered in itx)</span><span class="bl-mr lang-mr">itx 23, शेवटचा अर्धश्लोक (itx मध्ये क्रमांक नाही)</span></td></tr><tr><td><a href="khanda-02/mantra-26.html"><span class="bl-en lang-en">Mantra 24</span><span class="bl-mr lang-mr">मंत्र 24</span></a></td><td><span class="deva">अनेन ज्ञानम् आप्नोति संसारार्णवनाशनम् । तस्माद् एवं विदित्वैनं कैवल्यं पदम् अश्नुते । कैवल्यं पदम् अश्नुते</span></td><td><span class="bl-en lang-en">Khaṇḍa 2 — The Vision and the Fruit: 'I Am All This' and Kaivalya</span><span class="bl-mr lang-mr">खंड 2 — दर्शन आणि फळ: 'हे सर्व मीच आहे' आणि कैवल्य</span></td><td>itx 24</td></tr><tr><td><a href="khanda-02/phalashruti.html">Phalaśruti</a></td><td><span class="deva">यः शतरूद्रीयम् अधीते सो ऽग्निपूतो भवति स वायुपूतो भवति, स आत्मपूतो भवति स सुरापानात् पूतो भवति स ब्रह्महत्यात्पूतो भवति स सुवर्णस्तेयात् पूतो भवति स कृत्याकृत्यात् पूतो भवति तस्माद् अविमुक्तम् आश्रितो भवत्य् आश्रमी सर्वदा सकृद् वा जपेत्</span></td><td><span class="bl-en lang-en">Khaṇḍa 2 — The Vision and the Fruit: 'I Am All This' and Kaivalya</span><span class="bl-mr lang-mr">खंड 2 — दर्शन आणि फळ: 'हे सर्व मीच आहे' आणि कैवल्य</span></td><td></td></tr></table>
+
+<div class="jayjay end deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Kaivalya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">कैवल्य उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'kaivalya-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

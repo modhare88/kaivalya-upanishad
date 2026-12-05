@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Mantra 1 — Kaivalya Upaniṣad: “अथाश्वलायनो भगवन्तं परमेष्ठिनम् उपसमेत्योवाच” — English and Marathi translation, word-by-word analysis and commentary. Kaivalya Upaniṣad Study.">
+<title>Mantra 1 — Kaivalya Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Kaivalya Upaniṣad Study</span><span class="bl-mr lang-mr">कैवल्य उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Kaivalya</span><span class="bl-mr lang-mr">कैवल्य</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html"><span class="bl-en lang-en">Khaṇḍa 1 — The Teaching: Renunciation and the Self in the Heart</span><span class="bl-mr lang-mr">खंड 1 — उपदेश: संन्यास आणि हृदयातील आत्मा</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Mantra 1</span><span class="bl-mr lang-mr">मंत्र 1</span></span>
+</div>
+<h1><span class="bl-en lang-en">Mantra 1</span><span class="bl-mr lang-mr">मंत्र 1</span></h1>
+<p class="meta">Khaṇḍa 1 &middot; प्रथमः खण्डः — ब्रह्मविद्योपदेशः &middot; Unit 1 of 27</p>
+<div class="pillrow"><span class="chandas"><span class="lang-mr">रूप &middot; गद्य-पद्य</span><span class="lang-sep"> &middot; </span><span class="lang-en">Form &middot; gadya-padya (mixed prose and verse) &middot; Mixed prose and verse (gadya-padya) — segments of 22, 24, 22 syllables (counted from the received text)</span></span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">अथाश्वलायनो भगवन्तं परमेष्ठिनम् उपसमेत्योवाच<br>अधीहि भगवन् ब्रह्मविद्यां वरिष्ठां सदा सद्भिः सेव्यमानां निगूढाम् । यथाचिरात् सर्वपापं व्यपोह्य परात्परं पुरुषं याति विद्वान्</div>
+  <div class="verse-iast">athāśvalāyano bhagavantaṃ parameṣṭhinam upasametyovāca<br>adhīhi bhagavan brahmavidyāṃ variṣṭhāṃ sadā sadbhiḥ sevyamānāṃ nigūḍhām | yathācirāt sarvapāpaṃ vyapohya parātparaṃ puruṣaṃ yāti vidvān</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">अथ आश्वलायनः भगवन्तम् परमेष्ठिनम् उपसमेत्य उवाच । अधीहि भगवन् ब्रह्म-विद्यां वरिष्ठां सदा सद्भिः सेव्यमानां निगूढाम् । यथा अचिरात् सर्व-पापं वि-अपोह्य परात्-परं पुरुषं याति विद्वान् ॥</div><div class="vig-iast">atha āśvalāyanaḥ bhagavantaṃ parameṣṭhinam upasametya uvāca | adhīhi bhagavan brahma-vidyāṃ variṣṭhāṃ sadā sadbhiḥ sevyamānāṃ nigūḍhām | yathā acirāt sarva-pāpaṃ vi-apohya parāt-paraṃ puruṣaṃ yāti vidvān ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">अथ आश्वलायनः भगवन्तं परमेष्ठिनम् उपसमेत्य उवाच । भगवन्, सदा सद्भिः सेव्यमानां निगूढां वरिष्ठां ब्रह्मविद्याम् अधीहि । विद्वान् यथा अचिरात् सर्वपापं व्यपोह्य परात्परं पुरुषं याति ॥</div><div class="vig-iast">atha āśvalāyanaḥ bhagavantaṃ parameṣṭhinam upasametya uvāca | bhagavan, sadā sadbhiḥ sevyamānāṃ nigūḍhāṃ variṣṭhāṃ brahmavidyām adhīhi | vidvān yathā acirāt sarvapāpaṃ vyapohya parātparaṃ puruṣaṃ yāti ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Harih-Om. Then Āśwalāyana went to Lord Parameshtī (Brahmā) and addressed Him thus: &quot;Please initiate me into Brahmaviḍyā (Divine Wisdom), which is the most excellent, which is ever enjoyed by the wise, which is mystic, and by which the learned, after having soon freed themselves from all sins, reach Purusha, the Supreme of the supreme.&quot;</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मग आश्वलायन (ऋषी) भगवान परमेष्ठी (ब्रह्मदेवा)कडे शास्त्रोक्त विधीने जाऊन म्हणाले: “भगवन्, जी नेहमी सत्पुरुषांकडून सेविली जाते, जी गूढ आहे, अशा सर्वश्रेष्ठ ब्रह्मविद्येचा मला उपदेश करा — जेणेकरून विद्वान लवकरच सर्व पाप पूर्णपणे टाकून, पराहूनही पर असलेल्या पुरुषाला प्राप्त होतो.”</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">दीपिकाप्रस्तावना · Introduction to the Dīpikā (1872 edition)</span><span class="bl-mr lang-mr">दीपिकाप्रस्तावना · दीपिकेची प्रस्तावना (1872 आवृत्ती)</span></h2>
+<div class="bhashya">
+  <div class="bhashya-label"><span class="bl-en lang-en">मूलम् · the introduction in Sanskrit</span><span class="bl-mr lang-mr">मूलम् · संस्कृत प्रस्तावना</span></div>
+  <div class="deva"><p>कैवल्योपनिषदः । शाङ्करानन्दकृत-दीपिका । कैवल्योपनिषत् खलु नारायणभट्ट-कृतया दीपिकया सह मुद्रिता । नारायणकृता च दीपिका अतिसङ्क्षिप्तप्रायाद् इव प्रतिभाति । समाप्ते च मुद्रणव्यापारे यत्ने कृते रत्नमपि लभ्यते इति शिष्टव्यवहारात् नामाख्यानतः समाख्यातानि खण्डितत्वादि-दोषेणोपेचितानि कतिपय-पुस्तकानि यत्नतः पुनरालोड्य तदनुमतेन कतिपयेषु पुस्तकेषु शाङ्करानन्द-विरचिता कैवल्योपनिषदो दीपिका मया समासादिता । तामादरतः पठितुं शाङ्करकृतया दीपिकया विना कोऽपि ग्रन्थो नैव विशदार्थो भवतीति परिचाय्य समस्तपदार्थस्व-भावार्थस्य च स्पष्टतया प्रकाशनादियं सहृदय-हृदय-हारिणी भविष्यतीति मत्वा च, मुद्रितस्य मूलस्थान्ते एव निवेश्यते । इमा माठरोक्या वच्य निरतिशयं पाठसुखमनुभूयतामिति । कैवल्याख्योपनिषदं कैवल्यार्थावबोधिनीम् । व्याख्यास्ये केवलस्तेन कैवल्यात्मा प्रसीदतु ॥ १ ॥</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>The Kaivalya Upaniṣad. The Dīpikā by Śaṅkarānanda. The Kaivalya Upaniṣad has in fact been printed together with the Dīpikā composed by Nārāyaṇa Bhaṭṭa. And the Dīpikā composed by Nārāyaṇa appears to be, as it were, exceedingly brief. When, at the conclusion of the printing work, an effort was made — for, as the practice of cultured men has it, a gem too may be found [by one who searches] — a few books, which had been set aside, though announced by name, because of defects such as incompleteness, were diligently searched through again, and in some of those books, with [their owners&#x27;] consent, the Dīpikā on the Kaivalya Upaniṣad composed by Śaṅkarānanda was obtained by me. Having shown that without a Dīpikā composed by Śaṅkarānanda no book, even read with care, can ever become clear in meaning, and thinking that, since it makes clear the true nature and the meaning of every word, this [Dīpikā] will steal the hearts of sensitive readers, it is placed at the very end of the printed root-text. Having spoken these [words] after the manner of Māṭhara, may [the reader] experience unsurpassed ease in recitation: &quot;I shall comment upon the Upaniṣad named Kaivalya, which makes known the knowledge of kaivalya (absolute aloneness). May the Self that is kaivalya be pleased with this alone.&quot;</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>कैवल्योपनिषद. शंकरानंदकृत दीपिका. कैवल्योपनिषद हे खरोखर नारायण भट्ट यांनी रचलेल्या दीपिकेसह छापले गेले आहे. आणि नारायणांनी रचलेली दीपिका अगदी अत्यंत संक्षिप्त असल्यासारखी भासते. छपाईचे काम संपल्यावर प्रयत्न केला असता — कारण सुसंस्कृत लोकांच्या व्यवहारानुसार रत्नसुद्धा [शोधणाऱ्याला] मिळू शकते — नावाने प्रसिद्ध असलेली, परंतु अपूर्णता इत्यादी दोषांमुळे बाजूला ठेवलेली काही पुस्तके पुन्हा काळजीपूर्वक शोधून पाहिली, आणि त्यांपैकी काही पुस्तकांमध्ये [त्यांच्या संमतीने] शंकरानंदांनी रचलेली कैवल्योपनिषदावरील दीपिका मला मिळाली. शंकरानंदांनी रचलेल्या दीपिकेशिवाय कोणताही ग्रंथ, आदराने वाचला तरी, अर्थाने कधीच स्पष्ट होऊ शकत नाही, हे दाखवून, आणि प्रत्येक पदाचा स्वभाव व अर्थ स्पष्टपणे उलगडत असल्याने ही [दीपिका] सहृदय वाचकांची मने हरण करील असे मानून, ती छापलेल्या मूलग्रंथाच्या अगदी शेवटी दिली आहे. माठराच्या पद्धतीने हे [वचन] बोलून, [वाचकाला] पठणात अतुलनीय सुख लाभो: &quot;कैवल्याचा बोध करून देणाऱ्या कैवल्य नावाच्या उपनिषदावर मी भाष्य करीन. कैवल्यस्वरूप आत्मा केवळ यानेच प्रसन्न होवो.&quot;</p></div></div>
+</div>
+<h2><span class="bl-en lang-en">शङ्करानन्ददीपिका · Śaṅkarānanda&#x27;s Dīpikā</span><span class="bl-mr lang-mr">शङ्करानन्ददीपिका · शंकरानंदांची दीपिका</span></h2>
+<div class="bhashya">
+  <div class="bhashya-label"><span class="bl-en lang-en">मूलम् · the commentary in Sanskrit</span><span class="bl-mr lang-mr">मूलम् · संस्कृत भाष्य</span></div>
+  <div class="deva"><p>भगवतो श्रुतिर्मातेव सुखप्रतिपत्त्यर्थं कञ्चनाश्वलायनमुररीकृत्य आख्यायिकामवतारयति ब्रह्मविद्यायामास्तिक्यं जनयितुम् । &#x27;अथ&#x27; साधन-चतुष्टय-सम्पत्त्यनन्तरम्, &#x27;आश्वलायनः&#x27; ऋग्वेदाचार्यः &#x27;भगवन्तं&#x27; पूजावन्तं &#x27;परमेष्ठिनं&#x27; सर्वोत्कृष्टस्थान-निवासं &#x27;परिसमेत्य&#x27; शास्त्रीयेण विधिना समीपमागत्य &#x27;उवाच&#x27; उक्तवान् । &#x27;अधीहि&#x27; मदनुग्रहाय स्मर, भगवन् ! समय-धर्मज्ञान-वैराग्यैश्वर्य-यशः-श्रीमन ! &#x27;ब्रह्मविद्यां&#x27; ब्रह्मणः देश-काल-वस्तु-परिच्छेद-शून्यस्य विद्या बुद्धिः साक्षात्कार-कारणं तां, &#x27;वरिष्ठाम्&#x27; अतिशयेन श्रेष्ठां, &#x27;सदा&#x27; नित्यं &#x27;सद्भिः&#x27; देहादिष्वात्म-बुद्धि-शून्यैः, &#x27;सेव्यमानां&#x27; हृदये ध्रियमाणां &#x27;निगूढां&#x27; सर्वभूतेष्वात्मनो विद्यमानत्वेन विद्यमानाम् अमव्यविषयां नितरां संहताम्, &#x27;यया&#x27; (१) ब्रह्मविद्यया &#x27;अचिरात्&#x27; अदीर्घेण कालेन &#x27;सर्वपापं&#x27; निखिलं दुःखकारणम् अज्ञानं ससंस्कारं &#x27;व्यपोह्य&#x27; विविधं परित्यज्य विनाशित्यर्थः । &#x27;परात्&#x27; सर्वजगत्-कारणादव्याकृतात् &#x27;परम्&#x27; उत्कृष्टम् अज्ञानाश्रय-विषयत्वाभ्यां, &#x27;पुरुषं&#x27; परिपूर्णं &#x27;याति&#x27; प्राप्नोति, &#x27;विद्वान्&#x27; ब्रह्मैव सोऽस्मीति साक्षात्कारवान् ॥ १ ॥</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>The blessed Śruti, like a mother, in order to bring about an easy understanding, taking up a certain Āśvalāyana, introduces a narrative, in order to produce faith (āstikya) in brahma-vidyā. &#x27;Atha&#x27; — after the attainment of the fourfold means (sādhana-catuṣṭaya). &#x27;Āśvalāyanaḥ&#x27; — the teacher of the Ṛgveda. &#x27;Bhagavantam&#x27; — the worshipful one. &#x27;Parameṣṭhinam&#x27; — who dwells in the highest station. &#x27;Parisametya&#x27; — having approached near, in the manner prescribed by śāstra. &#x27;Uvāca&#x27; — he said. &#x27;Adhīhi&#x27; — &quot;recall [it], for my benefit&quot;; &quot;Bhagavan&quot; — O you who are endowed in full measure with dharma, knowledge, dispassion, lordship, fame and splendour! &#x27;Brahmavidyām&#x27; — the knowledge, that is, the cognition, of Brahman, who is devoid of limitation by place, time and thing — [the knowledge] that is the cause of direct realisation — that. &#x27;Variṣṭhām&#x27; — the most excellent. &#x27;Sadā&#x27; — always. &#x27;Sadbhiḥ&#x27; — by those who have no I-sense in the body and the rest. &#x27;Sevyamānām&#x27; — held cherished in the heart. &#x27;Nigūḍām&#x27; — existing in all beings as their own Self, not an object of apprehension, exceedingly withdrawn. &#x27;Yayā&#x27; — by which brahma-vidyā. &#x27;Acirāt&#x27; — in no long time. &#x27;Sarva-pāpam&#x27; — all ignorance, the cause of suffering, together with its impressions. &#x27;Vyapohya&#x27; — having cast off in every way, that is, destroyed. &#x27;Parāt&#x27; — than the unmanifest (avyākṛta), the cause of the whole world. &#x27;Param&#x27; — higher, by reason of being both the locus and the object of ignorance. &#x27;Puruṣam&#x27; — the all-full one. &#x27;Yāti&#x27; — attains. &#x27;Vidvān&#x27; — the knower who has the direct realisation &quot;I am Brahman alone.&quot;</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>भगवती श्रुती, आईप्रमाणे, सहज बोध व्हावा म्हणून एका आश्वलायनाला घेऊन, ब्रह्मविद्येविषयी आस्तिक्य निर्माण करण्यासाठी आख्यायिका मांडते. ‘अथ’ — साधनचतुष्टयाची प्राप्ती झाल्यानंतर. ‘आश्वलायनः’ — ऋग्वेदाचे आचार्य. ‘भगवन्तं’ — पूजनीयाला. ‘परमेष्ठिनं’ — सर्वोच्च स्थानी राहणाऱ्याला. ‘परिसमेत्य’ — शास्त्रीय विधीने जवळ जाऊन. ‘उवाच’ — म्हणाला. ‘अधीहि’ — &quot;माझ्या हितासाठी स्मरण कर&quot;; &quot;भगवन्&quot; — अरे, धर्म, ज्ञान, वैराग्य, ऐश्वर्य, यश व श्री यांनी पूर्णपणे युक्त असलेल्याला! ‘ब्रह्मविद्यां’ — देश, काल व वस्तु या परिच्छेदांनी रहित असलेल्या ब्रह्माचे ज्ञान, म्हणजे बुद्धी — [ते ज्ञान] जे साक्षात्काराचे कारण आहे — त्याला. ‘वरिष्ठां’ — अत्यंत श्रेष्ठाला. ‘सदा’ — नेहमी. ‘सद्भिः’ — देहादींमध्ये आत्मबुद्धी नसलेल्यांकडून. ‘सेव्यमानां’ — हृदयात धरून ठेवलेल्याला. ‘निगूढां’ — सर्व भूतांमध्ये त्यांचा स्वतःचा आत्मा म्हणून विद्यमान असलेली, आकलनाचा विषय नसलेली, अत्यंत गूढ असलेली. ‘यया’ — ज्या ब्रह्मविद्येने. ‘अचिरात्’ — फार वेळ न लागता. ‘सर्वपापं’ — दुःखाचे कारण असलेले सर्व अज्ञान, त्याच्या संस्कारांसह. ‘व्यपोह्य’ — सर्व प्रकारे सोडून देऊन, म्हणजे नष्ट करून. ‘परात्’ — संपूर्ण जगाचे कारण असलेल्या अव्याकृताहून. ‘परं’ — अज्ञानाचा आश्रय व विषय दोन्ही असल्यामुळे श्रेष्ठ. ‘पुरुषं’ — परिपूर्णाला. ‘याति’ — प्राप्त करतो. ‘विद्वान्’ — &quot;मीच ब्रह्म आहे&quot; असा साक्षात्कार झालेला ज्ञाता.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अथ</span>
+    <span class="word-iast">atha</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable</span><span class="bl-mr lang-mr">अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: athāśvalāyano</span><span class="bl-mr lang-mr">या मंत्रात: athāśvalāyano</span></div>
+  <p class="word-meaning lang-en">then, now — marking commencement after the attainment of the fourfold qualification (Dīpikā: sādhanacatuṣṭaya-sampatty-anantaram)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मग, आता — साधनचतुष्टयसंपत्तीनंतरचा आरंभ (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आश्वलायनः</span>
+    <span class="word-iast">āśvalāyanaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m., proper name</span><span class="bl-mr lang-mr">प्रथमा एकवचन पुल्लिंगी, विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: athāśvalāyano</span><span class="bl-mr lang-mr">या मंत्रात: athāśvalāyano</span></div>
+  <p class="word-meaning lang-en">Āśvalāyana — the Ṛgveda teacher (Dīpikā: ṛgvedācāryaḥ)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आश्वलायन — ऋग्वेदाचार्य (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भगवन्तम्</span>
+    <span class="word-iast">bhagavantam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. m. of bhagavat</span><span class="bl-mr lang-mr">bhagavat चे द्वितीया एकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: bhagavantaṃ</span><span class="bl-mr lang-mr">या मंत्रात: bhagavantaṃ</span></div>
+  <p class="word-meaning lang-en">the worshipful Lord (Dīpikā: pūjāvantam)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पूजनीय भगवान (दीपिका: पूजावन्तम्)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परमेष्ठिनम्</span>
+    <span class="word-iast">parameṣṭhinam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. m.</span><span class="bl-mr lang-mr">द्वितीया एकवचन पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: parameṣṭhinam</span><span class="bl-mr lang-mr">या मंत्रात: parameṣṭhinam</span></div>
+  <p class="word-meaning lang-en">Parameṣṭhin — who dwells in the highest station (Dīpikā: sarvotkṛṣṭa-sthāna-nivāsam), i.e. Brahmā</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परमेष्ठी — सर्वोच्च स्थानात राहणारा (दीपिका), म्हणजे ब्रह्मदेव</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उपसमेत्य</span>
+    <span class="word-iast">upasametya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">gerund of upa-sam-ā-√i</span><span class="bl-mr lang-mr">upa-sam-ā-√i चे पूर्वकालवाचक धातुसाधित</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: upasametyovāca</span><span class="bl-mr lang-mr">या मंत्रात: upasametyovāca</span></div>
+  <p class="word-meaning lang-en">having duly approached — having come near by the scriptural method (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शास्त्रोक्त विधीने जवळ जाऊन (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उवाच</span>
+    <span class="word-iast">uvāca</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">perf. 3rd sg. of √vac</span><span class="bl-mr lang-mr">√vac चे परोक्ष भूतकाळ तृतीय पुरुष एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: upasametyovāca</span><span class="bl-mr lang-mr">या मंत्रात: upasametyovāca</span></div>
+  <p class="word-meaning lang-en">said, spoke (Dīpikā: uktavān)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>म्हणाला (दीपिका: उक्तवान्)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अधीहि</span>
+    <span class="word-iast">adhīhi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">impv. 2nd sg. of adhi-√i</span><span class="bl-mr lang-mr">adhi-√i चे आज्ञार्थ द्वितीय पुरुष एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: adhīhi</span><span class="bl-mr lang-mr">या मंत्रात: adhīhi</span></div>
+  <p class="word-meaning lang-en">impart, teach — &#x27;recall [and impart] for my benefit&#x27; (Dīpikā: mad-anugrahāya smara)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उपदेश करा — &#x27;माझ्यावर अनुग्रह करून स्मरण करून द्या&#x27; (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भगवन्</span>
+    <span class="word-iast">bhagavan</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">voc. sg. m. of bhagavat</span><span class="bl-mr lang-mr">bhagavat चे संबोधन एकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: bhagavan</span><span class="bl-mr lang-mr">या मंत्रात: bhagavan</span></div>
+  <p class="word-meaning lang-en">O Lord — possessor of the excellences: knowledge, dispassion, sovereignty, fame and splendour (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे भगवन् — ज्ञान, वैराग्य, ऐश्वर्य, यश व श्री यांनी युक्त (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्रह्मविद्याम्</span>
+    <span class="word-iast">brahmavidyām</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. f., compound brahma-vidyā</span><span class="bl-mr lang-mr">द्वितीया एकवचन स्त्रीलिंगी, समास brahma-vidyā</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: brahmavidyāṃ</span><span class="bl-mr lang-mr">या मंत्रात: brahmavidyāṃ</span></div>
+  <p class="word-meaning lang-en">the knowledge of Brahman — knowledge of the Brahman unlimited by place, time and thing, the cause of direct realisation (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्मविद्या — देश-काल-वस्तुपरिच्छेदशून्य ब्रह्माचे ज्ञान, साक्षात्काराचे कारण (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वरिष्ठाम्</span>
+    <span class="word-iast">variṣṭhām</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. f., superlative</span><span class="bl-mr lang-mr">द्वितीया एकवचन स्त्रीलिंगी, उत्तमार्थी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: variṣṭhāṃ</span><span class="bl-mr lang-mr">या मंत्रात: variṣṭhāṃ</span></div>
+  <p class="word-meaning lang-en">the most excellent (Dīpikā: atiśayena śreṣṭhām)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्वश्रेष्ठ (दीपिका: अतिशयेन श्रेष्ठाम्)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सदा</span>
+    <span class="word-iast">sadā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable</span><span class="bl-mr lang-mr">अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: sadā</span><span class="bl-mr lang-mr">या मंत्रात: sadā</span></div>
+  <p class="word-meaning lang-en">ever, always (Dīpikā: nityam)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नेहमी, नित्य (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सद्भिः</span>
+    <span class="word-iast">sadbhiḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">instr. pl. m. of sat</span><span class="bl-mr lang-mr">sat चे तृतीया अनेकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: sadbhiḥ</span><span class="bl-mr lang-mr">या मंत्रात: sadbhiḥ</span></div>
+  <p class="word-meaning lang-en">by the good, the wise — those free of the notion &#x27;I am the body&#x27; and the like (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्पुरुषांकडून — देहादींमध्ये आत्मबुद्धी नसलेल्यांकडून (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सेव्यमानाम्</span>
+    <span class="word-iast">sevyamānām</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. f., pres. pass. part. of √sev</span><span class="bl-mr lang-mr">√sev चे द्वितीया एकवचन स्त्रीलिंगी, वर्तमानकाळ कर्मणि भाग रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: sevyamānāṃ</span><span class="bl-mr lang-mr">या मंत्रात: sevyamānāṃ</span></div>
+  <p class="word-meaning lang-en">being cherished — held in the heart (Dīpikā: hṛdaye dhriyamāṇām)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सेविली जाणारी — हृदयात धारण केली जाणारी (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निगूढाम्</span>
+    <span class="word-iast">nigūḍhām</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. f., past pass. part. of ni-√guh</span><span class="bl-mr lang-mr">ni-√guh चे द्वितीया एकवचन स्त्रीलिंगी, भूतकाळ कर्मणि भाग रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: nigūḍhām</span><span class="bl-mr lang-mr">या मंत्रात: nigūḍhām</span></div>
+  <p class="word-meaning lang-en">hidden, secret — present in all beings as the Self, yet no object of the senses, deeply concealed (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गूढ — सर्व भूतांमध्ये आत्मा म्हणून असूनही इन्द्रियविषय नसलेली, अत्यंत संहत (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यथा</span>
+    <span class="word-iast">yathā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable</span><span class="bl-mr lang-mr">अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: yathācirāt</span><span class="bl-mr lang-mr">या मंत्रात: yathācirāt</span></div>
+  <p class="word-meaning lang-en">so that, in such a way — the printed reading (the Dīpikā&#x27;s lemma is yayā, &#x27;by which&#x27;)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जेणेकरून — मुद्रित पाठ (दीपिकेचा पाठ &#x27;यया&#x27;, जिच्याद्वारे)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अचिरात्</span>
+    <span class="word-iast">acirāt</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">abl. sg. of acira, used adverbially</span><span class="bl-mr lang-mr">पंचमी एकवचन acira चे, क्रियाविशेषण म्हणून वापरलेले</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: yathācirāt</span><span class="bl-mr lang-mr">या मंत्रात: yathācirāt</span></div>
+  <p class="word-meaning lang-en">in no long time, soon (Dīpikā: adīrgheṇa kālena)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लवकरच, अल्प काळात (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्वपापम्</span>
+    <span class="word-iast">sarvapāpam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. n., compound sarva-pāpa</span><span class="bl-mr lang-mr">द्वितीया एकवचन नपुंसकलिंगी, समास sarva-pāpa</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: sarvapāpaṃ</span><span class="bl-mr lang-mr">या मंत्रात: sarvapāpaṃ</span></div>
+  <p class="word-meaning lang-en">all sin — the whole of ignorance, the cause of sorrow, together with its impressions (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व पाप — संस्कारांसह संपूर्ण अज्ञान, दुःखाचे कारण (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">व्यपोह्य</span>
+    <span class="word-iast">vyapohya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">gerund of vi-apa-√ūh</span><span class="bl-mr lang-mr">vi-apa-√ūh चे पूर्वकालवाचक धातुसाधित</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: vyapohya</span><span class="bl-mr lang-mr">या मंत्रात: vyapohya</span></div>
+  <p class="word-meaning lang-en">having cast off in every way — having destroyed (Dīpikā: vināśya)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पूर्णपणे टाकून, नाश करून (दीपिका: विनाश्य)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परात्परम्</span>
+    <span class="word-iast">parātparam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. m., compound parāt-para</span><span class="bl-mr lang-mr">द्वितीया एकवचन पुल्लिंगी, समास parāt-para</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: parātparaṃ</span><span class="bl-mr lang-mr">या मंत्रात: parātparaṃ</span></div>
+  <p class="word-meaning lang-en">higher than the high — parāt: than the unmanifest, the cause of the whole world; param: the supreme (Dīpikā glosses both members: parāt sarva-jagat-kāraṇād avyākṛtāt, paraṃ utkṛṣṭam)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पराहून पर — परात् म्हणजे सर्वजगत्कारण अव्यक्ताहून, परम् म्हणजे उत्कृष्ट (दीपिका दोन्ही अवयवांचा अर्थ देते)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पुरुषम्</span>
+    <span class="word-iast">puruṣam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. m.</span><span class="bl-mr lang-mr">द्वितीया एकवचन पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: puruṣaṃ</span><span class="bl-mr lang-mr">या मंत्रात: puruṣaṃ</span></div>
+  <p class="word-meaning lang-en">the Puruṣa — the all-full one (Dīpikā: paripūrṇam)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुरुष — परिपूर्ण (दीपिका)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">याति</span>
+    <span class="word-iast">yāti</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pres. 3rd sg. of √yā</span><span class="bl-mr lang-mr">√yā चे वर्तमानकाळ तृतीय पुरुष एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: yāti</span><span class="bl-mr lang-mr">या मंत्रात: yāti</span></div>
+  <p class="word-meaning lang-en">goes to, reaches, attains (Dīpikā: prāpnoti)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जातो, प्राप्त होतो (दीपिका: प्राप्नोति)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विद्वान्</span>
+    <span class="word-iast">vidvān</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m., perf. part. of √vid</span><span class="bl-mr lang-mr">√vid चे प्रथमा एकवचन पुल्लिंगी, परोक्ष भूतकाळ भाग रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this mantra: vidvān</span><span class="bl-mr lang-mr">या मंत्रात: vidvān</span></div>
+  <p class="word-meaning lang-en">the knower — one who has realised &#x27;I myself am Brahman&#x27; (Dīpikā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विद्वान — &#x27;मीच ब्रह्म आहे&#x27; असा साक्षात्कार झालेला (दीपिका)</p>
+
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The Upaniṣad opens, as the Dīpikā notes, with a story that Śruti herself — like a mother, for easy apprehension — stages through Āśvalāyana, in order to breed trust in brahmavidyā: the seeker who has won the fourfold qualification approaches the teacher in the prescribed way and asks for the one knowledge that the wise ever cherish in the heart, hidden though it is as the Self present in all beings. Its promised fruit is total: casting off ignorance — all &#x27;sin&#x27; — together with its impressions, and that soon, the knower reaches the Puruṣa who stands higher than even the unmanifest, the highest cause. The whole teaching of the Upaniṣad is contained in this request.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>दीपिका म्हणते त्याप्रमाणे, उपनिषदाची सुरुवात श्रुती स्वतः — आईप्रमाणे, सहज आकलन व्हावे म्हणून — आश्वलायनाच्या रूपाने मांडलेल्या कथेने होते; त्याचा हेतू ब्रह्मविद्येविषयी आस्तिक्य निर्माण करणे हा आहे. साधनचतुष्टयसंपन्न साधक शास्त्रोक्त विधीने गुरूकडे जाऊन ती एकच विद्या मागतो, जी सत्पुरुष नेहमी हृदयात जपतात आणि जी सर्व भूतांमध्ये आत्मा म्हणून विद्यमान असूनही गूढ आहे. तिचे फळ संपूर्ण आहे: संस्कारांसह सर्व पाप म्हणजे अज्ञान लवकरच पूर्णपणे टाकून, विद्वान सर्वांत उच्च कारण असलेल्या अव्यक्ताहूनही पर असलेल्या पुरुषाला प्राप्त होतो. या विनंतीतच संपूर्ण उपनिषदाचा उपदेश सामावला आहे.</p></div>
+
+
+<div class="recnote"><b><span class="bl-en lang-en">Textual note.</span><span class="bl-mr lang-mr">पाठविषयक टीप.</span></b> <span class="bl-en lang-en">The two witnesses swap main text and variant here: the primary text prints yathācirāt and carries yayācirāt in its apparatus; the itx witness prints yayācirāt and carries yathācirāt in its apparatus. The mūla stands as printed (yathācirāt). Śaṅkarānanda&#x27;s Dīpikā quotes the lemma as yayā — &#x27;यया&#x27; brahmavidyayā, &#x27;by which [brahmavidyā]&#x27; — the reading the primary text relegates to its apparatus. Aiyar&#x27;s rendering follows yayā: &#x27;by which the learned, after having soon freed themselves from all sins, reach Purusha&#x27;. Editor&#x27;s note (1872): the reading yathā, being found in the books seen before, was itself placed in the mūla. The Dīpikā section of this page opens with an introduction that combines the 1872 editor Rāmamaya Tarkaratna&#x27;s prose preface — explaining why Śaṅkarānanda&#x27;s Dīpikā is printed after Nārāyaṇa&#x27;s — with Śaṅkarānanda&#x27;s own opening maṅgala verse (kaivalyākhyopaniṣadaṃ kaivalyārthāvabodhinīm…).</span><span class="bl-mr lang-mr">येथे दोन्ही साक्षीपाठ मुख्य पाठ आणि पाठभेद यांची अदलाबदल करतात: प्रधान पाठ yathācirāt छापतो आणि पाठटिपांत yayācirāt देतो; itx साक्षीपाठ yayācirāt छापतो आणि पाठटिपांत yathācirāt देतो. मूल छापल्याप्रमाणे (yathācirāt) ठेवले आहे. शंकरानंदांची दीपिका yayā हे प्रतीक घेते — &#x27;यया&#x27; ब्रह्मविद्यया, &#x27;ज्या [ब्रह्मविद्येने]&#x27; — जो पाठ प्रधान पाठ टिपांत ठेवतो. अय्यर यांचे भाषांतर yayā ला अनुसरते: &#x27;जिच्यामुळे ज्ञानी लवकरच सर्व पापांतून मुक्त होऊन पुरुषाला प्राप्त होतात&#x27;. संपादकीय टीप (1872): yathā हा पाठ पूर्वी पाहिलेल्या ग्रंथांत आढळल्याने मूलात घेतला आहे. या पानावरील दीपिकाविभाग एका प्रस्तावनेने सुरू होतो; तीत 1872 चे संपादक राममय तर्करत्न यांची गद्य प्रस्तावना — नारायणाच्या दीपिकेनंतर शंकरानंदांची दीपिका का छापली हे सांगणारी — आणि शंकरानंदांचा स्वतःचा आरंभीचा मंगल श्लोक (kaivalyākhyopaniṣadaṃ kaivalyārthāvabodhinīm…) एकत्र आहेत.</span></div>
+
+<div class="pagenav"><a href="index.html"><div class="lbl"><span class="bl-en lang-en">← Back</span><span class="bl-mr lang-mr">← मागे</span></div><div>Kaivalya index</div></a><a class="next" href="mantra-2.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Mantra 2</span><span class="bl-mr lang-mr">मंत्र 2</span></div></a></div>
+
+<div class="jayjay end deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Kaivalya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">कैवल्य उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'kaivalya-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
